@@ -1,0 +1,1962 @@
+[
+  {
+    "company": "Infosys",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSWRzZi13NWhZeFhPVHB1RUFtemliX081MUo1cHJSSW8tN3kzWl95QWh4YzhBbGNNYi1aUjRrbXdRQncwc0VEWGVNTklHcmRUVTNxb093RmIweF9PbDhJNnFoLXkyNF9wWGpzZTJzbzM4S0lZXzd2bU1xcnBoTUFpczNpZ0FBWmkyMW5yejl0SjRuaE1aWWRzaDVuaHdac2tTaTJPWnVPZVdfT2prbWV2cNIBtgFBVV95cUxOMnkyWEdxTXdha1NGM3NQZnhrbnBuT0x0cmFmMHZzWjJHbUVsZ2lJVTA1ZlRYTFE2MG1IUXpCdXRETUJOaTNYanl0bVRJMTZBV29DN19iRGw0MHhWTFh2R0Rhem5pOXF2dEczd0pkdjg4NTJ6V3Mzc1FfcVZCMk9wSUxaU2RvMWlpU2oyVGZwQ0RteEM1b1M5VE1WQW1BREZuaHMtT0hRT3VfMm05UzJ4bjdaV3hhUQ?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:35:53.567468",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Infosys",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5WZjhyWk9sSzBzNHlDczF2bkRxdE1maXpqSl83MEhpdTVkZjF0d0hCcUhKVm1mazBuMFIzck5jMURNakl0YUIwdEZnVUN3VzMyZHNLTFlyaXluRzFManZ6Rk9jQmx2cDlQUndMeWI3WlhkQjlMNUs4ZA?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:35:53.568468",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Infosys",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdTdFVDFjeGh5TURFN0dLOXdaRW8zQTh6cl90MlBsWDNVQy13dnhGQTdkbjMxaE96R2JtdVIxTUo5R2YtdE45c3E2cWFYMVhYZU4xWmRsQ1BJTzBwc1JDNFRkN0V0dkJnUG5ITGpMMzZKOFBzQjRlOW8xb0NCR2RwY01aMWp1Sm1qRzlJUHR4akIybnJBMW9RWUY5UjdKcjlodDk0QWNmTldKVWxtYzlUMHJ5ZUFzNUFqMG04UUVoN2vSAcYBQVVfeXFMTWNVQi05WjJDLTNtSnVpWVV6di1wQTlKZzY2alUtVWpST0NOdXpJVUpFa211dkJ4bEkyNURkYmFZaUhDa2xxbmhuVmtzQVpwemktTnE5ZVB0YlJaa0pmM1pUOGJ6ZUVmQ01pSU1LdHIwd1Y3TjJzWFlkeExJUVZCSVh5OGthNW1QNjRBTWR4cDBSZGNseXJkYnE0WlM3Y3hkelprYU16SjJMS3plTGpXUXZWSmJrd1VMcjB2eVFLQmptNDhORGx3?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:35:53.590468",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Infosys",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQ295cy1wNTVmaVR5ejNsQ2VhcUJvUG1oYmlmMXdVWWluakM4dDAwRVg0bGFrQVRhZHZrMDRnakdfZG1GUVVxNHFGRGZUbVBKZVJlb0NmRVR1aGZvLVF1THo1NGM3SWJrSExBVzJ2SE5EblBsc0djYnlHVGZkc0NwNUlobG5sVzJYRS1uSnZVdFNETUZTelh0WC1fN1VsRnpnXzU1Y1hibw?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:35:53.608584",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Infosys",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQYk5zYWN0ZVpUR0tVWHV6YTVpNFp4eDk2em1abDRwR01tanpyV3REcU91T0I1eFFiWDhITzNiTDNzQjA1dlRPQy1DbHFBUWFITjJJaVI4VFpXN05rd3pfLUNDZFRaeDJ1M0VBVC1zSDFiWXFhcmRJbTlxd0JIR0tyeGE0N0FKNEhwdmxXWUExUTJwMTFFZWtqdExDTEI1NVFTY0Y5RVg5b29hS2xzVnFHQkpHOFcxMjFta2RFbVcwMGNJajZxRG1feTh2Y1pfdw?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:35:53.630476",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Infosys",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOTXhJM1pRVFJIb2ZhUG5qNHpqRHNPanNYbFE3eUJLaHNaYi1BSTJxb3pwOXRBblpSMnFVcVBpRXdmRlJaOWJzWFBMcE1heUVOeldfZVNXTlQyLWV4NDV0Vkx0RVZ0cGNMSjY4T2lFNDBwbW9wRGU2M1FTUnpSQzVqR2NxM05sd1JHcWVSNGhUZklRU2E2Rk9HSFZNTWVrMGd5d3RUUm1lVk5lcnpJSWROanlOZHdhMkNDSDZBWmdlT2tRSzlIenpJakpnOUswLTNIMzZ4YzFLajZ1dVpFMGloY3p0NnpsXzY4MDNaaEowbmVudGdWRWFLQU5hRGlaQjc10gGGAkFVX3lxTE10d2dzSm5sSlM1ZDhqbzRCcEd0WlczMThBaWVqbnlDWTZZM3lGLVFENW1yd3JEenVOb050M3hvQ1BNZExpTTIyeHpFcnQ1S2hMWndSYmR2Z3BFVk44ZkpuVFpSVENxcFVsN0ZSY3lkY1FyWFNaNTY2RjBONTc0bnlDbVV3QjM2dlYxdS1SUDU5dG1Hc2RiTnNPOEM0dHpJeURUWkRtWm9uLVRoN1JKNWpveGpTRjJnV2RRYTlqN0lpNURvUDIxOVcxVHhSdU9KNjAxMEUwV1FjSW9QV0F6WFF5WGJ2aG03b29TTk1jbHlDVVZ5UkYxd3RqcWJVRlFIZTllc0dkTnc?oc=5",
+    "matched_keywords": [
+      "hiring",
+      "recruiting"
+    ],
+    "signal_score": 20,
+    "detected_at": "2026-04-19T17:35:53.652470",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Infosys",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQWkVSUzVKcE5EaG9NRi1DTDZxbVBvSEltSWJvbk1UYzFmRi1CMmlwWDBMZkhLWGtXMHRsd0RvSEJOaFBreU8zNThnLWVEVmdzTEVPTjdjV3BGamY0QlV3cUdmTk1iYzNicE12RzVrQlhlWk5Cc1hqUkpCX3YxYWxnLW95bDdPOW4xZnI5R1RxYVlIeTFBR3pZTWJuUUVUekFGN3hRZTY0R0liRnh1U0d3ckM2TFNzck9WOXltUVh1RXladllHLXcweTNhNDZoTTJMZ3RXbkln?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:35:53.678611",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Infosys",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQN3F0eGs1VDZTWnJvTUZwdHk1QmR2OGVMZmJBYkpVcW13bVluWXZnY19FYVNJdEFpWVJXS1Vqbi0tTTNhV05IQTNoWTVPaHhNd3gtNGJIVk9qN3Q5ckNKcUNrUzl2VUhZcFg3UHVlZ1BKa2pKY19BUklINUdheV9la0J2MEZUOVF3WndOSzVuaWZfRDcxNkRKX0ktZk4xQVBuZlFVaFJzdjVwc2lRdVc2V1R1YW1SOGU2ZkpUNnN1SU5ZU25QQmVYYWNLM2dOdGpzQ3ZObm9FS3V3VnRNdjY5c2hLendvSEZFSEJYZ0d30gHzAUFVX3lxTE1mTUw3ZnVXVzdYMFYzYU5lNy1jOEZMZDRMNVdlWjl6cEpJMVZ5UEtkMkg3YzZCX3hmZFZwczAybXFSM1Y4MGEyVXpXWW8xb1BWY0VpUko0elJZNGt0QnhrV0VUX2hRUnY0ajFRMlN3b2lVRHhOUFpuXy1jRjZheWFna0pxOFd0WXU5YWk3S1ZTcHFsX21HNEpoMW1SOUl2dFNqNUVhMVBvYmhDM1V6NVpNY2Y4aVUxSm9HZlFUM1cxLTByS1pPN3B0Yl9TMnJnVWExQ0xYbjBnZWJYejdNN3V4T2ZEVUpiQzhPRUpycHRXU0lDYw?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 50,
+    "detected_at": "2026-04-19T17:35:53.703593",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Infosys",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOcVJuV2VOQ25oZm0wYUZYei1xbXFibnA2aE8yRGd2dW1wR2UzT0V6dXZVcGNZdG1CeE1pUUFsWUgyQmZrT1VRRllSVFFYS1pIaER5dHJQalJCR3RXcWhEcC1zMUh0MUxuLXlBNWdmaDVseVNQYnRNb0JkNFJ2QWVid2s3U0x2MXoycEFzSC1TeGV4Q0E4aHBvTW02dDVnNlBwRVA4ME8zMzJrdk9mWU40SWtWVmlVenBhY3h2MzdEQXpxTVhxY3IwMFNCRVltdExhNmEtZ2NEY3BxSzNWS1BWYkNGR0p0Y3ZmbjBPU3hvSkxZWGFLUHFvQ9IB_gFBVV95cUxNa3pJYmQ2dGlOQWNWTXBJYTU2UEJWckRfVkpNejlRRnI2SnUzeGFVT0d6LU9mTmpndkNXSzZDa05kNVFIdndWeWVRS05oVXRnMVZxX0hUankxSE1oa01ycGp1azVRNUw0bmMxN1dCUzd1bk5mbWpqN3VJanJyMG9CUURPaTNSbTF1MTk4OTZMa0Z2XzlBeGxhR3ZSLXQ5MUltZDN0Y0cycDZRMnJWNnZ1c01GaGg5akkwdGVfWjlvT3pQZ0dmLTY3WklKTjZKTnZIdXdwTGR5ZGs4ZC0tN3lSZ2s2QS1QYk53OXRVbnZJeTV0c01INDY3ZTNaajFWUQ?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:35:53.729570",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Infosys",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWTlncjIyWUtMbDZ0Q3UtN3JPQVBqbzQ2SVpxV1ZJc28yMlN0U0w0UXBDd1FtSEx4MGlPaUg5ejhyRHI3a0JFZGJaUGZFUVF1ZVNJUnJiVGxRWk1fZ1gwZWktOWphX3FUUmc3YmU2cF9UMXRycWlNN2lXRU9DREVVb1ZUWnFtMTZHSVM0bGhEX09nV29jRUZCaV9ncGhnNlJvMUlHR3lmZk5QczA0clHSAbMBQVVfeXFMUFFRRERZT1FRTXA1R3E0LUF3YmN6TUMxS3ZfdG1HelFaaW5DYjhTVURDNEZEbG9ST1BwWmV5aXNDWm1FbUZZSmZGbUd4bGktUzdWQjAxQmhIQ0puVWVRTWpPY1ZvNTJ3d3FEdS1vWmozR3pnODc0dzNtdDBmem9MNTMwdEVFU3V6cGlwMFNqZ2ZZdm5Ia3d2M2VuNkVuWWdxOEIyTm55NHRnRlROLWNNb0xkd0k?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:35:53.756564",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Infosys",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOS1htNlFVcldsSWt3UFpZR3phd2w0dDA0Wjk3bjhnQ3RUV1BpTEE1VnlLQzY4U0pCcTNyY1FzNU1SbHpIZlZRcFpJbFpIdFluTlg5MEhqR1FOOGxBcEpWWGNuVkdGdFBHYkVNZWlsMTRDSzZqQWlaenRPUmtYaU1vbU9OdXJxNjlkTDVqa0FySTF2TWJrZHhYaWtKX3FqcWZheDYwaUFaZEhkN3NOYW15UU1pWG03b0pvcEhRb1hNMElrNXVxckhhOUdlVFZrSjMxeGFxa3JkU3gtQmtfWlHSAeMBQVVfeXFMT2dGakp0RUVVeUhLRFMwTzZzMnV5aUhHazB1NHFhZTEwbGI3X0F3RXUzTnRyN2hIbW16WTlaQmFNMVJtR2llWmNaWkFOajlOcWs3N2MybGplblhjczhvTmdpN1R0MTdMRFJhamlMUVZnOVJ5S05CeEpxTWd4aGowX211aUVOR3ZZd2p2N0t4YUlxOUMteV9MYl9PaEFtdmVORC1NelhLamYtVFI5TGZTTWFDLXpyMFFCUGZRcFhHQVpFUzhzVm5kQ3dLV1dsRXk1WUJwaWRNZzZHekdwYnpreVA1bVU?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:35:53.786682",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Infosys",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUmFXU2NpcVNnR3NBUGJXOHpJSnBqbThPc2k3SlhIMk9SdDh0NF95MFY2eUJpZnhtT3FoZ1Zab3pqZ0xYdlAtb0JlNGZ1Szh5VjQwdl96bzMxX3hVQnN5Mm9ZM0lMMGc2YjluN1llLUtFTFg5N2pRRUFGR0NfUU5XLVJPYnBZNnNOVVBZXy1hUk02cHowRGNZUzJ4cjBhb0ljWVZ5Ymhjb9IBrAFBVV95cUxNQlB4dlBYY2l2WVYtTlRhd0Fsek16cnZ3amZOVVVtd0ZvcVNPNDFrVDE2MTVkbWh6aHVpdjdJVUJNXy15TVRfT3F5WWlaU3o3TUx5TDJuSWFuQnFQdEY0bFlRbjJ5bkhxMnpyU1pLV0ZEcHBZOWJGRlpjT1BzNy1lS0FUemRhYkN0UklyWWRrV3A1MWY3Q0U5M1pYcUw5U3lPenlIc0hFb00xemZa?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:35:53.816572",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Infosys",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxORk9XclJ4SW82SjdGUXNhZjRDVHdLdEtUTklpc1o4V0hXWERsQWdXa25rX205TF96MWFmX21BYnZYS2c0Y1dIa0pEY0VMOVFCdWxOVzJBdEVjYmktN3YtNmtOUWJGSl9oTVlxdnJaX05hUWdiU0phX1ZYVFJHU2NQWVhHanRWaUZ2Nkw5VHFXVmd4Q0JVcldJTjIwNVlRSzdfX2FSbzVUaF9scXFfT210Z3h4OWhpamt1aEtyLS12WjdyQ3FFUy1nX2RYZ3NOVGFramhHOWNFOU9EYlNscDY2bjdBOFEtOFJfNzE2UkZSaDZ6dnZxVk9lSkZGX2lVbXg4WVZGdFVfWFpxQ2QzVjFFMXhDNTFObnlHWXhOOEFhX1A5QWvSAagCQVVfeXFMTmpxOHMtRjBKOUFMdTZGRkdYaFRNVFhMVkxhTzdiZzZfdUJVZi1zZHdwZGxNT3EzWDZqXzdtZGlvbUQxZDhsM2JDcXBmV2oxZTJ1ZG9fZWowTHdaZGJBZGN2WUpFT0NEek1EbFljNEZxTGpHbTRvekRPQmdPVXAydkNqb0Y0ck8yVlZqc3l5cFk5bnJNZTBBdTJGQU5lSUhhWldYeUdMcGFhbnN2SFdiNUVzZjRnZ0g4SVVRU3UzTGtCcEROS0pfUWNHcGpzVkQ4OEozSWFzNGJ6SUZpOXlabXBmbDZwM2dRQnNmZ001RXNPLU9zVFdUdDdndl9SdHJram0tc1psOFBhRmtzSXBsNXUzRkU1aWgxRVN1T3JDWHY2eFgyMjlOOXM?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:35:53.840563",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Infosys",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxPemtuV0xoQk50RVRIVF9YYVhRanBkTklvYk5BYjhfQ01Hd1RRTzYzeEZubUs2ekdOWmt2dkN3ZjRPSDdveDhPV2dJejREdnVIZU1BcFBBZ3dJeDUyZ1JjaHR5LXU4TVJpR3VIU2xFRm8tdkdiR1RwTnNYZ0JycmR1bmxRQkN2c1k1V24zQktmUVZ6TTRzOUlYZnEtMC01VXJIQWduQUxVZXhraUhFTHdza2podlBmdzF5N1dJWmVKWTBkblQyRE10WVRsUzVJZC1XTXh2TzBfb3ZFV0RGQXlwT0pJdThReDhOb3FaNHhidzIxdzBtSGJnNXduOTVFQ05mTndydHhLNGdlTHQ5ckkyb1l1OVlPRlNvM0tXS0NRSEJKaUhfaHBEVnRHRjdiQdIBswJBVV95cUxPR2VQQ1lieG05YnRJcjJoc1VWV0RhckRwcDE1LVg5OXV6RUpUblRoRVlHMWRvVkxBVlo5UElWbUE4NHhtS3VjbVBhVGVCeF80U3ZNM0ZLZEd1a3h2UHlWWGp6YUFTVkMxTmJfdmRxODhfX19YYkNmTWQ5T3N6cktLVmdrelZobTMyd3dubmhGa1lreFpNVVRUSXViYVhNNURxc0RMZ3c2eUF4eDI1c1g0T2lRczNYd3p4TUlZX3FkTGx6QmxMTU9lQTc4Y28tY1ljVjJmV0JMSUE5bV9mQ1QwcUxCOWJ4UXp2NTlzM2dtQ0FZUFk5M2lnb2JBT1ZaSTZyRHNvc011dUlUZVYxM09EYmNrRXRfZmlPVmllQXBMcEJYWFhobHBxdjVPRE1wTnJNVmtV?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:35:53.867688",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Infosys",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMXEtVk10QzVyaVhQS1dyYXZmY0xIR0VFbXBzVU90Zk9hSk1qVDVvWmk3Ql9kbnY4cGxvOUpQNjI5TmtUckFkcUJMV1F3OHA4bHNKelFFbUtucDZWVG5sSHo0NU4tYVVvX0IzQUZDTUtpZWczVXlHYklYTTJ4SWIzS0p2QTdacEZZZHFmdmhGb2E4T2ZYc0gyN1ZjMjVPU0dqLURSN3gxNHF4Zl9keWlKS2lIUUgycEkxRHJocW1sbjk?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:35:53.891564",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Infosys",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQVDNfVGU2M0E3SFYtZE5HOUdGdkJqaGlVRDBwVy1iU2g0bWkwSHRFRklzZlg2Z2FTaVNzR1Y5dkVqWW9oaTlSREc3V0pZUzJEdVFBUXV6WFVaM1dLRU5Pdm1jY3pJUmZvSWJoQTEzMHc1aVVSMG9BN3dTeE1NRGdELXR5VE5VX3NIQjV2UlBqelR3c0YtYmdRNV9UZmJCdV80Vjk3ZWFiNElydmpmd3hvZHRlSlNESWdKNW5sMWRVTjMtSG5zWmwzRFF5TkRBZzdZbVR5WEV3QzNGZFpHek5WNnAzQjVzanNFNm5Td21VckR6aHVObnZZVC1idEJEVmxCblR0WUJzQXVrSUdla2FWTlVkODA1bkRGV0dPbXZ4RnLSAaYCQVVfeXFMT3B0UDlwbTZQdW1yODZqejZVNXBrZ2tQUnRBbFJBeDZ4YTVTUG91Q01EcENGM0pBaXJNSDlSV1pPNmJTMGU3bzJkcVNkTGg1dUViSFBlQXVUVWFCbWJCblVsRE45MlNuaVNwbUdBVEZUeFZ5a0tYTXQ2NEtQTzh4emdqYWthYW1PZFhIb0dqTXloN2NmTk9NSzNvMlZwYU9BaGl5akhVTGFPa0VUOFBvdktEX045bUt4THVXVFhNcGtuSUhjSzd0c2RnMlB0U2NvREpzTmhJb0pHclE5dkJBUjc1d3d0QmZMZGx5MUxjMlNOS1czRVNfM2s2eGc1MFJIZ29WVllncUhsWmtIQXRRa3BFM0xuZGhfS1FNekdnaHBDa1pmTlJR?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:35:53.909564",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Infosys",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPbExnM3habUVRMEdjQ0ExZjFBbmlnbk1scWQ0TW9jTUx3R0xGRGxGZE9FX2xhYjVNSEJ2OHBNUURBRVlBQVI3cDJJd2FZUEhoMnlyY2RUWGJsaXpSYzFVWUJkMzA2MlBMZ090bFhxanJZU2NCSEVjc2tOVm53ZHNqTDJxZF94eHZOSU1xMnlyZWJzVXVEQUZkRHdfMEZIYUpEUExUNlV3OWp4SFJTYmNDUlNrVFM5eXZYTlBYV3BhdUNFS2Y5bmlzMFA2VFU5djNRZUNRUGYySTFzSXhhNUpUVVE1UmNRTHQ4dlg4VUcwN1QtZ2xOTVdKWVlYcFFac1JQWkVvNVpKWmhnSEowel9WczZxdnV0ckdnU1lZeU5LYVTSAaYCQVVfeXFMTzhKcVQxaDNtaF9USjFPZzlZb0REX09PNm5vUFlTV2ZrTEx4Y2xBdWhkRHZNTUFDVHJiNVVMUGtCdUZ2Uk5JNEJuWEczU3FvQWtHTEVzQnhQUDBLVVcxb2J3SnBiN2RPMllwbW1jZTZ6U2JoUmZHei1rbDh4OHpySFdYZ0J6NFZoZ3B5ZFktT0gwTmphNXNNbF9YSnRPaU1KSmZjUEpwZXNsYWJEMG1iRUwyblUyV1htaFpoc0dUOWstS0M1V1BFY0NmNC1PYTB2Y19oaVZKWUdfaHRqdkxpaEMwR0FlcnNwRnYxUGstM3J1eWtFWmFqRW91aUhVUWdZYzBETmhGOV92eUdfMG1iNlpSOERNQ2xZMkhTTUZSU0kzZldVRWZR?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:35:53.932572",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Infosys",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPT3d1Z3RJSTJJdUdOQXdXSGE1T3o2NEt4Q2RGOWxrTWJvbkxpX1c1SDFoekZUaGtLREtpVElDOEtUdW9ySHBtVVI0ZWpfMWVRcEc1OU9oZ09sZ21GNWh0R2xEeDVWOGZIZmRnck1JT0ZUTlNTT2Fkbkp2eTRJSUN3WjUxTFZQNlg1N3FlVjlqNmJFZEtqM1FuaEdiNDl0aGRmdWlna2lIcDhWRFN6RXBKNzRNemlsRmVQckRpM0laZG9McXJZeDIxbVE2bWo3Qi1ETkxJR0RFdFhxcWJFdGfSAeMBQVVfeXFMTXAwV3JVeXhfSFNQNVhncHQ1RzJpLVV3NGhKY0FPM0J5bWl5ZEh4ZnlOMllzcHdhVDcxV3otNGhDRHRLSkViWkNtaGY0NkRiUEFkSnB4VlNoSmJBZ2FVOFZXZmR5VjZlOXczb0tPTk5rYjRhQlZwdUZ6dlZYUE5SZFVscVd0cVJXR3gtRlIxWUZUeGtVb2NyOUFIRklXUWFzbmtrX3FsVmpLay0wcEZTbXQxYVZrUkpCZGZaMUkzRTN0NHZ2QjI3QnRCb2ZLN0thS2taZThqWW03QkNpa0hfbGZIWGs?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:35:53.960674",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Infosys",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPUjBfQm50VWdCdDFJOVNHTVRhUXJMaVYyZGFUSC1SMkRmRWh1OWFHMjM0NGgtYlZGWVRabkFZc29hVlBZMlRpdDZMcThhMHZjeVhJWmJIVk1jUmxQTVA2SnB0WjdIT2RNamh5N2FDWHBpbWFGX0ZsYTFaV3FtZVA3NEE4bUw1RXVyLW1BbjNWekw2SlVQQW1WVXloUGc1dVViX2NRWFp5RXl0VGswRXRMSE0tV3Zyc0hRZm04anNpSkZqcmxIbUdpRF9XMVZTeEczU2fSAdcBQVVfeXFMTXh1RzZCbVByZjNydktiUy1sRHlFSGx0Vk5naXA1R1JzR3VSZjAwTUxHXzVUTVZEdkExQXlpNTcyWlkwX25MWmZZaFVYeTJrbEs1bVJnYTd1dmFTcUVnYkdia241Nm5zamIxOW5wVU5sODFUNlU5ZGVuMlBZeG5TR3RubnNLWkJUcGFXcG5fLThMbWROLU56cV9nazQ3MXFaQzVGODQ1akpYVFc5VUJ3cHVmRXZGNjlRZTRpOGlsOGUzejlrQ3BSanVIRlh1azlEampDamxvc3M?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:35:53.989563",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Infosys",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxONE9zb083cXd2aWJySmw4YnY3aU9tNERrRUtnaU9SRnVpY0VheWpWMjZfX3ppQlFRRnkxVlE4MG1Nd2dfNWJSaFlTalV1ZXRVYm5sOVd6aG1NREE2WlpuS0d4NHBHNHVqTnBXRFFVemc4bkVwcmlYcTkzSzA4cmx3alpIcDRlWG1Eel9BUGZCVThHQjVacnNOSmxjODBRcVJpbXhWZ0xrVWpHX0RNbjBzaGl2NUI3d09FcW4zRTBxNFRhRzR4QXV4RDdVcGxBN1FxaDc1VzNWZS1jcHB2R1dER05CNDVtTVVCbTFhbk1IVmltc1dkcllrY1pObjVfWGVDY3hRNV9IaWVtTzdZeXpGY2JTV2F0UUtHbE9yWE1ZT0J6QkkxUHN0U0s2WllaMWNYTHhaaDFlUEXSAb4CQVVfeXFMUEN0RWltT1hjM3N6T0dkSFRMdVl0LW5RUW1zZk1jYVc3YnJGNWVTX1hHSmFpZlI5OHhTUXJoWE1IYVQwdzNvT0VBZ2ZnU0hDVjVaNnM4UDBBVm5EWS1US25ZbnpfVm5KbU9VanNIMm5EYWQwWHljZW9HVk4wNTdHUXRzY0h5cFczTl9LaU8xT2xDaHdmTl9HWXdZaG5ibEJHN0Y4N2t5M0xCNHhpWkNLMThyTjBETXliVkpmZHd1a2IxRkdlLWlZSGFMNmV3LVZieHdyX0RVRlNBS1Jsak5pUGpQRDB0MFo1WVUySGhKdTVCa2pIdHNLcGZxN21Fb3g5dEphNngxenJzUzI1MFZkb1R6SVJhTkJfcTFVaWM5RWlsbnpwVTVHZ202UnBKamRBd011YkRwa1pzdnNVZnB3?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:35:54.018670",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Infosys",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaW5VQnJMUW54M0s5aU5TZld3OC1xVnpIdHVfQjM2TGJEcDNQVlF6TGtNMng0Yy1vMWtOTjgwMElDVGEyOGpSU3pXbTlvQURKUzM0czU4SHUwbFhLUEprN3lWUURHX29jZ0xOeGV4cTZ1MkhHbmpTcDF0VkZydG9LcHlxc0xyakJLTkdMMWotSGJYazF3N19zRw?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:35:54.050699",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Infosys",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxNdEE5aF9WSHhxamU4VkkyNzl2WTltd3lHbHZUeWF3d3kwY0NkSTE2RlpIZDhDS0FVVmxZY09wWFhxNDMzbVlBMkl6Z2cyYnJiZ1l0UXNYTHNlX3FsaG9MaEpteEpZeFNTajFxVndzUVN5dEhHYmJpM3pncl9fZngzX1ZhVFliV21hT2djNmhCVXVjaUFXNlJuVFZRWnNxczlocjQ2bUpBUEYwbVJvWlZnNDNOUVJDUG9BYVQ1bmlLV0F3MGU4bHY2RmJXU1FMQUNVOHpRQnRDTlpiMVU4c0tySkJYbzkzTElFenEtWjZwN3NtYlVRV1piWjB6NlZsYmc5bnZ3dTBmNHdocjFXYWdfb1hDdU8tQll3anBXa2NtcDdnd09IODBXVl96UdIBsAJBVV95cUxOdEtCRl8zQ2U0STViT2I2QjROTHFnTWlDbHZGOGc1VmRZcHA1ZjFIcUVYU0dfNGdMZlZxbFV5MDRacDE3QUNMLVdEXzVaNDVMcDhyNW95aHpUOENPQnY0c0M5cTRPYUJKRFhSdzJpN2RpYmJqdUZvTkNSbV9fcTVXV29vTXppWEl3dWd4dWdmX3BiNmxtcDFjRDV5OF94Nm5KSE1sMnRUMWdSOXhEaTU2enNST1daZmVlQnFBdy02bVVBdnBqaGg5ckQwX2ttVTR4YkRva3g3Vi1SWDN3YWZXQTJqTTJRUUVzc20xMnZwQlhmY0lCOGZJR01lM21xbnNUTXVJdlJzLUhQalpPNkhKakFuZVB1VjFDem01dFZ3UFBTQ0h5eWJwTS1fSW1udm1E?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:35:54.079563",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Infosys",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOYlpVZnNIUnhtT2pxOW9KaUxXZFBnVzlGc1E3YU8xSUltX2FHUXZVZmNoSllzbVp1X0Y3dkNjemFCS1NINGEtaFQzUXVMT0tqTlZrMjNXWkdtdkZtR0FYWjV3bG1SUlpRN19VcHR6enJFQUNNOVhNNFdQRlg1RGF3YUtFZ0VIUUlzUDJuY292dDVpSnZ6Sml0OE5DYlBCOEVhbnJJT0tHdVA0SkVvRldnbk41M0VUWURaakVianhJb2XSAcYBQVVfeXFMT1NtSXR0V1h2ZVZSUms0MWlORUZFcGNFd1VjWDROMTRVa1dnTncyRXJNRGktODRiZlYwNThoem13X1AzcG9PaTloekpxcnN6b2t5cExEVDN6UEtFOENva011MjFaN2hxZE5Ed2dtNzRmRl84UjBBcHdMbElJb1c1Rmozenl5RTVzTTY2S2pXSm1STnJmWUt4bkVpdERUWEZiQVdWYzY5cEQwYTBEN2Y2b2dMalFCSDZGV3VGMGNIdkt4VHN3TUhR?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 70,
+    "detected_at": "2026-04-19T17:35:54.106564",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Infosys",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxORHRQOXRFLTJvQ1F2ZXZmTllsRUwwelF4WnFFWVNQaEpWMW04UTJyWEdXa3FTMFItWTF4OUhRZkt2UWhzRWQ5bTV3V2NkLXNKVkg5N2xFb3c3M1c2MzlEM193RVlhRE03cWJwZVhZOHRBb25rUXFIeHpSTUZ2OWtSZHJ0aHY4dWNRUENKd3dfQnVNX1JDOFVmV01yME8xMy14WExRSGt1LWJWQkJ0aDRDZGg5LU9QZzg0N0F4aGRPVEc2d2Zu0gHKAUFVX3lxTE5JdlFSMi04RUpNVHdGR0IwN25ZTS1XbnBlY0dPS3BhS0tqN0kzTDltQ0NPLUtndkw0UjBJbkd1TzhDVllpbFRUN2wxNEZvUUQ0SDlHRGh2bHg3dFRNbFgzSmtoYTljQm5OTTN2NUZaTTdhLWxzUUZ1NWdoZWJUMHBIUGpJWHE3TlJIWWZPZXV3cXludWNpTThNU2lmSllQSmJSRGlscVI5QXRlaXJ3djYxNExHNHZIUE40ZUw5NzhiLUlJUDNXdmVOMFE?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:35:54.133572",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Infosys",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNeEM2QXRWTFNGejhhcVlmblRyczduNlNhTUhXZ0w3YUpkbE1xVjFibjV5VHB4cFJTdWRHUGlzSkpDZW5fczFkc010R01oWDR4cFlGaUdHUXBSQ0t0SExKM2o5M21sa2FiTkVTNmdpSGYwdW90em1uUW1fbGpUZUt6TDdVYTZ6NTdsSGZZeFllb1hERTMtd2tPaG5IUDhKRjI5a2R5NWNUUUNvdGc?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:35:54.163663",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Infosys",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQaV9NN3NKUldJd2tqeU5yWTJhaGhkQ0VGYWd0cy1IZjl3X2hyY2V0VW1rSWFvV0U5SWhxLVV4QlU0dHhWTV9pUHcwck5uUnFzSE5kWTdzeWpFMUszbzlPOGJ4LU56RlZ0Z2hVRVI0X19SWGtiVURvWDNsall4XzNkMWxjTXRMR01MQW9WYlY1ekNHczI5VTZYcl9mWDZXWU1lR0FvdnZtMnpDTmhiaThMYXBXR011blctRV8tVHNqbkdQWksxM0JvQ2tuMmY5akVwZlNoYU5nZjVQbGpyMXVHU1FETXVUV2xYZHJ6MHlhZ9IB9AFBVV95cUxQX3F6SWNLVGItbGxKRUE2aC1NX05PUGZYRWVJWVpfM2ZPWjlLUGo4R1RBSnJqYmFfeTJLYjhNN0U1di1yTTZiaG5XZjNQd1pkZUVYTklCWE9BdEJ5RDloUjN6SDRpSGViZXN0TkNjV3hNSnNDenk2bVI1T3hxMFBIWnpnWkJiSTdDZlhVdmJuMEtNOEo5UFdFZ0JKVkJ4SFFvcDhVVkJHZUtONUtKOUo5dUQxLW1KMzFmNjhIYWZwOWxLaHFsWlRrb1hhdVU1ZjZPcVNpUlVCOVNscE4wWHVadXNsbjhxN001Z00ydEoxRDdueHF0?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:35:54.189563",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Infosys",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPWkw4UG9KU0dUSzZqRjRzUTd0Mmk5VV92eE5XQ1JWVDZaaUtuakZFelhKdURpZC1wMU9wa00yMThac1ozSHl5TmxDM3lxNjZVTWE3OXV4WE83Q3NpVmw4RW5yZlZGOXQ0U3QxR1FDaFp0Q3lGa0ktenp3UVJDNUh1cjNDUmVXaGg3bjV1Z1RvMGpNVzFNMnRWTnBPYUhWNmpYV2RVelREc3VsdDIzQmJlR3hVdUhjNTJjSUw0M2NsTDNzdkFyLWZsMmd6Nmd0U25tTDhEeF9BbUpKVWk0SlZBZGgxYXNVZWZta3dadURfNnI0VGt0MExZbnptX0doV0NsaDlsaWdpbzVKdTlmbm9sRTlBTdIBmAJBVV95cUxOOFQydEIzNG53Zi1KVjZLbFBpQkEwN3l1UFFtVUluZkJ6QTI3NnBvXy12azBmeElDdjl1d0xmY3Ixb3huMmJ4QmpXSWpIMnBpT0djYkhVaFAyMXM0NWowLWRFc1ZIQXJta3pwY3dEY2xKelVfT2VQdDBuTUt4RW1RN2NMU2oyTl9FY3dueG5CZXIyQUFhWUhJbHJidWZJbHlibG41V251dUs1ajJ1cWlqb1hCLXUwc25QVVhDbHdJUXpyeDFmWGJmbEpzdG1jUlU0ZVNaVTdIbEJ2WklVVWo4dS1TY3A5TFFTVmtjNnV5YVM3Nm8yMGs0S1pJc2lUcXRTS1IyNG13RDFSeWFFcnE2OFJtR0RxWjZI?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:35:54.212668",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Infosys",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxORWNoeUxhWWlXSHp5OUJNbVVMNG9razI3ek16eEowRnJuNnhwVUdSOTlUZTR5RmhqMWNxakpKVEEycUZIemFCVVBxU1BXSzctQ0pkcDVySFNQSnl2RVJ2S2w2TWxremZRalE1RVJVTUxuTFk0MUtiUktQRDZWX2pVdEVBQl9UeDJHdk1EM1Y3V2JEa0YxUzh0azJnWmtKOVJFMTYtbnRjQWJNSFJaYXVEZHBFRFdFQkR1T2NzREpPaVdjQmRyWDc2OVp6cFdUZGEydzJLUElYYzhpbGNmeFhv0gHmAUFVX3lxTE5DbVlsaFpTX1J3UUlKUGlyMVVQeVRyZmdZMG8zX0hsZXFaSHRkSGVyUDh4MEhvbGhfYUhycHFrSFZjV1N6V0FqZWdIbUo1b21NYkRIQTZQem5Wd3c1clJvZWNSTEhWdFd2RTM1UDJQalBXS2hnYTNYRlVuaWVxOHhKVXpYeFhQNlk2RFBZQ3RBeWpPaVhrY0p4Rks4U0NFYzM5Z0d2Y2FLeDZLSk92Ty1mNTdRQnZuWDFzRUlBM2FWVWRrZzlvT0UtWGtyTjg0anFLN3p6Y1ZjenRrYjF4SmNNSUtVSzBB?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:35:54.317683",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Infosys",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQaUJnc25TTUhqNk92SzJqRFpYMnNQM2JLMmlqZkpyRU8tbmIxTXhkVWMxV3FNOHJmXzBwdG12emJ6SGZvVHBpeXZwZHVMcEYzZE95SXZOdGs5WUJIcnpyUnl1ajBxYWhTd1NJTXFQMDRoM0pJODNoUnB4RGYxS1dDdUlsNHJTNXVFa3Z4Vjd5UWIxOVVycWdxTThwSWZZRDRBb3RLazFqQzM0b2tF?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:35:54.383022",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Infosys",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQVY2azVlaEtpekVQT05QU3Btb0otdEtPa3BxS0xQOGhyTlRaZ3d1d2lrblhrSXVXWmNtX1k0VXZGNXBSc3lSQVhnU2JVdWdOejh5M3BWRjRTUHpxa3lwUkdIb2R2VDUzSjlvQVlGbVk2ZjV5S3NXblJTMkZoNnl0dVJTTFZSTm1rYUp1Z3B1SGVENGNjZ00zb3BfNDRveGo4ZUZqVG1jaUw2M3B5cWhTd0xwTEZuUGJYLUtOVkhfMzDSAcYBQVVfeXFMT3pYbFcySFFrWnJUNUczNXJ4TDZQcjI0UkwxNXNKR1MwMmd1c2FyRE5XWnBLX3BEUjBkcFhIZ0VYaDlkbGdFV0RPZVFXTWV6UDM1cm42eEZwWXo1WVdReVhKVXZSQk9VS2dwRmtuYTA0dGoyQmV3QlFTQlJjS0VPbldtN3VyOVBiQ0pPbGJLVWR6cFpxQ2lMS0dpXzFIMXZCZ3NHdl9RQlN3MWN2MWtvNGh6X09mRXpFRXpqc2FUN21qbllMWW5n?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 70,
+    "detected_at": "2026-04-19T17:35:54.501270",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Infosys",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTkFYbmNuT1lNY0hNQkRieWxraHFpY2ZCcW5qR1QtaU02YlJDb0U1NDNwelQ1eE9MSUlTZlVYbWF4VkxJODg0MEh5UHo3eUctVWFxUnF2WkdRQlNmcGlHZ29VU2RhRmtvQ01pSGpnSmZNeWU4Z2NUdjlQbkVKT2NtejdKV0tLZUd3cUt2anJ1Q1FmTFBYOXVqNXE3Mnp4Ri1DR1VhMVlKd29QMkFBVVYzZm02M1A5dS16aEHSAb8BQVVfeXFMTXdSS0RQZUljVkNKWWsybVdabi1WUjlFd1ZhZXhRY2tqRlgzdjY1bDJoZ01EWlE3NlhNUkN0cXdVNFJUX2tILUZ1R3F5b05ZeVZmekg1T0w5d3hCWVUxc2NSeU94UXduQU5MUHZCY2pTQkRWOFZyaEJGVXZmVGU0WVlfbmQwWXY2cUhOM181aks1QkJBa1E2NGdGdUVMdjhhZnFCRndwMmh4cml1dF9IendwQjdHZ2NXWEdhdEhaSGM?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:35:54.530269",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Infosys",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOMzcyRzQyR1FNdTdiTTV0QVh3NUZGS093eWdxbk4ybWZLdTE5WmZSeXdvUkl0ejVDZnFBODFtTWp4aWdWVWFjc0hZU3NsZGlXek5xdHRnWWY3V0lpampMYm9aWFlJVjEzNE1NdGUySEFkaFFHUXhOTnB3N0pILXM3cDJDZm5Fd0hyNkI3a2ZtYmhxVHZTWlhGYTFqaUM3dUJLN1RnVTIyV0RhWnFpdXlJNHZPYjJYQ2ZaY2x3d29kalcwOUZvVzZlcXBFZWFtekROdXFxemV4YlE?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:35:54.546269",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Infosys",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOWTlXenl6c0M4cjBZY2wtOHlYRWgyOGtTYmR3eXh5ZDBFSkR6NzdyNXZiYXY2OC1NTHpCTktCRm1LaUNEUTFQLVBBZzZsQVIyTWJ0R3VmSUczUHhXX1ZuVU9FcTUyN3R6U1NEa0dXTTd1c093al82UWJSTE9EbmhMYS05YXNfZHM1VWh4a3JocTE2bmplMGhoTkd6Q2VkWTdOeklvbkJZLU9SSWViUmd1UVljcFcwdWxtclBVaTZqZGMzY21kTWdIX3dVVVNtSGxLcmFaMkZnYUE4VW10RFZtRU9uRXR5b1dZMmlPYzlBZktZSFRzcTR2ajQ1bXVUVEXSAYQCQVVfeXFMTU5lR3JHQUZqei16LTNzWWUtV0dmV2pnZzRMcFlUblFsNU5MRERMRWFvakwzcGpZaVZjNE5xaklOc1RBQ2ZfQUR6YTBaSVR4cWZMRlJDS0g0WkVSSGdMRjRVS3Z5Nl9UdzZNNUNwY19vVlFLaUF3S2NfMDBWUW9wR004bGZGT3Y1Y09PN0hrT19mX1NSbzhaQUpPRm5HWkFBX0pfSkJEcElmQTZJRWxEWDFCV3lmb1RjeXJIbW8yU3c1T3ZlM1d0RXktd2pwREJMNjlHWjRvYVVtdnM2VXNzN2t6bWJKQTNfQXZ5SlV5MmZlbml1S0JuYjdpelRZdXhDWmd2STU?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:35:54.561273",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "TCS",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQQkFPaWJCYkpTQTZEdzZGWVNkU01FTHJlOHNDZlJnREVPakE5Q25wZHNybkNOS2ZfNnY3QjFjVmMxM3h2UGktcmFXMzYyZTNOQ3NoWEp3M0FqLUNMTGFtWlpONEZBalBKWUJDanlZMzVXVHVuYlRpWS00NWhtZ0JSS19HN0M2ZW5vbUMwZ1BpWC1mY0s1aUpjeVVOa2xsV2dwUDA0b1ZkWE1jMXNmZ01aRmZEWlRGYTJfZGk0N0NyVzI3YUFGRHJxag?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:35:56.319164",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "TCS",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNa0dudFBlZHpCMjNLU25xVjFYRVFMZ3pXRnd2MEVKcmgzWjVCR2RJaXJ6OGQ1aFBGNVNvZVhsN3E5dzg4eUdxWTFwR0ppOC1xWlVMTGY1SU91aVVzWHZLYmNyU2tHMm04OUxMLWlWY1lJUmM2RzBLWWtkRzU1cUJIWmx0V1JpTmFtaWdDcTlINVFRSUF2aTF0Z3I0RU0zNS1tZFJfTVRrcDRETlhDRTVVX1VwWHQwbkZfcWfSAb8BQVVfeXFMTjNhS3REVERVcjZIMGY1aWlia1dIcnN5Z0pKdTB2TlpPM3RucjRuQ2JxdGpON0lqdEQ5eDlzeHNWdzRsLTdlR2JmcEtpYUlqLW0wVjV3ZnQzRnM0dl90cHV3NGRMVTV5Mm5tY2ZTdjdiY1Q1SE5lUGlFVnNiUW1NVkZPVVpJRHBNU0RGR0d1d01RTHFsWVFqS2lSdmdMWGxfVjNuOVpIekJpVWVEZ251SVZDb3lYNUh0TVdQZ2lrREE?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:35:56.323040",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "TCS",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNRVJfQ1JXV2RVRlVqS1dRYlVqUHRScFJ3YnpGbE1rUmx2bjZBMndOUVRXX211eTYyazFQUFoxX2daSXpVWnhicmpwc2dUck5iN3FDOVd0eEx3OTdPSkdhNTFBMWVTYXcyNUVtcmp5SFBxUHk5NXdRS3VYbUhxdHF3cDFmdGxnWDdMMkF5UnJUTWpEOXNnRVVOUUZTaGZpeTV3TThSd2hhVXE5d1ZJWmV5VTlEcUtyaFJSbmIyNUg5dm1Qa0QxU0I5UXFmbUHSAdIBQVVfeXFMT2VYYUM1LWg4UDJzcGJianAzdXlWUktFWkhIaHFiZmJ4WmtlcWFmc2FSeUxQaGVQRWY0LVp1ZVBoWFlvZ3RGRXFhblNRX2VFd1JXclp5NUp6QkZ5WHpiZzNPTG9jdnFBLXA5YjBjZ3RjZHdDSWExWmNNYVdMMTIyWDAtVGdYS3N5bmdlQ2ZzUWdiNDdRNVBjVGVLQjF5SlU0TlFNY3dZSWd5eU5hc1pMM3I2ZHRyVW9qdnJxWGhmc09rTWdMdUhZZEdiWnBZdzZERXZR?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:35:56.352140",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "TCS",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQNUlDTWdTVGdkaVN1c2t5c0tIdTAzRmFwMVF1cm5NM0VROGFEbDI1aEQ3NEN0c0pBYWYxbHZZb3R3ZzVlYVF2UEZkUS1aLWlxVmdVa3Q5cTlnN3pPaVpycmttOWFGRVhlTGxFc1BIR1lpckpEZlp0VldZUkhuZ09mS25UZER2cVpxNENvYUtuV1RwT2lUcnA2T1ZfUHZ5X0g2ME12aE1NM1hwd2tFN3A4MDhtUnlIVWdPNVA0R3hSY3BOV3lWOHBPR25SNnVQSjVqaFJ3OHVWVzM5NnlJaEpxcXBYbWdGYTRmdkE1TtIB8gFBVV95cUxNY2dSOTcyOU82QjM3Z2txdlpiOTJLVUk0czlkdGlCQ2FmRzRHZnUzXzlSRXdYbmxIRjJJUEZlOFI2MnVDb0hsNEhDYzNFNFNZWWZxUE1PeUhGcE10N3ZwMzhhYlFBQm5lR014Y2djVWpybmFKb0k5UldoV1pLYjNhNU5BYnRoSl9PX0toWkd1OGlLcEI2VjEweWZyelZXWlpMVlY1TUZVVFRiWFhFelJPU3d1ZTZ3bjJQZFBiN3B1NGNTYUN2UHZ4amJtcG1kdE1Icy14U1NzSlJXdUZkamxoVEd1eDlUUHZPdHdURGg1eDZPdw?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:35:56.374038",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "TCS",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQR29xMDFCNEVoUm0zZkc1VDhTZmtJRVhxMjVMSkNWcTN4amF4VlloWlQxUUU3YTBJR0YwM3R2U3dkcEJNNm96ZjNHYmRyT3ItRDhvR1p1SlZxd1pMMVBsYTBvUXBtVmZWcW5HM1V6bVI1YzNDT3piTXAyOVFfbXZabmZJWkZwN2pfNmdwV2dpdGRmV284ZGtWUjJFRm55REpQME96MW9FazhYd2pyaEt3OVJ1cGVJX00?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:35:56.397143",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "TCS",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNR0ZURXJLaDZTblpIc0FEU082YnpFZTVvWDJoZnBtYXYtcUYyMXJReGU2VVN0cnBCMXR1SmJoNHBGU2ktTF9rdE05d3RJQkFBRC1GSXNESU9CdlZyZVFKOTNLMC05Ty0wVWdsNGRuTzB0c2NZNGlWQ0kyNjU1UU5mOTFmNXlfRElvdXJTS3pJZmFFQVRfV2podXlKTmpwUXN3Vm93WExUYUd3MmJZZXExWWtQdW9MVDNKcUtSMjMzdzBRcUxMY3RnOUJubU1kbW_SAdQBQVVfeXFMTzctSTNCLXREem5EVXczSXZFclVsM3g3Tm1oTEVBajdvaUIwcmNNVl8xc1pwVms4THBHeVBnSFJTQ2pyTUNUbU1GY0tMZm9GSGRrM3ZELWZZQkd1RkVENkxfVG5MWG5vSzljSHUxa2lYaTJmM1hYU3o5YzlXX2NsRlZxUDFkVnBEcmtyVmwzUnVhRXRCYjVKbnlsOFJNSXBqUmVkcU1BSUo0NnJPaGNWaEFjS1B3dlFsdThQaGYwd3Bfd2Z0ZGZjWlh1X1pCM2otOGM5RUQ?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:35:56.416039",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "TCS",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNSUFOaXAwLWV6QWxwTTMyOFJBUVFnT2FyeldmQ2R4SUVKSHJGdXpJdU9QSERjTE9JOW0zc1FLNmZpRjJSekQweXp4cTRNSndWLVAzS3pKRnVuZXUtcGRtaDVEaWFMLTFMNzgxd1ZGc2djYlFuWTJBd0VRZmRhTXlaaTRlN0hQMWVFTVBmVkJVdHhrSnktSkEzTWY5dnBwaXItUDBvR29EZnEwdzBJZjZpMVA3ckJuSTFGVHI1REE1UlMtX1Y0bnBRbk1YZEdDS3ZtLVN0NE1PRVXSAd4BQVVfeXFMTlVBazh2S0xERkFyR245eXk5clRjRnB4UUw0SFhvMXF3NDZnUzRySEVvbnlZd2UzNkRNS2VMbmxuNmdpejlWZlBOU2RHLUVraGMtcFZsZVRJNTN0MjRjUEpKQ0ZKVmptaDV4MVRoMnZSaTdkMy13S2Z4SV9pTVJTamtpLXYwYy0xWDhsa3NVSExuNUxGcHRwYXdlTVcyVUNSYmQwb0hzUFVSZjRTUU5KQlduU0VjeF9oWTg1V3o2SVVRQWRjcmlQeUFvVzdMOFY0V1MwV1NON01kUHMtcGtB?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:35:56.438041",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "TCS",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNcVR4NHhfVGhIVm1sRkoyYmdHWDlPcEhVS0JFUnFfa1BiSDhpQVdlX2ctbHg3TE5uZm5EQ2tiUjJtR2EwV2RLaGVhZmNzNnB4VHRFM1l1T3B5SldCZXhwX1hPUDBNMUNSc1RaQkNmcFBKdHNJLVpQeG1yaTB0eTB4LXZwcWRKdGZDRVRWR2F2dlFLTzhpSjhIdDNpME40MUp5X3p3dGIybVhJaDRBOEswTlBEeGR1VzU3ZVBNV1Y2OE9QRG1uV1dETUFmeEdKdEFSUWZOMlNyVEtGRlJD0gHiAUFVX3lxTE1BZk9XWlhGak1MbDNDYmRKV2Z3cFlxTTVteUpVbUVhUEZaVUd2RjVfTHRDZHZMeTZFeDdSaEl3TlZzekhPTXFFbC1IS3FUTXZfdjZKRHg5dENtZW9YRmJ6bU8zVFFraXd5NEdWbDBwY1YtMEFxYUljUmhDUmkxbW9aNUp4aF9WMlFCWnlqUy1KSVNKQ2JCZ3ZNdWNGbUFqRnltN0dtQU9tbjVFRk9ZUHBqRks1YjNkelFKbF9wdjk2cHhuSHAzU0xDdXM1cGNyX21VV1ZXZ0hKRmp6Tzk0akJ0U0E?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:35:56.475037",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "TCS",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQWHpqM00wT3FzNWY5Smc2SEpKNGJOcTBoZGhmb0M0X3BPNkJBTW92cHRqd09qMUI5VkV5aER2QW5LQ0RHVC1hS1o5OTJXSnlibDlwQnAwQm00NFJsVU9nX2VXMEp2RHQtQ1k5SnU3ZVluOWdUbXA0T1FrSmE2VjdwV1JiVUM1M3pPZVo5UFN4VmVPNEJ4ck1Ocl9TSEkzb2I5RGxCQ1NXdWhQdWJEVzNQb1J5eFJyVURUdDBBSnF6cW9ybFcyZWhfbEZtNNIB0AFBVV95cUxOdFVKaHpCY2s4UWw1VnNvQllYbUhzZ29mME1Na3FpSVhfYjZfX25OcHdhVDZkWkJSVkIyMW9KSklPQUhiei1WZ2xlZEpuQlJ0R0FIczFoLU9tbU43aTgwNU9sLUI1TlFoYk9lWU5RNUZIZWoxRC0xaVRza1c0VTdEbnA5S1ltSWNqUGw1SmtCZ3NHRmtMQjRIVXY2QThHRmk2WHhLVldhcjBISU5seHhZRnlVUi01ZXp1U1VBUHdheG9uZGtZTlJsS3Ryci1peEdn?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 70,
+    "detected_at": "2026-04-19T17:35:56.497038",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "TCS",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOcVJuV2VOQ25oZm0wYUZYei1xbXFibnA2aE8yRGd2dW1wR2UzT0V6dXZVcGNZdG1CeE1pUUFsWUgyQmZrT1VRRllSVFFYS1pIaER5dHJQalJCR3RXcWhEcC1zMUh0MUxuLXlBNWdmaDVseVNQYnRNb0JkNFJ2QWVid2s3U0x2MXoycEFzSC1TeGV4Q0E4aHBvTW02dDVnNlBwRVA4ME8zMzJrdk9mWU40SWtWVmlVenBhY3h2MzdEQXpxTVhxY3IwMFNCRVltdExhNmEtZ2NEY3BxSzNWS1BWYkNGR0p0Y3ZmbjBPU3hvSkxZWGFLUHFvQ9IB_gFBVV95cUxNa3pJYmQ2dGlOQWNWTXBJYTU2UEJWckRfVkpNejlRRnI2SnUzeGFVT0d6LU9mTmpndkNXSzZDa05kNVFIdndWeWVRS05oVXRnMVZxX0hUankxSE1oa01ycGp1azVRNUw0bmMxN1dCUzd1bk5mbWpqN3VJanJyMG9CUURPaTNSbTF1MTk4OTZMa0Z2XzlBeGxhR3ZSLXQ5MUltZDN0Y0cycDZRMnJWNnZ1c01GaGg5akkwdGVfWjlvT3pQZ0dmLTY3WklKTjZKTnZIdXdwTGR5ZGs4ZC0tN3lSZ2s2QS1QYk53OXRVbnZJeTV0c01INDY3ZTNaajFWUQ?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:35:56.525038",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "TCS",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQWkVSUzVKcE5EaG9NRi1DTDZxbVBvSEltSWJvbk1UYzFmRi1CMmlwWDBMZkhLWGtXMHRsd0RvSEJOaFBreU8zNThnLWVEVmdzTEVPTjdjV3BGamY0QlV3cUdmTk1iYzNicE12RzVrQlhlWk5Cc1hqUkpCX3YxYWxnLW95bDdPOW4xZnI5R1RxYVlIeTFBR3pZTWJuUUVUekFGN3hRZTY0R0liRnh1U0d3ckM2TFNzck9WOXltUVh1RXladllHLXcweTNhNDZoTTJMZ3RXbkln?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:35:56.550039",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "TCS",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxOcFY1Q2dFRDNOcXZFNWtrbGsyX0FYVkM2S3VqdlpHTk93SjV3R1dwS3laMHFUWElnYktoOHFTc2hwQkE0ZGNEZU9WS3N5TGFhb2pDakdYcWtpY3QtOVpYSkpaeWowR0pfM3diU2FoYm80SjZjR0xFN1I2UmVWbVp1SldLNk5MNGhqVmMyWnp4dGF6WjdUYkFkUDVtNG1uNXRhaER5R2VkMi01Ui1kMGVpeDBKcWNBbGM2OGpLeDRsNjgzaFQ1eC1WVXQtN1A3UUFSa0xPWTJKSFZxNEwyc3ZqMTNaZF8zbWZKZGY0bDhDTE15SXFtQVBFX3p5aEtkY2xGWDdHQmRpbDRybHRfZGdGcUNKZ0M3UTNWQnNzb1RzeU9MeWxJZjc5UGVMcUjSAbICQVVfeXFMTXdpVUdlZDRyV0kyZV9tY0JRR295TFR1WUhoX0s5MGp0ODFiV1BKeWQzYXNkX1hCTVpaTV92UUlVNzFwMjRaM0FUZzJyOEZGaGt5MXE0N1hET2VJNVhZOWZSZUZUalRwV2NSbmJib1E4SjdjSHhMejYxRWZXUGhhVzFHWW9QcS1yU1ZFb0pSTFdoaGlkT3ZNYVAyOXl5NXJQdkxpbHF1NkM2OU92emJyR3FZTlk5aGRtaVZkb2JZVGFfWklpZ1d6eHBPaXdXZXhwTGVwa19tVkdMZlBzakl6c0lTN2FHSkJRSVFOSTcwSHlIZTlzcGhkVXg4WUNHN0NiTG9MZjloNGVKUTdlNG9sU05Nc2w1RkJDMFJOaXM4X0FJTUtuWTFQT01Rak1PbkJkbWxn?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:35:56.573347",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "TCS",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOUDJZNjlGT21Ia2d0Mk5YYldIWDNHelZJSGx5SzhBTlBmTlZkMFdrbWtzajQxYWVpNk03MFRYRndQbV9Ha1lrN2V4Q0hzM1FGdGRkbzIyU1dial95bkVCZ0s3SnRtSDFfam5ycmZGR21jdDlDa3lmVEVMTU92X211Nm9QYXdhRTN3ZDFCVWk0NmV1Ykd1Ny1ja0RNNVJXSVRGMnp4c1RaSk5xYjJLSU5vZ25MUV8yRDBEMDltU0NfRmM4TTl2ZE9obFZrYkJwOEhURzh30gHYAUFVX3lxTFB2NFpyZHpQZVQ0ekRCVXhQX0ZZVGtUYzNBaTV0VUNzOGtmWnM2YVJmX29IbHFmbllfR1JJUWZzZHAtTXZfYU5Qd3JPNllqWkdubTgyVE5mWDVBcllSZ1ZFOWpNempZLXNjZzVETkFjcm8tY2lpcHFXOHE1NVJNNEFFdFJHcUR6SlJ4NVRSQkVIaDgtQW1DZ3hqbmRPVGh5WUJ4UGw1Q25SRTFzOGVGYlRJV3R2WnROeTJKcW5ISmpHM2ZJTjdZRXhtWkNaRzRqVDYzRkFzNElaYQ?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:35:56.597368",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "TCS",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9CZklEM3hhalNmWG5fZjlGWEtPZXhiQkhFdHFTSGY3Q25mODVLU0tTU2c1UlpNUGJLZHVaV2tqV094ZEczYXNKTHZLYXkxSW9Pay10eFRWS0pkT0NHMzRJcV8wRTNxWGxmVGw0S3hWLURTYkNibUJGUEFR?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:35:56.613370",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "TCS",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNMGJfNWtJMVZIeW5obmlPcjk2bUhYWXZ5bUwwbEZUQjFyc2UyUl9TRE5RbU13RlY0SGZ5UlptbTFCdWFDekhYc2gtMnF6N1I2bnI3djZ4MG94d2taZ29FVmRCWmcyN2VTa2tDVjZfOXNUQl9IbHNneVppd3BETVBhT0d5dEYxU1Y2WVBYSjdSMlV3RnFTd3lGY2kxVS16RmVlYkZtLVNTRFlpTTc4SzhYX3Zwem1qQ0stb284RWRveFVFdFFjc2psZGNjUTlXWlo2UlJ5bDU1X1pzdzJhclHSAeMBQVVfeXFMTUk5VnBMT2VZeWIxSUFqSW1nRmNsOVY4X285T1Eyank4NGNrenVZTzM5NDlObjNNVFJtOEwtZlhTLVItUVgtRnNnS3FHLUh0Y1dRS2xvbUJTXzZ4UDNDc1p6Tk1vYUU1NVNmclpxNDFfMFNBMXVCaG9uRXdvcU9QMXZ4YzgtbkR6QlhSR2Vpdk94NEVMRXZMSmdTbDRpQ1dOWFY4d3pYaUNVSzAyUmdJXzd4eHFVdlF0dWJyMGtHQlYyUy1MN1dSM1ZEQnlka0RBdDVBY1ctNGdXbl9aZ1dIZVlqS2c?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:35:56.631449",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "TCS",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxNVmt1dEpETk1PWEtqNG40U1czVVdEWXQ0UlpfYXc5MlVENnRXV1RJVUdiTUZ3NE9RYnNMNzFTMnNHcHhidjZQallWMy1fM0ZDVXFKd0RsejNEQk5yYnNvMkc0R1NvWWMwWkNQbm1RLXBnVy15ZWdFc2Q3LUFJZHQzbHFXTTU3c3BoS0dSQVhVc2d4S0VSUW10aWFHdnRSNkd6dXRabzNjZ3VrYkw4YTlEemU5TDFLSHR0WWgxSWxBRHRRS0lmMkNnRG1zcU9MM1c3d0lWNm53QWdzSlNaeC1Xd1kzSkFkY24zemVPTGs2czVPMTc3THpSY1NtakViNFZLQmFWeTMwNThRakdlNzlXbWtpWEhfdmR0ZGIzZ2tCT0lyYTBja0U2YmVQWjQzS0ljR3JEVVFud2Y4TnfSAcACQVVfeXFMTl81bTlac0hFZzhYLXYwZU4tNHRkR1pVNTlFVHdzZ3AxNzdEcDZ3QjVWaXY0Sm92QS1TTGNMMHpSdjlEcjVWQzhfTkdHNkhIWXNKei1Qb2RCQWFwVDBId0pLWG1Wd3BFYVB5RGtLSlQ2UTdydU5QcHVTRmZKVzVZVEpJdFhQcmdfdTRaRHo1VnBuT3hFSm13dFFyZmZOSzd4dUg3RGtTWXIwdW4wU1NBVTBvSUNLd1VPR3BWanQ4cXBQd0YyRnFlTkNKdzJqdzdTVi1wM2paMEtpWVoxXzdlcThXeDNEY29wb000Z3d1OGRwOUhxaHhzV1ZCUW5HYWZLZVZHZEdiWkFvTVdYNGxNTVRyX2pENm1YTHdjSlZVQzBCaFR1Y28tZ0gySEVuMklSV1VXOWhadmM2eTNydjh5RTQ?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:35:56.659416",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "TCS",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSVRyRnNKUnlFQzk0LThkTUV1TzdSTXYtb0Zqd2JFN25JVE9neHc0UXV5Vlc5aEh3aHhSTnB0YTdqVmwtX1NUUm5OQ3FPc3VTeXlFcUNvNlp0SGVqd3JrWGViMmRhS18tNlFpV1d1WEY3M0wtQ3p2QWJCbVUtR2o2dzRyUmVEbDJSZ3RwWmYzUmFnc3lTTnF1UjZ5WmZxbkV6QmxvV2daaHZXNDhmdFE?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:35:56.682379",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "TCS",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQN3F0eGs1VDZTWnJvTUZwdHk1QmR2OGVMZmJBYkpVcW13bVluWXZnY19FYVNJdEFpWVJXS1Vqbi0tTTNhV05IQTNoWTVPaHhNd3gtNGJIVk9qN3Q5ckNKcUNrUzl2VUhZcFg3UHVlZ1BKa2pKY19BUklINUdheV9la0J2MEZUOVF3WndOSzVuaWZfRDcxNkRKX0ktZk4xQVBuZlFVaFJzdjVwc2lRdVc2V1R1YW1SOGU2ZkpUNnN1SU5ZU25QQmVYYWNLM2dOdGpzQ3ZObm9FS3V3VnRNdjY5c2hLendvSEZFSEJYZ0d30gHzAUFVX3lxTE1mTUw3ZnVXVzdYMFYzYU5lNy1jOEZMZDRMNVdlWjl6cEpJMVZ5UEtkMkg3YzZCX3hmZFZwczAybXFSM1Y4MGEyVXpXWW8xb1BWY0VpUko0elJZNGt0QnhrV0VUX2hRUnY0ajFRMlN3b2lVRHhOUFpuXy1jRjZheWFna0pxOFd0WXU5YWk3S1ZTcHFsX21HNEpoMW1SOUl2dFNqNUVhMVBvYmhDM1V6NVpNY2Y4aVUxSm9HZlFUM1cxLTByS1pPN3B0Yl9TMnJnVWExQ0xYbjBnZWJYejdNN3V4T2ZEVUpiQzhPRUpycHRXU0lDYw?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 50,
+    "detected_at": "2026-04-19T17:35:56.711350",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "TCS",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPd290bXEwNF9laHlzVk5jal8zMHdsVWJNTmhPTGRfeW03UDZMVmE5R1NRZnpVUGE3N1oxa1Q0RGw5T2p0OE9JTi0tTzJ2RkMyeUpQcnpEU2Z6d0UwZC1DRkp6WkZTU2V0RmFhTnYzNVY1REI3dzdNanFOcEZveDk0QjEtQl9DNVoyZzB1aGdVb05WUFJ1NmdacEUteU5FeTlDS2hvbDdIUEJGWXJlSWFwZDFjUGQ1OUJnQUZXbFRGU0JiaU9PbWJLYm0tdEVCRVFkb0VuZ2lXUWJJekhiSlo1aUR6aElhcHczMFk1eXV3cEF4WmdkTHM1LVVZaVlwYlZM0gGGAkFVX3lxTE9iU1pDTnJzNmMyQlJfdkYzZFpKQU50RXYxSGhYTHRJalRYaEYyZXg4eU4wMTZTOE9JZUdJWXRxT2FLY1dKNHRCck9VT1MyWjFTYWVIWnBiRWducHF0WmhaTWRfOHQ0X2dRSUYzRDcwbXJhUjNKd09vejY3Y0RBYjRzYW9UTkNjbGJ5TGpfUnNHVDNKb1hoNTJrVERlOVktYVNLTk5kX3lkVEUtSW92TVJMcjF5MnlwWmZlaWxjRFZDWFBpM2NFaGFIbUNmT1dPc2lBSVpRdnpvSENEQjVSYzJVQmtuVHhFMFM5aVdieDdmazJTbGwtdE56T2hmYVVzTzVsdWxPelE?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:35:56.740349",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "TCS",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPTkNkaDM0SkxKZHJkWGFyZFhzSE1ta0t6c09BalJnanEzQVpTM2tuX01kQmlrV1lIeTBDYS1FdHVHYnFuWDNYQjAzZVdDRXZaMk45a1EzVmFELVNoNExIeGxOWXozdThsSE1HTFdoWFdfUjAyWS1NVnVLZmJaNzZseHdlNmljOVBYcU5rc0xaS0xwV3ByMkRCMW14OXNxY3czSExIdFJ6LUtTSEJ0dEthRERjT1JmcVFPcXY4MlpoYm5JNlQtVlhFa0d3czN1QXY5RWVXdkZvajl2YVB0TDFydE81X19MTG1OZTRIUC05Q3hlZ1NuMzVlTU90ajE2M3pxelpQUUh30gGLAkFVX3lxTE1OUEdjYUVEbk82TzZ0cTF5X205djRac0xlRFJXZXFJejd0WUcyemFRVnctbW9sUjl4cGZMbVpISDFEakZpUW04UGRoQUNpYmxtYW9JdlZfRk52MHlUd05lenZTTndXdFRGbGtDR1VyT1d1Ty1VT3ZjQVpNa3NHU2d0MDExVDl2UnVNek9qWk5JaVhPQmNlXy1Hd0NERHVKdm8wX1ZCYzI2bzZ6TGR1MTJ6ejBBeEhOcG9aTTJIWE1nYmd2T1FfS3lIX3NUUjFFVUtuMlZGbF9UNGJZR0ttYm1OME50QzFPRHhCZFFnLTQteUZEY1RXd3hpOGNWT01jWXB5anI3WGdnRUx3VQ?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:35:56.766357",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "TCS",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPWkhwVW1uYkhJSUJrcHRQNXYxeHFmUXROSVp4ZHZKbVhGTUFVTUxJck9lY2JveWRmaU1HdTRQbExBR2VILWQxQUxGdUhESGFrLUVnemktSHVvYktYdVNEREdSYnRYUl9tZTJPM2Mxby1vSWNYLVNxa01jdWpURUNrMlJHZV8zczhsXzRHVW1aakRYNVYtOXIwZVF5blM1ZE9hMVNyX3o0dWhUVnhTR0xzOWtqQ2tjdG9WbkVyRWdIM0RLbEZodkFmakoyUWhhYlJPU1dLUTJJd2l0eTN6Q0w3dHFn0gHnAUFVX3lxTFBUVFBFSXBueWk3d0VXbF9JTTc2ME0tWE40ajRuZ0llc0hXWGtJbUdTUWlmRXF2LVJGSHExOEtVOXQzZ1VzaWNVOEk1S3VGQnRLQnUzQUtGUlFlTVpqQ0VlX0tvVEQtQ0VDeUJBX3duZ3NMd0lGa3hLcW9RdjdzbWtCZUhXT3l0bVZKUmNldEVIcTc1dFNwU25iNEtsaGZGSVhlT3k0RlVwc0ZkRHNZOHVINnBUWGxiSFU0UE1qbXpUZEM4Rl9FWjlMS2oyM0RnbzRjLS02MFdQcHIwYklieGxYelZ2SjJjUQ?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:35:56.792349",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "TCS",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZk0wS3VCUWxGdVJxbld1eGVEeFJzbDY5YjBRTXBQOE8zR1k3NE9fWXJ0VEZIR3VDOFRoc296R2NObzhOQ0JZRTZPbm5IVXg0QUgtT2daeUY2RFpwOWZCWTYxX0ZMUFYxZVNLLS05VHZWcF95WklhZWdVdmJycnVDbnhvRUN3Y2FYS0ZOZ09mcEZycEhiZU9OQTY2YW1fLVpudkk2UENYaEJqMUM5Q2N4MFQweWhYMUE?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:35:56.817347",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "TCS",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQY0Z2YTNqdnRzaUxGRy1mMExIb2c0UEhKZjRvS3FkZWFiODJFNjBjREMybEZKS2dJb0NCc2Z5dGFsX1NuWldKTnYzMnBMb3J2ajNLTWRnY0FkVUZaSUxQOUluZEhINW5iSmVVc2thN0pXUmlOdFNwRjVnWXpPeHF4THJGQWcyOXg4V3U4eGVDYXExSWVJOU1zMVU0NUNzMkxpa1I0RlhUSmttLUN4RnBZSjRNN3dYeFUyUGV5RWY0WFZBUWx3cWfSAdMBQVVfeXFMTl9rZEU3QUxiSFoycEZ4TE1TTEtrYnRjNUQ2Z1IzM1J5emRLVXBzVjFSMlc0NTdJS1NHcXp5OWhaeEJ1X3VZWEgxS3A1SXBEeEJvMVVYOFpGS2ZjbGhhVVMzOEkxOEctaWxycGx2SHNMZE1FWTNXdzJILWR1UGN0YmhBNW8xeDZNTE1YMUVxZ2xGLU5ZZ3RoNVF2MkJtNUU1Z1hIRWpKcXJ3emtfcWNYVFk4eXNNdXhOQ0Y5eEVoaUN1TmlEbmRsOUd1dExUUk5Ga1ZRVQ?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:35:56.840349",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "TCS",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPbExnM3habUVRMEdjQ0ExZjFBbmlnbk1scWQ0TW9jTUx3R0xGRGxGZE9FX2xhYjVNSEJ2OHBNUURBRVlBQVI3cDJJd2FZUEhoMnlyY2RUWGJsaXpSYzFVWUJkMzA2MlBMZ090bFhxanJZU2NCSEVjc2tOVm53ZHNqTDJxZF94eHZOSU1xMnlyZWJzVXVEQUZkRHdfMEZIYUpEUExUNlV3OWp4SFJTYmNDUlNrVFM5eXZYTlBYV3BhdUNFS2Y5bmlzMFA2VFU5djNRZUNRUGYySTFzSXhhNUpUVVE1UmNRTHQ4dlg4VUcwN1QtZ2xOTVdKWVlYcFFac1JQWkVvNVpKWmhnSEowel9WczZxdnV0ckdnU1lZeU5LYVTSAaYCQVVfeXFMTzhKcVQxaDNtaF9USjFPZzlZb0REX09PNm5vUFlTV2ZrTEx4Y2xBdWhkRHZNTUFDVHJiNVVMUGtCdUZ2Uk5JNEJuWEczU3FvQWtHTEVzQnhQUDBLVVcxb2J3SnBiN2RPMllwbW1jZTZ6U2JoUmZHei1rbDh4OHpySFdYZ0J6NFZoZ3B5ZFktT0gwTmphNXNNbF9YSnRPaU1KSmZjUEpwZXNsYWJEMG1iRUwyblUyV1htaFpoc0dUOWstS0M1V1BFY0NmNC1PYTB2Y19oaVZKWUdfaHRqdkxpaEMwR0FlcnNwRnYxUGstM3J1eWtFWmFqRW91aUhVUWdZYzBETmhGOV92eUdfMG1iNlpSOERNQ2xZMkhTTUZSU0kzZldVRWZR?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:35:56.864347",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "TCS",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxORzk5Z0dNT1VpZWVZak5Wd1RQMHlqOENpZ3U0cWxIYjBOazBuT19qdWRWVnlwVWxTVmE5YlkySEFMZUdhcEhHX1NtOGt5ZVlCbUE5dzI5M3o1RHN0THh6b1BoY0t0WTRpNHBrTDNEaVI5dE1aVzRyQ0ZBYjBWMHd0TVByNnhab2lwdnRjdm82OUdQWnZGdzczMlVUNlVlZmVHR3M1UUNKZnpMcktZZlMzYnkyWEtuMmhRU3lkVHBidlRyQXZCb1JNVUtaRXBiRUNKZ2w0dmx0RkdmNnB3dEdsQTQycHdETXA4NkVibkJ6M3hsaEc0UTBzV2hZaGJKZWVJOXFZOVh4WV9sbXJfTjFXckN1cHRlLV82Y0N1dUFiUE1Ud9IBpwJBVV95cUxPNTBoRHZmYnhIcHZpSFc1MlQwdEhZWU81TmdzbVhPSk92U0hTWVFlV2V0Vk95cXo0Z205RlpuWjR3ZHhuOVZUdUE3Um5meTFoQkZERFprU3VEU0lMN3lDc2tCSldXYmNVX2Q4d1hpMTE1U25QQ3N6SW9rbmU2RE9lRjhCMHNPQjdTYXVINmstQUhBalg1MkJ3aEJmNW4wSmtJZDNOU2NRd0VUWlVNTzlqbWJHa2R0Uld0cXliZTREZWhJb1dtR2tzcmdNRVVlN0xxYWd2Z0FfZXM4cXczbHhnejExUm1kVEI0TkR1d0puTklDQkJZRlNmdGZMVEtlUzhrR2g4M0JrSmJraXZ5ZTNnUmtjbTVld1dKUWwySUxTSTloREJoM2lJ?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:35:56.886350",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "TCS",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNejNNRzdCSVBxSVdpUUo1cWRoUzlDVjV0dHdaZjBwZGVFSHEtZmI0N2I0dEgzRnlwcDNhYkJjM28yLXJsQ2poQVlJRklzcGtpMWprM2RxSHAyMEFsNFdLaTJyajc0S203TmdzdGNUWUZWa3l6cWIwZEliNTllT2RmNXVIV2habUVwWWJ2QTdjSzdEZW1qQmRvaEV1WFhhelhpNkh1Qm8weWx0VDNMbFRQcDNISG0yZG1FZUF0RDZtOGE3UTBkbklPelEydFZuUdIB0wFBVV95cUxPUlhjOFN3bEZfS3BSQ3V4NmgzYVJZV0tySktMZEJYOE9YbFBIbXYzM3I0VElIbERZUjdUTE5Vc1JITnJuNU9hdmR2dHhUVkZvMkM4UG01TDZ1bXBuT1JTTGg2M2FtaFRYNUQtcjRtcHdvaHhHSVhicnBkLWk0TXg3MzlEYll0TzF4b0FFZTExYlB6VDI3OVFqOVg2SVhZQkhlMWRpLXJCQVV0NzJDS2RXYkppWHVxcmdnVmZmZ0lNa0pfOVR6SkNtSDNKUnFiQ1B0WDlv?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:35:56.915347",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "TCS",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNcEtTZVJvQ0x4Q3lzaDNtZ3RDQXdERzJ4YXl5LWlMdUhCckg3MHB6RjdUUDl4akJkWUVlejcwQ2o4YmZndVMxYTd2SExlUlBkcGdOV0lqZENJX0hEWGNGZ1V2eXlNYWhYczczeWk1WHdESVpyMGdzMjVsWkNsVnJhWC1fSWgxRlRBZ2NIU3J1Y2c2WkxFUVJkTzVaaUR2X2lFbFplNGh6dEJtbTkyZXJlMjJ4Rk5GSGJXQl9RXzlhQ1l5LTlBYy1wWnhYWnhhcDDSAdQBQVVfeXFMTnV6WE9TRkF3dERoX1lodVQzNEJiMmpkZ0l4TGozWmpzUUhSdXhhRE9PdjNfRE1ubjJyRXJqa011Rko2b2RWS1FRWXZuZnZBS0tjNmt1SzFUVW9PaWh3d3FhUjJSMmhGemFpcnI4NmMyRDhqNFlCSUVZRTJhbTNNVFl3dVpkSy1pS0I1RWlSR01VaXFZbjYtcXRuUVdRYzMtT242UGVSV1BYX29lSnFabWh5MVpURTdIeG4wU01XQk91YWhkdlVmWVk2anZyeWdoZ0toT1U?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:35:56.941348",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "TCS",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPYW1KNE5fSHJnMHJKQkhiaW5rUkcyajNWV2pxYkloMGdxaXZ5cVlQQ0ROdmktUFBObHFOVG1kLXBUV3ZnOTQ0VUE3aURSRFNNdGs5R2w3dHdkRHpNRnlyc0VmRnFleUVzUDVheDlvQm1yejZBaGxtQlhfNHNGVFpoT0pSZURielh6S2x4S19fc21BeDdidkRLdFJuSVgybnVkaXhISnp4N2ZIWUtqMFFGdE8yRmVIZjVCY1hZTmh3eG1DSDN6VkhpTXZCSDjSAdIBQVVfeXFMUFJFazZNWDJuWnJRTk1kRGdKeXRuSkJRNVRoRVRZR25UZE92NXhNWU9zSnZPYlUxLXlQMHMzTkV2V2FUazBWdjk4NjJJMGVhaDhVdGdRWHYyV1NWbjhmME9kM1FqZ3pMbm9WYjZLVFE4QnNKaDBDXzlFVXdqbzJBTG9mdWJwQnNodFFMWjgtWnJwQnE4ODQ1Nkp5OGswUk1lZTh6SVpJY2NEV20zQ2VJLWZ6bW9Ha2JlY0ZHMTROY2tBTjRscDNMY0ZQZUxocHJWRjNR?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:35:56.962449",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "TCS",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdnJzWkFJSHkyUkJaNEZXNkxIaFdYRkUyeTFyNDZYZ1BidEVPSy0xVGpVcngtN3MyVXVMSG9xaHlqYU9JQy1nOFdMVEI1WmhTUEhmRWd6SXhGNWdMMGRqQkJ3TWRzcmVNNVVLelRQakhVa0g5YkV4WWVnMjlHRXBHRVVKbDF6aENhLTRMNHQxUFFnaHB3SkFzejAxbk9TbU04dld3N2FOTjB5TkRZUm0wOERZdFpBdXBqOU1pTEM4bTFQNDdCXzJn0gHMAUFVX3lxTE04R1VUb0ZfWnM1S0FWMTdya3VsWFFmbzVtdEE0SVAwM1hlVmVtT1hlQWtOd250LWhNVHFHeUN2NmFJZzE2eURpNzVFZUdsM2VHNFVaRG1aZW1wUXJINzlYbWdVVWdiT1N2SWJyUHBqWGkyZkFQNVlHSTI1dGdLRTZwUmdkN3dJMFhZR09aMmF2QzN5YWdGNTYyMDZINnFoT0l1UjRqZkF2NkpuR3F3YnhvVy16U3czaEdQZXpWTXp2N2hwZHFrZ1RuU1VRNw?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:35:57.041374",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "TCS",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRmNVQi1RenMzdmpmczhHTjAtX3pDN2haUFQ3N1dvVVZxRFk0bWM5TlBKSFlEWU52QVNTb25FTVNhS3dzSWtfVjhPM3Q0MFFHUXVCcnBCV3Q5SWlHZU9tcjhMc1AwVWU5cEVvdGlfV2tMS0lGelQ3cmFHVDEwOFNOUngzQjd5OGVLb3ZxWU5QaWRGQkVLeC1EbnlmNjlDR1pZVkt3RXBEMHdhNEdiVllMbFJwVFJfdW16Z2RId0c4cldBc2M?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:35:57.069354",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "TCS",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQOE1CYi1pUWVDZ2pGVHRkZ2tSLTB6TEEydno3NlIyNlQ2eGpoT0EtaVdRYVd0RzdsckJlZFEtS2did3hUcEZMd0dYZU9Nay1pcW1sbC1majNlcHFtZl91bGZyQU1hbmM3aFNKT0djUHhtOElMSk9fbS1tNl9NdVhVejgwMW5SYllZS1AxdlpISTEwQzQ?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:35:57.093571",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "TCS",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOS1htNlFVcldsSWt3UFpZR3phd2w0dDA0Wjk3bjhnQ3RUV1BpTEE1VnlLQzY4U0pCcTNyY1FzNU1SbHpIZlZRcFpJbFpIdFluTlg5MEhqR1FOOGxBcEpWWGNuVkdGdFBHYkVNZWlsMTRDSzZqQWlaenRPUmtYaU1vbU9OdXJxNjlkTDVqa0FySTF2TWJrZHhYaWtKX3FqcWZheDYwaUFaZEhkN3NOYW15UU1pWG03b0pvcEhRb1hNMElrNXVxckhhOUdlVFZrSjMxeGFxa3JkU3gtQmtfWlHSAeMBQVVfeXFMT2dGakp0RUVVeUhLRFMwTzZzMnV5aUhHazB1NHFhZTEwbGI3X0F3RXUzTnRyN2hIbW16WTlaQmFNMVJtR2llWmNaWkFOajlOcWs3N2MybGplblhjczhvTmdpN1R0MTdMRFJhamlMUVZnOVJ5S05CeEpxTWd4aGowX211aUVOR3ZZd2p2N0t4YUlxOUMteV9MYl9PaEFtdmVORC1NelhLamYtVFI5TGZTTWFDLXpyMFFCUGZRcFhHQVpFUzhzVm5kQ3dLV1dsRXk1WUJwaWRNZzZHekdwYnpreVA1bVU?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:35:57.122561",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "TCS",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZnd0RDczMzZOQnRJUlJMQnN6TkJNNzBEMWxienZpbFFYZTBUTEU3bXJEVTdsV3VxX1MweUMzU24wdWctV1U5RnRja0h0WTZYSE9IZWR6MFlfdmJ0TXcyam5JZ2lYckVGUjd4YWNBNzRWSEZpVkJoek5MUTlqS0tieGltQ2xnTG4zRXl3eFMzMzZBRTJMcW5RNFlOa3NBNFJUcU1mMExkTlVheFFjNGJ1Y2NpVGRaVUdycjRBMXcwcDFISlMyZExUUNIBzgFBVV95cUxQc2ZmX25ZX2lFY1R6NGhvSjJfTEFseHhkenF0OUQ5M2xQbUJaWTRNT0YxUjh0Y2ZqYXcxbzcydmI5THBwQ1VkTVE0RnlFaUVnZUJyVUFyTWZNU1U4clBac2hKSlFDZVhsMlNheEtXdE83cDlwRXgxeWhjUW1Qcy0xZmg2b2RTQkJKWW5Oc2VQa0dYd1lrV0N6Mm1oTTJxbHFRWlNtRUo2WlZFNXRWVFU1UmV4Zm1xUEprRzBXRW1Hc2RvMGpWY2pGcHpLbmFjUQ?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:35:57.210659",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Wipro",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSDdDbFozRzVsaDlwVkYxTFI3aHpsOXhveHBuMUtjX2JIM1Z5OHc4MlB6cEFuWUhWaGNrOTBwYmViM2tKUk5RTFYtNUlCc0YyWXJLalB4X1F2NGI3Nk5HZFNDdTYyQzlIOVczanpwMjhSMzJqNHlHV2x4cFB2cW95ZUVXQUd4S1ZpWTMwc2V1STU1a09NTkEzTHdabnJLa3pRTmx2bTZDUld2eHNDaTVoTzJMOXJNVGvSAbwBQVVfeXFMTkZPR19Ebm9mUG5FMEgwVmFGZUlBYVJrRW1uQWlFT3BhaTBfeW9mYmhDcklBb01xS1paN1FGemlKbWtOZVpIQjdTclRZV2JEakJEN09QSzY3cUJNYVNocG9NTWc4NXNtOXRLcTBxMHNrSGxQaUFhOW43RjNuS2lBQVdVT2RIYnJoRjZsSURTY0FMZXVXMXdkS25jeDYxelEyS2tyMjJnY1hDLTlHdnBpdXhFRXg2bWFVQ2pUdTU?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:35:59.026800",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Wipro",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQWkVSUzVKcE5EaG9NRi1DTDZxbVBvSEltSWJvbk1UYzFmRi1CMmlwWDBMZkhLWGtXMHRsd0RvSEJOaFBreU8zNThnLWVEVmdzTEVPTjdjV3BGamY0QlV3cUdmTk1iYzNicE12RzVrQlhlWk5Cc1hqUkpCX3YxYWxnLW95bDdPOW4xZnI5R1RxYVlIeTFBR3pZTWJuUUVUekFGN3hRZTY0R0liRnh1U0d3ckM2TFNzck9WOXltUVh1RXladllHLXcweTNhNDZoTTJMZ3RXbkln?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:35:59.031781",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Wipro",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5WZjhyWk9sSzBzNHlDczF2bkRxdE1maXpqSl83MEhpdTVkZjF0d0hCcUhKVm1mazBuMFIzck5jMURNakl0YUIwdEZnVUN3VzMyZHNLTFlyaXluRzFManZ6Rk9jQmx2cDlQUndMeWI3WlhkQjlMNUs4ZA?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:35:59.064798",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Wipro",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZnRLck5sdWVGdFZnUkRfb3ZRUkdsWjhWY0JxaGRjQzVyaXY4eWFXaFVqU3dpTWJXSnA5V09sR2wtMFdJaUxjRUtIOWRGem5pYVcyRDU5NGRyQnM3dmk3bGMwRkV0X0JzQlNITWpVX1VEWXlBNU9WRnNra1dqX3VHX3lHOTRmQ1AtakxZcHNrRFczdXZLZVByQVdfNFM0ZUpYbUhsa0FwZnI5TnVpeFFoZHR4WDFnVVJRa0pjYmRLOHVFRzQ0Wk91T3dYZ9IB0AFBVV95cUxQZUVXNHJWaXkwVlQzTVF3aWRBdU9sX1diaFRvZlVjeUFwOGpDa0taUjl3a3RnaDNVTWgwRkt3VjA4M242QUZEX3RlX3J0S2ozVUpJMXM2Rnc3T1ctTGNCMGRLaC03TzlzVWV4NTFpWEpQN1ZsTENxVUtrajY4SkMxX2hDT1Z4M1VLUXZybWQwZzNMUVdqVHRVUlA0WEUyUmNsZkhvYXlxOVZBWkVTTlFNNVpJOWR6RjQ3eHZqRncxeHZuNWNBajBGaXdid1lQeVJO?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 50,
+    "detected_at": "2026-04-19T17:35:59.093715",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Wipro",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQN3F0eGs1VDZTWnJvTUZwdHk1QmR2OGVMZmJBYkpVcW13bVluWXZnY19FYVNJdEFpWVJXS1Vqbi0tTTNhV05IQTNoWTVPaHhNd3gtNGJIVk9qN3Q5ckNKcUNrUzl2VUhZcFg3UHVlZ1BKa2pKY19BUklINUdheV9la0J2MEZUOVF3WndOSzVuaWZfRDcxNkRKX0ktZk4xQVBuZlFVaFJzdjVwc2lRdVc2V1R1YW1SOGU2ZkpUNnN1SU5ZU25QQmVYYWNLM2dOdGpzQ3ZObm9FS3V3VnRNdjY5c2hLendvSEZFSEJYZ0d30gHzAUFVX3lxTE1mTUw3ZnVXVzdYMFYzYU5lNy1jOEZMZDRMNVdlWjl6cEpJMVZ5UEtkMkg3YzZCX3hmZFZwczAybXFSM1Y4MGEyVXpXWW8xb1BWY0VpUko0elJZNGt0QnhrV0VUX2hRUnY0ajFRMlN3b2lVRHhOUFpuXy1jRjZheWFna0pxOFd0WXU5YWk3S1ZTcHFsX21HNEpoMW1SOUl2dFNqNUVhMVBvYmhDM1V6NVpNY2Y4aVUxSm9HZlFUM1cxLTByS1pPN3B0Yl9TMnJnVWExQ0xYbjBnZWJYejdNN3V4T2ZEVUpiQzhPRUpycHRXU0lDYw?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 50,
+    "detected_at": "2026-04-19T17:35:59.122155",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Wipro",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxOaDU3UVdQLUhIX004dWZPOGRpUVFFUXNDQkVtUDNERjNRRWNjYW9xYTIxVVlRTmxUZEFucHc4c183S01lcEF6V294MTEySXVZSU9PdkI1S21oWFRQWDVlbXYtOHFQZkRyN2VDbWpEWkkyZ1lKem1qSndBYlEtVTdoQkhlcFVOcEY2eTVPMTJibDNHTFUtY2p2TjJ2YkxPMXpEVTlRaXlXR2xtQ09IeW12MkFJOS14QTRuUWJ0WkJIc2hmdkZIekNIYUhhSGFkYzZxamlyTFV3RHFWSXozMVNzLXl3ZHkwbDhvRnNjRVhvNEZILVBWRWMwZ2pwanpwVzF0UGJ4XzVXZEx0OHd2Z3JPWVFuSGdfRDZyTnMzX3ExNm5vTkhwQ2FfT0o5WEhGejRmQm43OEVOOWZNS0lGeUNmZTB3Rmg3ZUJobm1nTlluOGRFZFBGQk1EYTZJdjRtOUZ5b2RXOG1iOFdocHVUOGc?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 50,
+    "detected_at": "2026-04-19T17:35:59.140148",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Wipro",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQc0Z4QjBSZENCc2tncmFJLVJFMGM1dGZ1N0tfWHZSbHFNLWFzNElyYkowOWdXZ0Y3UHpoUE9kZkc2YkJWNzFfXzFJWDY4d014NFZheVZ5b0hOa3B4Zksyc1dQZFcwN1lSME5CdDNFLTJCWnNaVFpybkcyaHROc0dVOElpWXR5S2dXd3NNcjhzX1RUQ042RlI4dktyT1UzbWh0M3JpdklRanlpdW5xdmNtSW9oNGhBeGxpTnRMMnNPblQtdTBINmdjM2RYUVduTTA5VW4xLXBhWkhVMDc2M2ktRjl30gHoAUFVX3lxTE9Sc2lFdVIzejlGVjJqZ3I5V3Bkbl9rWmtIOENkV1RyckllZGxEdE5fV2ktQmw4STc0bC1qM1gyT2VTdWV1VUphUEcyTi0zMmVOY3U4S1FPa2MtUEFmSmJINlQ4Q2c3emc1bm53RmwwVEZ0WHc0a3B2ZmlkM3JfT3JXaERFNVl4YlB1OTQzQ19PRzA4dnpnUXFQUHVjTVd5UVpIZW5IMDhzMHlfX3lwMDFnT0dkZV9ZbHhNdnJSeUxlNnlPZkNPWVhZaVNIZFotUlB5M0ktUXMyYlFwN2w0eTBWUDl3ODQ2QU0?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:35:59.172156",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Wipro",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNX0J3YkRBZVRiWUc4MElfcFF6RmFKOXgyWUY5OUs4TUZGYUMyWXVEZlB4RnpvMEZDbFlCNXFzMzhLcm54Zm90NkpoWlFIbzZJVWo3SjlYa21ySEo2QUl2X0ZrS2dicGVIdzBLWkk5bUV6VGpHLUJ6aTY5MWhlTDFKODk5RGh5aUI3TDdad1JFWmNNT0UwMGRCTjlFLVkxaGoyM3ZTMUYxNnoyNnVlOXU2RFMybjNkQdIBuwFBVV95cUxPdnlfUHpuRmNwSXUyMGN5dlU4OFpvUDJZNktrSjFiMEtVU1JVaWNlZGI4X2JvVlFJV2FhSE13M05QOHVXTU9JMFhWN1BDbDB4dXhsOHFOQXhfdkpnZ2hNTkJRb3VlUDlnVS1NRHk1VktKSG5VNFBIZUViRmEybC1xWDdpM2FuTU1UeVIzV3VRTG44akRCd3lXY3dZdjhRUzZyVE4tMDF5b2R3dFZ1VnlsTkJYMzVmcDBmZGNJ?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:35:59.201249",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Wipro",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQY2lMNnhVdGFjVnM1OVJ2MHozZGs2Wk9ZQm9EWTZVQWk5cEFWNmcwX3NON0c2UVdENC03X2tVQW5YUThOcFJzd2hFaWM3NXFuekltMUhaQzZ5NmpwTHlER1BCQ2pZMVIwd19vR1VRaHRVNGVlV29PU2xOVzVrRFNlWWloT0stWVJHdHVCVmgxZVJJa3dCVGxxYXFHcHVKY21rRzF1UXMza0hLakRzQ2RXQTA0d3pYTFROc2R1ZWlkd9IBxAFBVV95cUxOVEpPQWE0akMyUEFXWllCRkdlczctOVo2WmlYanJnVTRQVjFYNnVCWEFDaG01UzU0YnRCSk1TdXBpZVpIbWZ3Zk1vOVJzYkZVNS1ObFk1ZDRPSVNqNThSQjZUXzNHNVg3R3ZFZ1JlcF9LRnJtcUkwUDFCUzdLUXVCWl9UWGRreTJaRU5PUnB2eFFIY1BtREtKc3lWZDFsTndra0xtdG1MRVMyOFczMDV4T2JUNDdsZUdXUVpldGJMQlgyQTl0?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:35:59.235156",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Wipro",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOcVJuV2VOQ25oZm0wYUZYei1xbXFibnA2aE8yRGd2dW1wR2UzT0V6dXZVcGNZdG1CeE1pUUFsWUgyQmZrT1VRRllSVFFYS1pIaER5dHJQalJCR3RXcWhEcC1zMUh0MUxuLXlBNWdmaDVseVNQYnRNb0JkNFJ2QWVid2s3U0x2MXoycEFzSC1TeGV4Q0E4aHBvTW02dDVnNlBwRVA4ME8zMzJrdk9mWU40SWtWVmlVenBhY3h2MzdEQXpxTVhxY3IwMFNCRVltdExhNmEtZ2NEY3BxSzNWS1BWYkNGR0p0Y3ZmbjBPU3hvSkxZWGFLUHFvQ9IB_gFBVV95cUxNa3pJYmQ2dGlOQWNWTXBJYTU2UEJWckRfVkpNejlRRnI2SnUzeGFVT0d6LU9mTmpndkNXSzZDa05kNVFIdndWeWVRS05oVXRnMVZxX0hUankxSE1oa01ycGp1azVRNUw0bmMxN1dCUzd1bk5mbWpqN3VJanJyMG9CUURPaTNSbTF1MTk4OTZMa0Z2XzlBeGxhR3ZSLXQ5MUltZDN0Y0cycDZRMnJWNnZ1c01GaGg5akkwdGVfWjlvT3pQZ0dmLTY3WklKTjZKTnZIdXdwTGR5ZGs4ZC0tN3lSZ2s2QS1QYk53OXRVbnZJeTV0c01INDY3ZTNaajFWUQ?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:35:59.267749",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Wipro",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOS1htNlFVcldsSWt3UFpZR3phd2w0dDA0Wjk3bjhnQ3RUV1BpTEE1VnlLQzY4U0pCcTNyY1FzNU1SbHpIZlZRcFpJbFpIdFluTlg5MEhqR1FOOGxBcEpWWGNuVkdGdFBHYkVNZWlsMTRDSzZqQWlaenRPUmtYaU1vbU9OdXJxNjlkTDVqa0FySTF2TWJrZHhYaWtKX3FqcWZheDYwaUFaZEhkN3NOYW15UU1pWG03b0pvcEhRb1hNMElrNXVxckhhOUdlVFZrSjMxeGFxa3JkU3gtQmtfWlHSAeMBQVVfeXFMT2dGakp0RUVVeUhLRFMwTzZzMnV5aUhHazB1NHFhZTEwbGI3X0F3RXUzTnRyN2hIbW16WTlaQmFNMVJtR2llWmNaWkFOajlOcWs3N2MybGplblhjczhvTmdpN1R0MTdMRFJhamlMUVZnOVJ5S05CeEpxTWd4aGowX211aUVOR3ZZd2p2N0t4YUlxOUMteV9MYl9PaEFtdmVORC1NelhLamYtVFI5TGZTTWFDLXpyMFFCUGZRcFhHQVpFUzhzVm5kQ3dLV1dsRXk1WUJwaWRNZzZHekdwYnpreVA1bVU?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:35:59.298755",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Wipro",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZEhicERkUkF5MVhDbi1xQmgwcjdicWRmN1p1Zl9QUnZaa2ZDWl9kY2thUHF6ajN4U0JTNkM0NVVic2xFUmdybnhQME9OYU5Qa2tmdXd6OE9ZYUhKLUpQRGtTNlBtcVJMeFdaanptZlZfQnBicU1PNzNEcTB6SzVya2dhN21LQVROTHAzVzU2WG12SGVEQ3ZPSXRjcUt6OWRjOHQzVU0wWXhaaHY2STBCY0pmai1wLUJwMVFZV0ZR0gHDAUFVX3lxTE1NTThqaVRIT2t1TDB5bENSNWNYM080VFlkTy1LcDFldC1qaW1XRDZpLU9GR18zMGE2Z05oeldLU2k0VzY0aGxjenNQTW9HeDZmMVpqN3Z4cmRVNWRkWjJjLUs4VFpCaXlyaWFTalR2SDlSVEJjb0V2a000WndIbEhITVpKX09JcXRGd1oyaHV5ZE9Kc2JuVVd2MGY2VGdrcDNsNkdCYlhBZmZ6OFpqMWpSZTd5b2JaWXlxMnVTUDdFM0tvQQ?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:35:59.327637",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Wipro",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPbExnM3habUVRMEdjQ0ExZjFBbmlnbk1scWQ0TW9jTUx3R0xGRGxGZE9FX2xhYjVNSEJ2OHBNUURBRVlBQVI3cDJJd2FZUEhoMnlyY2RUWGJsaXpSYzFVWUJkMzA2MlBMZ090bFhxanJZU2NCSEVjc2tOVm53ZHNqTDJxZF94eHZOSU1xMnlyZWJzVXVEQUZkRHdfMEZIYUpEUExUNlV3OWp4SFJTYmNDUlNrVFM5eXZYTlBYV3BhdUNFS2Y5bmlzMFA2VFU5djNRZUNRUGYySTFzSXhhNUpUVVE1UmNRTHQ4dlg4VUcwN1QtZ2xOTVdKWVlYcFFac1JQWkVvNVpKWmhnSEowel9WczZxdnV0ckdnU1lZeU5LYVTSAaYCQVVfeXFMTzhKcVQxaDNtaF9USjFPZzlZb0REX09PNm5vUFlTV2ZrTEx4Y2xBdWhkRHZNTUFDVHJiNVVMUGtCdUZ2Uk5JNEJuWEczU3FvQWtHTEVzQnhQUDBLVVcxb2J3SnBiN2RPMllwbW1jZTZ6U2JoUmZHei1rbDh4OHpySFdYZ0J6NFZoZ3B5ZFktT0gwTmphNXNNbF9YSnRPaU1KSmZjUEpwZXNsYWJEMG1iRUwyblUyV1htaFpoc0dUOWstS0M1V1BFY0NmNC1PYTB2Y19oaVZKWUdfaHRqdkxpaEMwR0FlcnNwRnYxUGstM3J1eWtFWmFqRW91aUhVUWdZYzBETmhGOV92eUdfMG1iNlpSOERNQ2xZMkhTTUZSU0kzZldVRWZR?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:35:59.358753",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Wipro",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNSXI2aGl2RUo3bE0wb3RlWU93OUIxdWpOZkRGWlFJcER3eG40QWxhZ09STkVvY21oeEZnM1RibjJoUEU4WGM2NmhJZ0FLR3VpcTI2R21VdkQwWDBmQm1WZmNFREFIV1lHQVlzbmZtenNzb2paS2F2eHpXQzBzV3R2RHFWQ1RJWVFUZ1RhQVZXZUNvWm5FRUZfYi1OT080T0JjU21fS3ZyZm55aGRYcXgzalZrZkx5SUMwc1B5R1Nvd2lWSEE3MUwwckxPYVd4ek94bXBlZU44ZmJrUUdm0gHiAUFVX3lxTE9RRWd6R2c5ZkluT3dTM1A1SklNNUV2ODBlekxMYm5ocGEtSTJ5NGdxc3ZBNnJ5aklnNzFhQmtfV2swQzMyZGxhTlpWVTcydFJuanhTSllaZGlhSjhoUkdUVDY2OUdIRVJmQTFvTjZ2aEJMbDZ4T3d3LUJnMVU3cDk0Z2hsSzl2RGpLOXh5UDRGNXRWTjlObUhZNVFwSF9VaGtNUzc0T09fMWZWWms2Z1RVcks1STJibk10Q3U2YTVRclRsMXhReFF6QXVhcHdnNjY0MW5lNW15MkdDbzFtSU54RWc?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 50,
+    "detected_at": "2026-04-19T17:35:59.390642",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Wipro",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNRS1UVUViTjZWYlNvUkZjSjJJckxfb0tNbTI1aG1rZTRWOWtWVkxQUkVxZmE5NmF0ZERXVVJ6MExDYmhLWmhDbDNmUy00TEd1TXp3WWpWeFVoOFJzRlZkTHdOWTFGSEdLUGxIZnZWeWRubjNYRDA3MV9NSGxxNngyVUlIczU3a1JhbjIzOXdxM1NXT19oN3JVOU1XLWV3VkhJZkV4eUpQN1dZVDJJb2pvaWJiSUlONUpaZmZGY1A3UHVSNXRtTGtCS0pHNzBadjTSAdQBQVVfeXFMTzJhcnRFR1hxLWVvOUZnTlZSRTdpR3U4VVhsMUloTHV3WHQtZnY3UFpNUl9wR0pzOXE4SUJZa2JSODIyQ1VqYkM0MUV4OW9mUkoxZ2l5c3JCS3pDU25ObGtuZmp6Rjk5blRVRlR2ZWlzbkxzcVppV2lSZzMtNTFiQVVMNGxkR0V0clhnSUVPMENuOVRrQkJrcENCZlJJS0VlUl9PbWlDN1FteFA1NDc0MEJ4eWFHbFR1TjFuVjN1WVl3Y1dQdy13VGt0b0lPMHQzZlJOcmE?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:35:59.421642",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Wipro",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOWTlXenl6c0M4cjBZY2wtOHlYRWgyOGtTYmR3eXh5ZDBFSkR6NzdyNXZiYXY2OC1NTHpCTktCRm1LaUNEUTFQLVBBZzZsQVIyTWJ0R3VmSUczUHhXX1ZuVU9FcTUyN3R6U1NEa0dXTTd1c093al82UWJSTE9EbmhMYS05YXNfZHM1VWh4a3JocTE2bmplMGhoTkd6Q2VkWTdOeklvbkJZLU9SSWViUmd1UVljcFcwdWxtclBVaTZqZGMzY21kTWdIX3dVVVNtSGxLcmFaMkZnYUE4VW10RFZtRU9uRXR5b1dZMmlPYzlBZktZSFRzcTR2ajQ1bXVUVEXSAYQCQVVfeXFMTU5lR3JHQUZqei16LTNzWWUtV0dmV2pnZzRMcFlUblFsNU5MRERMRWFvakwzcGpZaVZjNE5xaklOc1RBQ2ZfQUR6YTBaSVR4cWZMRlJDS0g0WkVSSGdMRjRVS3Z5Nl9UdzZNNUNwY19vVlFLaUF3S2NfMDBWUW9wR004bGZGT3Y1Y09PN0hrT19mX1NSbzhaQUpPRm5HWkFBX0pfSkJEcElmQTZJRWxEWDFCV3lmb1RjeXJIbW8yU3c1T3ZlM1d0RXktd2pwREJMNjlHWjRvYVVtdnM2VXNzN2t6bWJKQTNfQXZ5SlV5MmZlbml1S0JuYjdpelRZdXhDWmd2STU?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:35:59.451639",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Wipro",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTnJibVdmTDFLeUlYdkZNRHdtSkszSGE0VzNCaVdIS0dBRFZRZHhZN05GZzhiVnQzSG9lamV3bE1aNHhCOTl3THRaZ0x6REQtUHhrbnFQN1NMZ3drMDJxc3pMam5PNjNRMkNIUlY0T1dBOEYxNEhFd3RYc2dxVTk0TjFtenlyUWhvZzZkczladHpldHk3S2ZfMmh5TkFmLUdiM3YyYjl2aVJyZXRoU1luQUJLdFM5X200Zi1DbUp1YzNGVDRQVlcxN1U0T2Q2emdmUktJ0gHYAUFVX3lxTE9lTW9xbmlXVThubk0wcXBia2tCZ1QtaGxJZUJ0cTF6bFRfOFhBWUZQVkdpVm9DczFxUUZJX20yekxFUVhxaWVHSUo4VmFPQmpOVjFTa3cwYlU0QTRhaEFSVTFLNEZfMzJIUWlDX1JHdkoxbHBoemVKd0hIVEF1bENlSXB3aE9GeXdqdE5mY1REaDAxZ19XM0Z5Z2dteHRkTzFPa1ZPUDdtbW0wei1senFNemFfd1JCU3huSVk3RmhOb2U0aUtVVEZSNzlqY1RmMkdTcDhKanIxNw?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 70,
+    "detected_at": "2026-04-19T17:35:59.476635",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Wipro",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPM0ZhemFPYXozRkhKdkprM1dYcmNITUNIeVozMU9EWjZZWEhDNjhQQS1JdTktSDB2MUhQdjJBTUhVNlRvRDJ1bFdfWnp6UFA1TWRqQzBRUGQ1cGZrTFBob0M4Z0t4dVd2NVl5OThmdDRsZTlidE01Uk03Uy1nYmJLWWdVUEppbmJuRzVESExJdE5Hd0dqTWhlSTkwYktCckZqS3AzYXFaWkZLZEZ3c0FUU29oQTdkNnJ0enV4bFAzSDRCMldod1NwOFFyM2dLM1BlbXg5cjZ1c3lLcGU1Q1VKNzFXVmJpd3R3dXEzZTBHVXB3bGkyM2k3VlpROTLSAYICQVVfeXFMTlN5Tlp6TzZTM1RrNFdyVHZ1SXd1Z3NHYmJUV2VsSFNLLWxjN2g5UEZrX1pUYXlHQk5mYWlyQTR3VG1CS2E2ekxzaTZtMEtraXZWd091MEIxcWJMYVFNeWRiMERsOUIxdWM3eHFZWVRiZXdGVEplR2YxWmZJeHRpUVQ0TW5VbWNRR3NGVGh1UE4ya3R2ZGh0dlZ2dDFMMElQLTFiSVU2WE9oenBtdVFtM3k2UXVSeW83ZXZwVzdiMUltWlYtdEtiTEhGaEdVYUFDczJibFZ5dDA3Q3pmejllNXNtVzR3UmRHV2JvcXprS3dIT1dVSkxzRktWcm1jTjFpc1J3?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:35:59.505641",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Wipro",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPeUo4TXlNN181bXRjODh4Y2pudTNUelNOSEhYZWZkbFp1b2VmOXUtcXFpSVlleGlReUNOTHZMQW00Q1BzMk93NVBxdWVGZWZZSkVtdHhrbXptdnB3dXoyYmVybkV2TGNMVlF6VXdQYzhoYVhpUTFvZ3YtZjMwWEl3M1ZzWGFsbE52S0pudWRfVXhBX0s2bFBRS2xDa2lVLU1SQktVS0IzbWh4YXVZWXNjcXM5OWpweWRTWWw5bXpvOGZ3VDRsRzlyaXI4MFBiRmw5ZWlPQzQzUmg3d9IB3wFBVV95cUxPX1d6Y1ZQdE5jRHNVLUt5ZlhlYjMwMy1waGZOY0FtVFpHM2kzWF9CaTlDRmozSjJqdldJemlHQjN4WDZIcTYzbWtSMnM0Qnd2aVlidnVrV25OLVBnXzhKRjZWZlcyOWdmSXc2Xy15b1hsa2FhamNydHI3Y19hUTVldElPYllrdWoxdmg5VUViNExlRXlfWU1lUWo4S2hMdHUybmxlNWVza2xPNHFvWWF4anhjOE9hRjZjZVM1bDFZTHJhWVBoQ2hLelNiOUM2aWxsQkhGMTBJT0NjS0Flc3Zn?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:35:59.537670",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Wipro",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNelc5ckgyaERBUzJhTXQ4bERYcDNGWFZaRVlpc0VWQVNoRW53bkdaTVQyVVo3XzdKTjZQZ2RTcHFDWHlsMFRJbURSMmd3WEt5SnR3c1UxUUNRVXNwX1ViZkZwOURmS1NIR3NObEFkSksxcDZoaVgwUG1WanU5SEdaMlJXUFdTa1BkdEcwSXg5eDF3OHJWc0gxUmNfYzNYR21BRjZkUVgtNExHR1FZM0dQdjA1X28yR1c2MFBRM0xoV0t3ck13ZmxTMVhGY3ZRT1JZaFJRRURZQVJGYmdUODZhczRjb2YyTzFYX1BBekxCQlExVWRPM09TYzRZWWtQZkEtVUhmRVB5Wm5lN0RyZ1NNUFlVM09pSTZQdGR3ai12d9IBpAJBVV95cUxPclNVZGJOQ3JMbGFMYlNOeHZCNWRGX19IRmFSTVpKMkRWYlNkSW9kY0d2OHp5X1J3LWVselJRbTM3VjdwZzFIUmk4Q3FUcF9PZnpTUDZ0SE1hRFA1cmZYaHFqd1hrZ3NzbW1WSzdJdFFCQmI5eGI2aFhXV0pZVDRKTWFMdVNydFpMeXBUOFA4QnY1N0dvdnFpcDBDYzFrNFE0Uk56N09EanJNTHhlYS1iSExGYWRnRENNd2R3S2tzdHdZLUpSME1sZUFsdFRWQXpDSU5EejBXU2VfN0VPUDlYYnpVMmx5dXg1bC1vdEs4Y0dLVk11MU9hOWRmYnBTOEdHYmt2Zm0waG5rUjdDRHpaVTZRTFpDYXpBbm5UOGR3VmFaZjBo?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:35:59.561671",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Wipro",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTVVPemJ2ckFXZktRaGJ2TEFUa18wTDcyLVFiSE56ZE04MGVEZkRNTlBvMTNOMEpfMHRsdE14OFJDS2VUT3NxOFBqS3FQTmJKUi1ySzE0X05Bbl9qUWVsd0NRTEEtVS1oUDFuV1p6TDZuVnVuTVEwM0RCU1FUQ1dOQ0dKZkpTMS1WTjl0OTJqNDd2LVVi0gGiAUFVX3lxTFAtVE5YUUNBTHl3V29XU2c5cGxMTVdnanJLOEpzdUJlS2RFdlhHU3NKMGpKYXpNbjlIaU5fM3F4R0tnenZJZmpENGhTLXpYcTNaY0lfMHl6dGtzeEJjMmJZOGpJY05xd2VjbUs3Q0Z1NDY2VFhwVzRlcGNjZnRhdkhOZl9fWjN6NG5UR2tWRzYzNlA5dmhvMW4ydWxvMFZhbFlBQQ?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:35:59.592724",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Wipro",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPU3hWSFhTX2ladkhzRTgxZmZWNFJ6X2Y0Y0xtblZObHgydkI3QzhWUU03MkpMb2ZFRndsUlBQNXdrSVlNckp0eUlrbng5TlZLaDdSaWxUVUY1ZHhYRGtZZ3g5b3p2MDhkcmhHdlhaLW5OWlBMbTdoTnphaXJtTUEwLWVmaEFSc094QThldjNkUHZMcmlrZ0FBMU54ZmJwSnhpalhVMHBkLTVkVUg5NVBpdmVUTmtnb2lVaFlzemJvblNReUd6MlFhMjAtMXVxUWpFYndJLW9lRmZpbU3SAeABQVVfeXFMTjJiSkN1Rm5SQzBoLVBSZGlmczhhRHVtNUpGWms2ZHN1R3loWEtjcVlTWGhYV3VlYlhyR1FSZ0MxRjFZMXhQS3ZjLWd0c21DWjdnY1pXNkZNR0RCRkJIS2xwWEFzRlhKX1l6RmNlVk1LUkZ0MFhKX1hTMFVvSEhWZDlxa1B4NldhejR6SXZJR05EUk9kaERzLVBIYUpVOC0yaEJKRklTeXBzbWNBdUtHRWxVQmxWWkxibE9XY3R1NmFLZ2xsUUxTblJhNDNkelN5TFBjMWF4R1g3UF9yb1VUa2c?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:35:59.622668",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Wipro",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZlkwNzZiQ0J4aGROb285N1M1ZWxpTDBISlZ4dE5GTHBFN2RWcjZ2X2QtdWhLSkFCUE9RNEE1TlQtdnNmLWQ1WW93Smd2Tm93d01JMDdRRDJVSGxtYUxaYmgyMjV4T1RqSWxRZWh5OWdTT3JVSjVJZHVGc2NTeEUwM1FkU1JEdndoWml0RkJIVQ?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:35:59.641665",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Wipro",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQWWhJUG55MTV0SEZTNzNkUkZwVG82QmlaODRNV1J6YzJjS1RMQXVwbUtYbVpHRWEweG9NLThWTVhfWUFNM3I1U014Q1FYbUNxRWhiRjNEemktUkNtMmNUYk5CcVJmWUd5UDlEUVR3UkZBek1TZ2lpeWY3clpFNHJsSzRNY3RNeXNsRzVaSmpnZzh2ekcwMDRRRkhWem1oSG83cU5oQkRoNVNzU1Q5OVVHS3d4OWZBRHF4dVlrREhLUEFraWJYbHh0NkpZLVJOc1g0OUFfWTFsakRQU1ZrMWpZWktn0gHnAUFVX3lxTFBmTTN2eVl0bzAwbXloVTYzQWZyQUNMYXh5Y3ZOVkt3NXhTSEc1X3FTNURRdmUwbG5KekpJeFVmeV9JLWhyMWRkU0JKQ2NHZ1JRVUNOcld0VjlaVm03ZnRoZ1d2TUc5TUd2UDNRVHFRb213V0lBRnQySWRrUldYNmJ3ckdUYlRqb0kxbzdDbjZES0sxd0o1Q1lmSDZZXzRmV1BmUHZ2S3N4RjEzRTlkWHozRXBvbnB3elFMRy1nRXZuRGtIaU1NazFwZGtZcFR1Ri03bWFGaTJhanVLYThmN0lGY0Zsc0RnVQ?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:35:59.662746",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Wipro",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOU2dJTW9rR3hOV1gzckN4UEdpT3czcm5ZNFNGZUdzTlg5VTBlaTlNWFAxT2NtTHBfVDcyMzNacWJjSzNhTzhFWFEwcXl1clQ4RlFJTVFoVEE2Z2hDNGNxNzVteC1QNWphaVF1aDFGSWRmVWpGWHBlT0xtYnFVVFdINl9RbGNPdmRUd1FzdHl3ZTJsQ2NsNEZzNkNWZjF3NHVZRjRjMGxlZWtiME9XTXAzS0FQMFJjOUlDMmI5TjRpZnlhNUt0RzJZRk84YXp0SU5IdTFzdjY2UkREMU5oZktqWHhLc2MtYlNXRFJpVWNheF9SMmJzQlo2NVllOU7SAYICQVVfeXFMUHQwMVBjYlFFYXRPN042MEhKakVBandtRnFwa3ZzWWJEN180TVdiUnZLQ245SXItYmdjVDV4Um1aZTF1UE5DRU5rMXJOLVZaa1lOODNtTWxRZ2wwdWNOUGV4S0V0bnNITVBZREJGQjdxa1duSXRhMlRKTEtvOWExVlZyNXFDbUVUVUF6N2VldlVITEpkSlp3WnpBazBJRlhXWHVjb0tjRGQ4N1MwY2wtMm1JaWR2a0w4QmJWMjNKT1VsU2hSNVZMdW95SFFxQTdpQ0U4blNQZTRMbXdGTEFIaHdLZkdTa3RjTG9VNEJhT2lET0w0b2JLbHRjNkxxR05raGF3?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:35:59.690753",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Wipro",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPMkRfc051LUFhYUxBbUJ4OTZ0UU9zeDdGY04xcXF5a25hUVpRd3ZsYklyVnE0UzNsV1JDOHpNd2hLblNpbTdlSzhRd1N1OXhULW8wTk9YcS1KN2xPamxGb0lYSXhiSlVnUm9sUHVwN1FDUjVuMnJMUG5rVkptdVJFVVVKYk8yMzFvaF9lNEVzWF9QZTVROFJaSXZKNjlLdDRZMFU1ZzJGUEEyU01tZWZzV05LUl8tVGJVVVVibzJVN2ZWU2dsTVI5cW84QnFJd0lKRThzRzlLWmhrOVNZTlZBT1Z2RdIB6AFBVV95cUxOb3RWdzhRYkhhRGNTdzQ5Mi1yODNmZjJJUkFSN3pySXpxUjdWeDN1QmZySkNxQ3lqNXl3U21zTnVFWjE1eklNMU5VVU0wajNJNTJkajJuY1psLWZjZHlRazNjZmw2cUs2LVVOZ1VwMHdQdXFxYUhnZTM5YmFqSkZzTWlFWlgxRzFjMmpVNXpoamJnRk5GOWR5SkpwYnY5NkszdEJ6ZTY1YzNfRGs2YXl1VmJqOWhtV1VCRmlGUktuRW1KYWthcUo2YzdqZnVLRUZQZjJlSHg5eUNhN21jX19WaFo5ejZ6T1dN?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:35:59.708847",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Wipro",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOQVA0bXVYVUF6ckZRMW1DM1RiRGFkQUVNcTd1dGRJVEk1SFI0THJTZWt4emlnTi1VMGtsZEFJQk5WZTRaQXZLQjJ3VHZ5eWlwUV8xNkRrTk1CVFRJNE9LaXBCMWFfNmhtTGc3elp0NEV5VFZ0ZDBqbW51S2xtQlF2Vks0Z0hxMHBZWEo4ZjZnc2phWG51TlFQNGwzZi1xZE1fZXg0aTZsa0d3c3hNX1RGc0ZBa1JmOWg0YUJWNkhFaW1IQWctcEk3eWNsZzVtZ9IB0wFBVV95cUxQTzZxQUhHRUdkU19xV1Ixd1hqQWMyTkZsQ1pzY1pTZUZUeFo1Yk1Kd2ZvU3UzVFlGQzBmRnVJdGN6RXd5UUVMT2VqcENDUkowV055RDVkcXA2R2U3S3d4czBKMlNVTnpWSDBTWVgtbjlnRWh0T3l6ZWotWFRaeV9MYnJNb0xaOXF2dVFhRkgzYzhGTTE3ZG9NWG9hWmUxdWVzaDEzczZZOEk3dkxERDk0SUw1YnB1OFc2QUdVazB2X25ubzRuUkI2aVN5TmxoLVRubkw4?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:35:59.735746",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Wipro",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVU11Q3lGZzY0Y1E2YXY2VjdsazduYmpDY01tTDVjSVdEc1QwdkZWdExRWTQxVDhMQmJfOF9iMjZBVFFxSmZwUnRmamNsSEtzc3Bpa3oxeGlINUdaRUtDN1I1VEplMWN5UFdKR0tnZUMzQlF3bU9rTXJ0QS1oeHFwblhfYUxDZ2pFMlN6VC0yOW45ZGwyS1JXWGhWdWhpVG9GS0d4bzNwRjlwM2M5cktJWldPZVRoaklyc1RwYVN2UG5Gd9IBxwFBVV95cUxOc2Zkekw3R2p0VG1GNlN6YUVrNnczaV9kLTFqd3I4TGV5UkI4d2EtWGtmZTZmYzhtajZtQ21aTDZEU0N1cGRjbGxsZXU2VWo4NkVnTVllMVF1S0VDOTJTX3ZuQ2dVR3oxaTY2dDlzLVVCVmZFcllyR1I3ZkFfajVlQ2d6d0x3ZWNkOEtPUUZFa2RBb0xDcEVRbDhwMGtvQkxYaHpUUjNXcHlFRVhMWXZWSHFzb1JScTVaZFoyRnBDMmtERW5iOV9V?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:35:59.767747",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Wipro",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPNnhuREhMLVJLTy1kY0V4b0xJMGF6b1AxSWNXclFDX0p2MnBodWcwTHVDTFRURDNwcVNGZmNhWnFCdFg1YmpqV2tVV045bFQ4MTRMRkFJZS0wWXlhcG5tVTE2bVdxQ3E2ZDFUSW9ObjNmUjZjZTR1QmozalNIZ3pMLVJyUG1MZ0VUTjNJUzdKVFMzY2h6azZXMlpwaFRnY25kVjdnOGZzYVVSblVLeUFPSGdLQm9GZ0FSeVdxVGFpdlFFNk9WRjdOV3YzT2ptbk5Kemkw0gHYAUFVX3lxTFBTZDVqVEdST01taG5OUzN2c0M2Z2J6RDRzaVA3LURQTDU5UkRNbTQzcHFPMDlMVUdqRGlHRmVwTm04aVNCOXZ2dUVrZU04U1IxOG40NV96eXNOTVFKa2g1aVBkNGI3TGcwd3dPSVgyQXhjTWJwa3ViV1Z3cC0zaWx0aEJuOHFrd2N3YXAzRXB4d1dGQ3J4Sms4TTR0QWQ5T2dGV2FEeHpyUjdINlk0M0ZkWWRCR3h0RnFnNnJxTE9HNE1aa1NUYk5QeDRnVzM3dnRtQjRDbzExVQ?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:35:59.798806",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Wipro",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQeGZWQlgzRGdoaFNLQUpvODhFMXRtRkNuc2tYeS1tMGYxekRNM1JtUFB0QW1iTG1WMHFFbGYydVliM0FNSzV1V1BJSVp3c05oTktqaHN0Q3lZeGl4cUdmM1NSVFVnS1h1NDdjVDhuRXFrUDhQRS1jN0ktZG8zaVRqY2pxbw?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:35:59.830851",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Wipro",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPdFhPTGdsOGJXUkZfcGhrd0lSeldmWDZ3NklpcVNPNlp4SURwWTRubWZrSnlKeV9kZXZJNXhBWkFYcl80clpFYjdEWDdMR01HblFLZlZxc255NkZjdFRnLWYwaXlXc2dwQ2R5YTNqSWxXOXlmMWZ1T3ZvSHUtTHZ6X1I2OEhVUkR2aDFrNklrdGFpeU5RblZFZ0FPNWFDc3Z3RlJaR2lJRVJVNEI2TnNuWGI1ZE50SXVJNXJyQWkwTWE4YlVaV2cyOXppVjlud01XODFKRGltcVB5WkJLN1JtS0xzUmhBdld2aGhvTDN30gHzAUFVX3lxTE5tRnpzLWM1TkZPWGtWTHk1NTlKWjhFUTJvYjd4N254eHlRMlFGRlRjNWRoN3h5eDVmUGx5dExFclR5OGItY1hhX19JcVk4dWUzNndVcWtNYThNYVEwS1ZFUEVLbUctVEJ0UDNqXzljTVN5bjFLMkVCZDlJdGVGejVyUHVvM2pYMnlUbU5KbTBIRkhMejQ2UmVGaDY0N2dJV01uQ1NNRUVtWDI2b2JrYlc0Mk42OWdqMUY2VllBbkhJR056c0pkM09xc05acFJmb3paSklOeXgzZzNMRzhFNmNMaUVNSTQ2VHhXbDU3X25GTzlTRQ?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:35:59.858842",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Wipro",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQd05TdnhnTVpQckhlQmdKSnNmSThGY2Fnd2E3TWhKUFoxdE4ydkxPNDg1X0JsTWJSbVlGZ0dRSi1NVEE2MTFobkJlUlhCTUNnMjB0Y3hRbzJheWJ1VldMWjBRbUw2YW5BS0ZZbEZZYnNEVlY1UXFWVmdiR3p1SElhYUdyZ3J2bGZXQnl2NHdmaGlnemg3ZWxIdl9vdERmTjBQa0pmc3AzQWVPQ1BmejRReWVPeTBxYnpOQ2pRUXdrd2I2ZmY4S1hSa0djbjE1am5lOFBBSXNIRVBqcW1WYjlmeE9yVGRzVjd5NnhVbtIB8gFBVV95cUxQbkE0MmREMHVxajR4NWUzQXFJMjRGUlk4S29TZlFUdGRlcXJYSEU4UWdrZkMzVUo3SzRsV3YxYmpFUHlwbFlHbWtlM2RqTGw3YjFYQ05tcE5JVTkwblk3MTNQTWFlQkYwR3NyWHl3WURLYTBTQkJMckoxTFh0TlNtREFRMWs4S1BKUnpMb3VsTU1pNmF4aWFxdEpfbXhvTTV2aTZkb0V4bmhMUDJtMmIzSFhSMnBVOGpKX1JuOWJsN3FtSFFGS2NxTEh5dFB1Z09zMDNGU1pUZ2NtQzRESGY4SzJacGRETG5RaXJoMGVlUkEzUQ?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:35:59.888844",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Wipro",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxORDU1aFU2X1pZSmIza3c4d2lKQW8yTTBrZzZvVEpWZUhSTGJFRGlLWG82VFJqNUJQbzJTUjgtQ1czMEJaR21NdVJZLUFjWjhvRFdCa0xtN2VDcXBfMTBGUVFZS1NrdTVDczN4cHhRY1V0aUYzMWZZU19Hc3NFNnNKVEpfMTgxOS05WERpR013dEV6QzF6aGtUQk1zUTlJQWxyUF9MTXQ1NUpBSE9teVNQMFljUkNnLVd3UUVGOGo4UVZ2MFRIQlVZbHdHV2FEZzQ3TEdkcUVacENwSHJaOXc4SUZWZjfSAfIBQVVfeXFMUG1pUmRfWmR5eU1fenNWQXRURWJyd0pUa0gwQ09tNlZCejFmUmZEQUJaMFdYUlVITGdoeVlsb1EyU2tUQU1GVzhocUhNTkNtZVFnUS01TEw3VmV6ek5FcEY0TVl4NHlBSHFELUZKOWpqdVFoOHNPT0NnaE8weF9wZkJzNHNzdjRXbThhZVIyN3JRcTJJSEtNdkZGUlFuLWVkWTZDUkwyTlk5dFZXMHJOWldJYUtLcmZ5Zzlhd0xjNzctcWlLYi02cllWVS1LYzhtVVNsMXFfUHE5Z29rYWFJalhNRVFrWEN2NWh2ZWdHWUI0OVE?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:35:59.907843",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Wipro",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1MUjZpaUM2aTlnTTViLU1aMTZoY203cFktSnBlLXdfSnN5ZlVjV3JKdHdJWXJtMElBcWhjN1pEb1FtbmFwRHVaNG1NYjhEekk0bXJqTlZZYjRHUGF5S09xSkpTYi13T3JRdXFUNnJueE5QamkyQ19pLWZR?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:35:59.938852",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Wipro",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNT0R6NWg5dWZVRk9DdzBRVUtFOGYyNVZJWXRXZXRWV2hmRzRIWmVMekE1RDNjMDhjOTFUWlZwNGFHbmRna2lYSWk5YjJfRTFPSDZJaTFkV2ZCQ1F0MHJpemhGeXNQZ2Y1Ty1YbnJ5cW5wZjIzQ3g4T1BOOGx2d1ZmQXA2dXBsOFNBNVlqM0NRY2FkVzEyUDl2Mjc3c1VLS09waEZUSkNaQk5taWE0am1WT0RXS09GYlFoWWUweWpJal9ieTdwUk5VU05NSUh5TDJ0dHI0OGE3UHFqUi1aTlBvcHR5QVdRX3RyY0E4T0MyMlU?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:35:59.973946",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Wipro",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPQWNjbS1mdjlQa0pQNkdNUXlaaEVQVUVwUGQySnFzX213eUVueEloa21OWHMxQ3RzcWthVE9ENWQ1R09GTnNGMXFwdXpxV2p5UVI3SEwtZmIyRGQ5NEMtV01HdjhjZW93RkhvQmUyS01VQkxPV3N6bkdYYVBEN2xSZlhYMnh5bVdwb1JZdUtsVE51RVpJQ09DYXhPdzkwV3VicUdPcGtIOV81OHVua3g1Y1FoNWlkdDhJRTcxUG5DWlJkOHlobmhidFBlVjNKNk1yTF9TNFFncm42NzVZQWdRY0R4U2Y0Nkk?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:36:00.009843",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Wipro",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOSWxlTVUwSHNRZVFUS2hBbjc1R1R1aXZOYjVYZGxCOXRERnhWa2xOYTFjdUcyVXBVaG5mSTljMmdlckpobjZDQU5saFJRellEemdwZmJURV9TQWRObXk0MGM0aWtXWWJ3Tk5PNjI0aHJWekpvcFFqZTQ0Z2k0ZzV0THRWR3NncTdoWUFoVWYzLWNXWVc2dmVPVmMteTd5aFZZR3NLMWE4Q2drN2JUMzRxek43dUVGVWd6a21PUEp5c2t0SFZjNnJiZlRRVDF1bkdRNkVKbDdQTXJ4QzRWWGfSAeMBQVVfeXFMTmJqLWlBV0o0V0ZOdVFvUmJLY1JpWGExX0lHYnpVa1o0bktiTXNHWENaNnoxQ05MQzl5N19rRkxVRGItNkZHZE1IZ0hyalJfQWNfWWVxczhETW1qOTZRaDhKR2ltX0lKc3hQUDJVUE1MczFPYmhveXExUml4bi1PeDh0TFZEY04wX0lLWlNKeFVOTXNMdWFPWFU1bjA3N05IYXhpSE9aRDhHc3hPSHJVSGlyTVFWNEt2QU00LUhjRGNodWpUOTNTS21IT0ItNHItcmIyYURfYTFkeWxyVmVVOVpMaFE?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:36:00.042844",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Amazon",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxONUZUVVAxYTRzcGNRRk9mMFlXNzBSZDI4aXVUd01fMC1lelVzSUdCOGtaRHNCU2FfZHNEaW15a29tQXRmelI4SmtKd2pESEpLZmZSWXVTR0xMMDI4eENGWHFKbDQ4Z2JKTWM4YTBNMHRhUmtER0V0RFhzcHl3OG9ZUnFrcHdtLVdfd0VwZnNYaHZlTkZKUU84NHpXRUZlQXRyNjkzWjJxWUhkNHh3bmZqUGJHOWFEbUQwbTlBNEFpRllkOE5mRVEyWDBvdTJHWng1MGZWeXVaRE5qSlBzTW4wX0JROS14bWwyckh2OUJuZnIxYzdhYm1DTWx3RlRaeWtMRlNuNjlHd0pqdDRfbmpPVTNjU0xUaHp2b2Mw0gGgAkFVX3lxTE5DRXdqNUcyMkNRV0xDNnUwZGhIMkZEUHl6OWVNczFtckZmbTh6MmpkMXZqWmEtbjJrLUp3bmh0UVBmRmpTMWRRSFhCMF8tMG80Vm5MSkp2aTRlWTNlQWk3ZDFkelF3NTVGN3NoVUJYblpfZ2R4ZHdENTFtUVZ3NHFKVzNOR2JiRF9XS3VPOVNVb0xzLUV4T0pBLWlIbk4tUVN0dF84RE5jX3hoLU9FZlVGM1pCT2NJWjZRTjJnaERqbHhKa1RwVmJ0YUwydi1nYU1UeVNibV93cS1iSTRWTVFYcmQ1MVZLc2tCR29VUlIxV0dNdEdseTRtX3VFeGZ2YUR0WTljV0M3S0NvZG42NEJzNmEyUWZ6SWJVZC1ZMEd3Nw?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:36:01.613786",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Amazon",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOT2lybFRMdkdndUZJb3o2UlFxWjFzd0diTUEycVVLb2RtUGxIYnhDYTVubmtZbW5ERmpyOEFRUU1kMnU1d2lVdURDNHJYNldrQ19SNTluRGZkSExLaWdFS0xNc2dIdnQyOGFSQTd0RlhuZlhuS3A2OVQyQ1ZwcXZrWGpqX2tYbTVvUHF4WW9kQURlMFJJbkRmNDZVV2ZiQ2M5MlBQZVdoR1ctRjZXRFNtM2VOQnRrWmZTUkJtMmgwYXRJcEZkd014ZmpTVFhnejI4M3hDZjlrek9nRlZmODltQjFMSkoxSnVkOHN1LWxR?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:36:01.617786",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Amazon",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOUExGWktxTU9wY254WGE5U3VLVzF0aU5mUnBFenMxWGgzd3V1WnkyamhIMHJOeEVyZ2pWTVhOWVl2bElwZ1dxaHFtM2NXTGtjZHZRY0dzSnJacGpycDZkNW1TaGVmUW9uWmNhRndSRlV5d2dXN1Q4S28xLV9pWkx2VXQ0R3RBVVdYWERZV2NBMTFDeE9aMktlUFdoMVNORV9JR1dIbWVzdHZOeXVyNzd0b29BQ3BSd1ktMjlUSTZ2SUtyU0dZckhwQVhlLXpfUWgtaDFvWElqWFczX05vX2lCeTR2YzhrbGdrdWVIRWJqREF6UVN6dndBcUs4SEI1RE3SAYQCQVVfeXFMTU5HUGRKSHB3REhxZ0dINklrWlNCNjIxZ0tGenZILVZZMHZjVFprWVhOUEVDc0E0YnlOTkdHcEp4akYxWWNMLUhyeU9iOHZOVVVlM3FtLXRwd2FmRDhfSVlOMjl4NjRjeERIekZSa3JIV0p2Q0tWTTlENTdsN2N4bHk2S2g2QldycjNvWnRlTzFnck55RHhFN3A5eDdQRmRhbngwRjBELTExVjJNckdMVURPQmxRZ3dNSDFua2ItdkZLeF8tZS1sa3I1V0J3WWpqMWdnRU9pV0M0NnVKcnlGTFlGeDZ3bVVNNUswR1VQU2JQVkJveHVQendITEs5cXV2MmhkX3A?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:36:01.652791",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Amazon",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOZUtYMHFFaWZvSUFSQ0RHWC1YalI4TVJRdFRLNTB0MXNkckh6YVpPNnBxSVlhdldfU1VZRnZhRUw0bmVzYVEzbG1zSE9IZFNtejljeTQzN0o3alRJaG83cjdvLU9PUHktcXJDZlJsWHp0M19hblhRRjFfcTJxZUFrVFFCQzVFb3ptWGhHQVJROGY3YUxWWHUzWFVrb0hDWlNHQ3ZFZmVvRHVRcVptNTFSQk9aMkZFVVI1ZFRzTGlyd3doYjdfRF9MUV9Cam5OQUxHQ0VaZHJ5bmxWSVnSAeABQVVfeXFMTktRUnZ2ME5IOV9IZlJxLVk0VnZOZHhNRmlQaGtMZUU3dFNybUtGS0hVWU1zYVZJRTRPdUFkVTUyNlMtWWNqRDNPaHJadzVadHVMUmRjWDFQSGdxckRVeFJ1Q2c0NFJWOE9CR3hnaklHMjZjX3dWZ3lNRHVRMHIwbnRPN1B4d0kzLXVpeG9KcHhCLWJabHl6SW9mT0lnRzBRS2llUmNoYldCblpjX3JON1F0azJnUnJrbnBZNHBsMVRKVDl2RUJlTXZSdVpveFNpTTNxZ0haR0QzQjJTOG9NSnk?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:36:01.686795",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Amazon",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOOHFFekNvblViSUhRand5RG92U3RYQ083R1ZBallGcW1vSUxscWlfWjZtZ3pGUnU4eTRmQXZ2TzNhd0dFTmZxWUQzRGNETjk3eGk5ZDNObUtFYU5VbGd2NnpISm1TNmxES093Y3FhUUhtRmxOVXRVd0ZDa0l2bXBVR1hlaUpZbWxHTGN6MmU2ZFlycFdJNXZITmFIU2RfaTNHVFBmdTA2azc4LU1BXzBFSXJ5aHlIZ1dpdHM0Q0JWTnpZSUZiYzhabTRBcGc3MVhLTS11SWhaWVlWai1Ock1EVmNZVXhIWHhIOUtrUDg3SG4tenEzdVpNSdIB_gFBVV95cUxNclJZd3NLQUJzZHctMmxTUmVUQjgycllNdFZDcHhmUG9nMG80RzRZcTBqWTk1WWd5clFLZ3VLNWN1ZmxMbVlnRDhzYzdKZUVIUTkzd25ETG42Mng3VFRLUUZ4LTdXTlBlbFZibjVXZ2tjVDU2dWI3WGdocmJQMllWRWZfam9oNW5HRk9RUHRuTW5pNEdJOTc1SXRJdE5GcmNZRnVtNlFtVjR1OGMwV0R3VUg5MDVYRVFmQ19lU3c5ZGJSQVZQX1JZdC1yQVNUaVRabkZLRE0yQTNfZ0oteW01VkhwTXRxbGV1cjlyVVZyUHpyblp1MEQ5WWpjLTk4Zw?oc=5",
+    "matched_keywords": [
+      "expansion"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:36:01.720790",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Amazon",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQY25wSGFZLURFNFIxbTFMZDlzSHR0TGJXMTBoWGw3dkxwTTR0WUw5X3k0aXFPX3A0MVBDbHpEdGFydTJRTURvcjRfVXFxTjladjlMU1llVEZ1TDdvLXUzcTlabFdiejV4RUdTUFdvM3Rkc3F4eU1yZUItdkctTGdJOFM1YkJzMWMtd3lRMUpLbTJ2dGxPNXhHNEFnYUh2cnBxUTRHWTEwMnJ6dEZzN3B1bm51Y0RaNHpNZjJHSjRYSzdncXVOSHdXWUdwOVjSAdIBQVVfeXFMUEhQV1RFQXJubTVSamJMd05WRU5PcEE2eUFqREx2S0FwNnNibHZTcnlHcXducE5fTXJSYjRacEdsVUZPRWlZVEM0VWItQkp4T21kaVFyUlQ0dmVXR2cxcC1fLXlxYkZjR0l6ek5lYkRyVXpoWVd3elloUGppLThNaXJkZ3Q3alZpU0ZiMU9nU1pib1dYZVdna3gzbko4bF91dFROSzUtUk14b1d6N2U2eWtaZDRpeE9aNXlqS3RMc3BER0FUWDVUV0tPSlhlY1lVeUZ3?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 70,
+    "detected_at": "2026-04-19T17:36:01.752786",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Amazon",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNb2J4ZTY2SFozNjVxSm5FREk2aFdRc3BYa0tJQVN6TXl6c21FYXZ3dEs1RllsaUNxRDRlcGJfcFB0czJUckJlRF9DTXBFNDU0aTY5M19XOTlDMU1aVjk3cEpKY09qcjlSZXRlWUNGMVhldlVRR25pdkI3OVMzUktlc1JnNEs0cUY3ajlfTEdEbjB6dzJxVThEdmZjVnV2MzFkZ2RNc1ZWTzUtdFo4N0ZFY3ZCR0tRcUNiTlJISUpEdjJlejd5NW1Ub191TlY2SXI1c2Y1b1VFcGRsX1hGSFNrQmN1ZG94c29PbFE?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 70,
+    "detected_at": "2026-04-19T17:36:01.782789",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Amazon",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNbVNfWC1ST1R1NjUwb3JjcUtLQlpXMFpMX2Z0U3NFTlc2X0g1NEdXRDRJc29mTHZlNldhT01iTDZIbnhyLXlIR1lsd1FYcHpqd3pUbEtKVjRBajdLMFNzOFctaUw2dFZDR1RKZ2t5WHRrbU1vQjhOVTAtRmMycnUtS0t5V183SVgtM2ZKandBQ3gzT3lVa1BER1VYblF1RXh5Mmg5NXUxTjZLcWx3a2pIaVpUVzFvSXBWX0Q3LVBvbzJUd1dfMUx4b2pZbzZObmY5NVNTOWdCY04tR0UwQmlvTHp1d0JVZnRKRWNvVFhybVBZYS1uVGJpWFA1N2Fmc3BqMXFZ0gGAAkFVX3lxTFAteHlURkFZa0dDOUF1MUxhMzZOVHF2WUFMRlgtMGFLVzQxRGMwcWZUNVBuaVJmYlV5bUhjNy1NRlBwcHNCRndvNWRHdWYzZ2lESkJqY3QwUEtjSy1aYlJ1TXlrRkRPYmJldnFVY0tUSEY5QXBJY2NkQS1RZ0FOU3p1Yml5S3ZTN3ZkeDR1aDhFNjZXLXRCNzk3d3FxSWJxRW5rQThqTExMdkJNbDk3SU1QRnFJYW5rcGV3cncwZjd5STZ4Q1R5ODdqYklwZDZvQTJkUVJ5LUtQS3hUUTdvRklIZWhWMHBxaXRKSGp0ZzZlcnBoN1hBdk9JTEhVTW5ySDY?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 100,
+    "detected_at": "2026-04-19T17:36:01.815898",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Amazon",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOdkg4eHRrTzVwRTFVZWZhN1BhTWZSY0RjS2RUdzFaY2N3VlNYTjNpSEVRWnE5STZGWTd6Rk1iNVhLNkpsUzN4ZTBOeWtDZWhzUVF6SUE2R1NCdUxrNThubHVaS0NIMjc4XzAwajNYMElyS0ZKZkZfZHUxaDJPMFFRaXpFeFpSTXkzRWQxS20yN2FTQWFmZWd0eUdzQkhLTm55dFM0WTlsblAtdmVVS2g4WUM2bU5NdkhoMmo0WVBic2N2NkxRNHFVRWdkNjhqWHBhTjNpdFRrLW5fR3JI?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:36:01.845870",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Amazon",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTVFtUHR3em5hS1lPb2IxNGZFb1dMOGZ5a2hEemJNdWw1b3I5RFUtMmZDVUNsMDFLM052TUZleXM1UkQyMXgwajdZbFIyZHo2TnFsOFZ5RW52cUltNFRMOGljNE5kZ2lEVjZSWXpPeURid29BN2I2cC1Fb3VtOENRT1FRUVFFTlpTdF9Oc01ibGV6MTBZTmpkNFlIbEJPc2pZUF9rQkZ0MmpHYjg?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:36:01.874790",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Amazon",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTTRERF9BRmx5NEVGa2JURUpXUHpqcE0xbmJES1RBb3NRMWp0MEczb19fam9hS2NzWFJ1M3Y1VzczQW9QY0YwcEFmYVJHNnQ5SGIxczZhbWJlaEVVazBaY3RsOWg5QkxBeEV6U2hRLWE4Y2RadlZvQm5CWkdIUktxSnpZQlV2enR0MkpmMXFCejFaQWFibEpoSmF1ZEx1T3lFQjNV?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:36:01.906788",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Amazon",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQTUh4U3NhLXR2a3N6NEszUUNKRXJUQ2YxWHpTVnJoakpiXzJKdndoUndSS05Bdl9KVG5WUGhkc0pkX0tKTVhrS28wbmpoTzZ3blB4Ulo1NUpnRlgwaDh3MzN0QzF3QlpROTk4d0t1UHR6a0xCWnBFTFo2VDFjNDJZWWlhVzBvejlHQ3pKcDVFM0c3NEdWZjAxcXBNaEFDN1lpdHVHaEl1Qmh1OTNKZDA3ODZwZkxKelBsWF9lY1dkZGgxTS1sSkdyUVlZUFFtdnZCeW5yTmxMaUpsMWNHNGRTSXZ1VUdjZUlWaUc4TVpaU2RhM09DZk9Z0gH8AUFVX3lxTFB2ZGZQOW5BWWVBTzN3RGRacUZtVHEyLUNKYjhZTEloV01GcElPWkw0MFg4MGthVS1UMDhfRzl5ak5FMmJhbjR0eG5xUS1xMVpFRHg3WkxNVTBGX3d6SzVTTU5FWFlSYXNfc0QyOUUzVFFJVkFLREVMbHcyZ1IyUW53QnFQZC1YQ0QwdGtNZlBpRDNta2RPYTJUcDFkTExTbjFYNzU2MmZRb3gtYjJ0VHlZZWpZRmg5TUJwejZ5bnl4bk5ReXhjM0Y2dUMtTHRGbHp1bFZJeHJyWXR6V0hDUlZnSVBIdmgwdTNpNUhCXzQ3OTJfdVVib1pLb3Nsbg?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 70,
+    "detected_at": "2026-04-19T17:36:01.936790",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Amazon",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPeGJFY3FVaktWR210MFhoQ0h6djRpV3lRQzNqZ1JMUGdiZTJXdENyREhhWHZJdzR5RDB6YTJkNjBSVVNmZ3RSQnlybWdlSWRUbkpDWEhiOTl1LWZJX280QWV1ZGFVOHFHU2M2WEZLNTRFZ19tekNJQWwwN21JRGNIcGxISTI0TmpHMndlMmtGY1h6WjNPOEpTX0R3Z1hGV3VzNkVIQkg0SWxNcmM2anIwdDFEZ21aSjN0eFF3LVJNQWxmRFBrT241X3NZQzN0N29qY0xaZHFmWWJQZVRZNVpXa19iSUdMN0lpbHhVbVpGZ3NRc21NNnM4SFpldkbSAYICQVVfeXFMTklZMGR0eF8tUG9ZZGNTd1pvU0lKbVRJWjAxUDR4WHVMUzVaVkkyMkZ1bVYzdnp0a3F2RzRiOU8taGJuOVVuZWo0U1NGazRiaEtveS1GWnNucC02WDI3MnNIcFAwQjNZRTk4M0pyaE1uV29BenRGQlg3eWRUQTNnZ1lsLTdJZndDMXJSVGs2eHAyTDhJX2c4YlBERVRwdTR5SGlSazUyU1FQdUY1UzQ0bnY5NURoTzRuTFhUeklhb0xQMEpiS25ZdFA0MEQ4VkRxMlR3NFRMNjlFamNWQkoySlRQSDBPVUlESnlYT0FkZlNKTUQ3cURRMU1vOWpJdlZtNGJ3?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 70,
+    "detected_at": "2026-04-19T17:36:01.961897",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Amazon",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOb3R0aTNIVDRtd295WGdnUWwyaXQ3T0ZGMk9oVlZyT2xYLTBHS3pDdmZrYlFVUEN4MDA0UHk2NEx0UHhiS0l0OXhqRjdFTEM5MWFEYmNNM25HRW1vSW81clZvdlRnZ2t3RmlVQUY4ZkNHWUFiQzlpUWt2ZDFIZ25vZC1UV1BEaXZzNTJaWXZReWcwQ3M2UVZWY0szSUpLeVJpbVU1Y3dZc1RTUzM2bHlNdUJMZkVvVEtMN3c?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 70,
+    "detected_at": "2026-04-19T17:36:01.987184",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Google",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxONUZUVVAxYTRzcGNRRk9mMFlXNzBSZDI4aXVUd01fMC1lelVzSUdCOGtaRHNCU2FfZHNEaW15a29tQXRmelI4SmtKd2pESEpLZmZSWXVTR0xMMDI4eENGWHFKbDQ4Z2JKTWM4YTBNMHRhUmtER0V0RFhzcHl3OG9ZUnFrcHdtLVdfd0VwZnNYaHZlTkZKUU84NHpXRUZlQXRyNjkzWjJxWUhkNHh3bmZqUGJHOWFEbUQwbTlBNEFpRllkOE5mRVEyWDBvdTJHWng1MGZWeXVaRE5qSlBzTW4wX0JROS14bWwyckh2OUJuZnIxYzdhYm1DTWx3RlRaeWtMRlNuNjlHd0pqdDRfbmpPVTNjU0xUaHp2b2Mw0gGgAkFVX3lxTE5DRXdqNUcyMkNRV0xDNnUwZGhIMkZEUHl6OWVNczFtckZmbTh6MmpkMXZqWmEtbjJrLUp3bmh0UVBmRmpTMWRRSFhCMF8tMG80Vm5MSkp2aTRlWTNlQWk3ZDFkelF3NTVGN3NoVUJYblpfZ2R4ZHdENTFtUVZ3NHFKVzNOR2JiRF9XS3VPOVNVb0xzLUV4T0pBLWlIbk4tUVN0dF84RE5jX3hoLU9FZlVGM1pCT2NJWjZRTjJnaERqbHhKa1RwVmJ0YUwydi1nYU1UeVNibV93cS1iSTRWTVFYcmQ1MVZLc2tCR29VUlIxV0dNdEdseTRtX3VFeGZ2YUR0WTljV0M3S0NvZG42NEJzNmEyUWZ6SWJVZC1ZMEd3Nw?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:36:03.754350",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Google",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOT2lybFRMdkdndUZJb3o2UlFxWjFzd0diTUEycVVLb2RtUGxIYnhDYTVubmtZbW5ERmpyOEFRUU1kMnU1d2lVdURDNHJYNldrQ19SNTluRGZkSExLaWdFS0xNc2dIdnQyOGFSQTd0RlhuZlhuS3A2OVQyQ1ZwcXZrWGpqX2tYbTVvUHF4WW9kQURlMFJJbkRmNDZVV2ZiQ2M5MlBQZVdoR1ctRjZXRFNtM2VOQnRrWmZTUkJtMmgwYXRJcEZkd014ZmpTVFhnejI4M3hDZjlrek9nRlZmODltQjFMSkoxSnVkOHN1LWxR?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:36:03.761344",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Google",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOMUhmMEpXYkJmS2pTUWJJYnhHeUlMOEY0TnRKZ3EwTFdIZ2xlcEJ4My1VSlZMNlZUQUx0WUNVMndmdzFsamZ1SExRTUMxMV8tOVFST2xVNndvUE5xUkNuT0lhZUJPX2wwMkpUajBLZXY4VnFFdE43MGpxaUZfNEdZWE84aldxd1FiTS1LdWRPQ0tibDN4Tk9HRlFvV01rY3ZhYkdKZkJMYzViRDl5aUxrbnVUSjZBVHdwWFcwMHBfSXdWWG5Od0F5cGJLbXhHRHZjUlEteHRCbFBTTGvSAeMBQVVfeXFMT2VkQW05ZUNveENPUHpOMXNtRHVpN19uZ2p0OEJsZk51Xzd5ZTQ3eXRjTUY4Z3BDRm9paHhVZ2R3Y3kwQm90aVNiTVdpXzgtTDZEZGhMU1hyOGdBa0ZndTVjOF9DRTRWYVN3a0hQN1BhQnc2WDRxUVZ2MnBPRzYxWEJud1pDVlJwMUNDaHozVVVIU2UzSFJWMWtsRkdSclg4aENXR1dCZG9RS1BiT0RvU3ZfbXRmM1RzM2E0NVpNcnNKZ0ZUTG1kdGo0Qjh0c3NXbXFLSHhHbTNldUdDNEJVTVhWVDA?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:36:03.793356",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Google",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQY25wSGFZLURFNFIxbTFMZDlzSHR0TGJXMTBoWGw3dkxwTTR0WUw5X3k0aXFPX3A0MVBDbHpEdGFydTJRTURvcjRfVXFxTjladjlMU1llVEZ1TDdvLXUzcTlabFdiejV4RUdTUFdvM3Rkc3F4eU1yZUItdkctTGdJOFM1YkJzMWMtd3lRMUpLbTJ2dGxPNXhHNEFnYUh2cnBxUTRHWTEwMnJ6dEZzN3B1bm51Y0RaNHpNZjJHSjRYSzdncXVOSHdXWUdwOVjSAdIBQVVfeXFMUEhQV1RFQXJubTVSamJMd05WRU5PcEE2eUFqREx2S0FwNnNibHZTcnlHcXducE5fTXJSYjRacEdsVUZPRWlZVEM0VWItQkp4T21kaVFyUlQ0dmVXR2cxcC1fLXlxYkZjR0l6ek5lYkRyVXpoWVd3elloUGppLThNaXJkZ3Q3alZpU0ZiMU9nU1pib1dYZVdna3gzbko4bF91dFROSzUtUk14b1d6N2U2eWtaZDRpeE9aNXlqS3RMc3BER0FUWDVUV0tPSlhlY1lVeUZ3?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 70,
+    "detected_at": "2026-04-19T17:36:03.824354",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Google",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOdkg4eHRrTzVwRTFVZWZhN1BhTWZSY0RjS2RUdzFaY2N3VlNYTjNpSEVRWnE5STZGWTd6Rk1iNVhLNkpsUzN4ZTBOeWtDZWhzUVF6SUE2R1NCdUxrNThubHVaS0NIMjc4XzAwajNYMElyS0ZKZkZfZHUxaDJPMFFRaXpFeFpSTXkzRWQxS20yN2FTQWFmZWd0eUdzQkhLTm55dFM0WTlsblAtdmVVS2g4WUM2bU5NdkhoMmo0WVBic2N2NkxRNHFVRWdkNjhqWHBhTjNpdFRrLW5fR3JI?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:36:03.852249",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Google",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPZlBqcndIY19wVldwN0xLZWViR2d0Q3RMT1lOa0wzckJaaF83TldhdXNRSkdTVm5KMHgxVGNVeGx4X0NOc1RMS2xIVDBEeTNGd0RGRXJGc3VpaUViSFFrc1FJQzV6YVpjWjJXWm96MjFISG5rdTA4bk9zUDZDNi1Jd2h3NExjMHlUMnNrNTdxajNTQzZEN3BZWkZVR0FkYnpZd0FUMGthVmxoaHhJUDhTbk9RLTl4aGIzQkFhTklBU1BpYm92R3NxUVZxVVVFVFpMVnpOdmh5RXE3X2RhQkd5NW5La0NPT2JnWWVLc0tua05WX3JHWEHSAfsBQVVfeXFMTVF4ZHdaczdWd1NocnJyTEJ2TEkyaDVUVHJFOHl6RENGdTVRS2c5X3ZJdFlMM2xCVDQ3Qlk4cWVNYUhRWmNMWk5zXzEyX1hZQTV3aXFLazBlZ3Z0Vm1tQjFrUGVjQXIyTEpBTVdhbkEwNF8xMlBxa05ScHcwUFV3OHJ5dzZPV1pRRERkVnRYSHdTUng0aEk1T1NLNGtNNXdWSjh2d2tTN1pmUGRDZTBqWkl5VERCdEhpVVJsQXpyZFNITXpmbVI5azdiQ0FvdUhjWnBsdV9EeVl1SG5NYXNERVZ1VEtrdU1ZT1BJNk5XRHdueDI4dlRweDJwd1E?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:36:03.880251",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Google",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOdzVfczFfWkNQVWotcWlHZVV4dWtUUVRORG4xVmRXQ2ZZMENqaHRKUXlIM3Buc3lEbF82YkNvdEtmSWpFM0FJQWoxRFhMRUhONWkzaHhuTTdrMEtfeGlZOWotcVVndmc0bldPX3BpWmVDaTJNajNIbElVNFdrZmtJUjJPVjllSUxqS1R0TVVCYnp4OTlTbWhFNTFUdE0xdDBNb0N2UC1CRzV1aW5uRndOMUlrWHFxdEtzem1fYTZ0VVVRY2ZYcnlXS1dGalZKWGotWFZJZHpaYXNZbnpobXRxNGI4dlE2THpmSk9lZXpxR0Rpd9IB9wFBVV95cUxQWmw2R2YtT2gyYjY4ajc3MFlVbjFIZFBaYVhRYWFzNFdldGRGMmhvb3paRXNwcWVDc2ZGMzN2S3QtZEs3TmtSUDZ1dUZKd0VDVWxZLVFJVkNhRkJQQTlLeTVDV3ZwY1cyeVpaYXlmS1FPT2NMdGJwd210QWY5SXpfX2pQRm82NldvYTRpaWZuOHZZNkhaWFdoOW9LLU9Kbk1OTkFVRzdJYUM1SDdyNHdhbUR6dEQ4Tk12TGQ5eTN5ZHc5ZnhWblowUEVaeWVDcEtBcWJnS3BUdm5aQkhMcko2TDRabm5NTkxqaUZrNk5YSnBRZmJvWTl3?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:36:03.911344",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Google",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxNTnZtU0dfRWZkNi00Z0JBelRfZlVoUVJVOHA2cFBUbGZfcU1mR0FCUy03VUtmX0s5MGtwWW0xSzRwZUY4MVhfVEZCYzloQnBtUkVtSzhocllORHgycUhQT0dwOFpvREgtOE81RF84SHVTVFl2WlE0aG5aSjZocTVNZFRucWZVVFVzT0dBem1VcUd6cjBrT293dzdxcUNNbWlCLUxOMU5ERzJmeHlwMUZnejNRdzg5T1hFX1d5Q2tURzJOU0Ezc2R2R0l0b0gwS2lzcW5vSzhsb0g3WmZOUlVrOWVJb1ZXV2o0RzJOM3ZzdWQxU0NpVk9jX2tsaDZYUXJIaVBlakdjY2hXRTZMMDV1bGdEam9GSWI1RFJsUXd6TzRSVVQ1cWw0bWR6ZEllc0lsdnZDYVpZLVLSAb4CQVVfeXFMUFE4aWhESnNoN0Y4b0kzYzlqTUZFaFlicU0zQjFFSnAxU1o4Nk5aQkMzUW00YkxJQlBLTm0zOERJNE03VC1GZTVub3NLQV9sYk5aMFh0WDN4NHZzTzBoWkFRT0UyWkZjbUkwc25KbTB2SmhvUVZ3NERwMFl3Z3BSaXdva09SRS1vUl9LbllSMDZ0TWd2OFVFQm9tY283M0FWb3B6SmUxY2pqU25wZllmRXJtS2lxQy1mcWprdjdkZ0p1bzRySkVrdFZMSEFTWDJaUEU5b3BPUXNRWGNVOGFMb29mUHZieFhBeEdDdDRORm44cTJpcFJhR1AtY3FRZHdobEpfUXU4M2xBemI2TU9DWFJkSTdpQmhuc19KV0F1dVVTMGtvdkh1cGxfXzBtamtQOWd4VXI0VGJHN2NQOVVn?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:36:03.942355",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Google",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPd0lHTEFBTjNtZVVNTTVTN2F3M2RSZExydVFFR3lTZGpXbDUzRjVET2U5ZnplTkRrOEFjR1pGcXRPejFzSUlVWkpuazlHWjdtQnYxN3lzSmpqRGliR2pWWTJkRFdqNDlqRXZ1dVFYeUNTNjYwZ1F1YWdlc3cxREhCLVNhMGUxeUl5UjU0bmFjRm82cEpiVjdmdHdndFliX2JwMUVnTVBVQWFKZGJUcEQ0OVBQUXY0NjBQaEtvYWZfM1RSbUJrWjd3amctVlVYQU1KWGc5RQ?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:36:03.973250",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Google",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTVFtUHR3em5hS1lPb2IxNGZFb1dMOGZ5a2hEemJNdWw1b3I5RFUtMmZDVUNsMDFLM052TUZleXM1UkQyMXgwajdZbFIyZHo2TnFsOFZ5RW52cUltNFRMOGljNE5kZ2lEVjZSWXpPeURid29BN2I2cC1Fb3VtOENRT1FRUVFFTlpTdF9Oc01ibGV6MTBZTmpkNFlIbEJPc2pZUF9rQkZ0MmpHYjg?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:36:04.005265",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Google",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5Ybmdhd2F6NVpkN3E4SVJVVG9UQ05kOGdWeG5McTFPd2xwdUM4QmZJZ0FYaVFsVVJ5X0hiN2hLcGMtR1BpaFRRUjhyN05wZnc0MGJPby1KZXY5SmJLX0pleGlYOWhSTUVPZjdLTVpUOEVpd3FzSkhNQjBEVm96bms?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:36:04.039254",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Google",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxONE9zb083cXd2aWJySmw4YnY3aU9tNERrRUtnaU9SRnVpY0VheWpWMjZfX3ppQlFRRnkxVlE4MG1Nd2dfNWJSaFlTalV1ZXRVYm5sOVd6aG1NREE2WlpuS0d4NHBHNHVqTnBXRFFVemc4bkVwcmlYcTkzSzA4cmx3alpIcDRlWG1Eel9BUGZCVThHQjVacnNOSmxjODBRcVJpbXhWZ0xrVWpHX0RNbjBzaGl2NUI3d09FcW4zRTBxNFRhRzR4QXV4RDdVcGxBN1FxaDc1VzNWZS1jcHB2R1dER05CNDVtTVVCbTFhbk1IVmltc1dkcllrY1pObjVfWGVDY3hRNV9IaWVtTzdZeXpGY2JTV2F0UUtHbE9yWE1ZT0J6QkkxUHN0U0s2WllaMWNYTHhaaDFlUEXSAb4CQVVfeXFMUEN0RWltT1hjM3N6T0dkSFRMdVl0LW5RUW1zZk1jYVc3YnJGNWVTX1hHSmFpZlI5OHhTUXJoWE1IYVQwdzNvT0VBZ2ZnU0hDVjVaNnM4UDBBVm5EWS1US25ZbnpfVm5KbU9VanNIMm5EYWQwWHljZW9HVk4wNTdHUXRzY0h5cFczTl9LaU8xT2xDaHdmTl9HWXdZaG5ibEJHN0Y4N2t5M0xCNHhpWkNLMThyTjBETXliVkpmZHd1a2IxRkdlLWlZSGFMNmV3LVZieHdyX0RVRlNBS1Jsak5pUGpQRDB0MFo1WVUySGhKdTVCa2pIdHNLcGZxN21Fb3g5dEphNngxenJzUzI1MFZkb1R6SVJhTkJfcTFVaWM5RWlsbnpwVTVHZ202UnBKamRBd011YkRwa1pzdnNVZnB3?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:36:04.071269",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Google",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPaEFEX3BuUWM1Q1hXX3VXUVFsS3VtTE1ScjFkSUp4ZGYyZnJzLW9CdEY5M1pXQkJBZWhRdGRxY2FSbURrMmVmeWlUZUZDSy14YkgxVFZnT1M5N0dNYnRlVWdtbmNZZHp0bnlmVDhUYWZRWUlKR3FJTG9TakdmeFJzTTNscWlCT182SThaYXVQdG1UQzhuQXZvVzdHc0hMU0x4Ti1IbUctcGJEUTBXUm02T3ltWGZiR1kxWm5HVEhIUExsd3ZRYTViZ0hlenhHOUlSdkNjZ0VUd0ltVVZJZmlvVXp6bXJBT3ByR3UwRjBvRUdTTWxkcy1sZGtqTzE2Z0ZiV3hMRWNR0gGLAkFVX3lxTE80NUNnV25xN3FhRjVSVDBWSExwWjBkM3ZOLTV2SkJiRUFPdmVEU3VzTnM2UWo4Q0MxLXQzSDk0MWpNN2NpVENhZXVJS0tLSzJYZnlEa0FhWmpocVRpWlQ2eTZxUGx2ZUNKT3RTVkkwMnhZYWNhTzhuMjlaeUFjNkk2aktlSFo2NHQ4cHpyRXNUQzY2NWFieHVabUdQLWRWTER0enNfM3VLWFNTOHJxVXd4c1Z3NVUtVmVUWG9oTEFGNldQVjFTdFVrN3FGN0FMbzZhZGx3NzQ0TG1MdEthcFM4bFNWZFhUM1NrN3NGU2VrdWRFODVkU2hGeFdEY1BUcnZLVmg0dHZhazhnUQ?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:36:04.101252",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Google",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOTTE5UU9tbXYxbV9WeGZfSDh3eG9ORnNFUHI2UFo5UDNnUG9KOUJ5N3F5bHZIb3dlSHVVcmhqdE9QdWhaUjJJUklBLWFVeDhsZFU4Rl9uWGxQV1hBajJKWm9NSGlBR3I5NkhzVzItWkFPQkRvV3VkcTNYdU1UWm5NYmFJaUhvZXg2SDJDSFJQSTJtaFdGSGRCNzNlRzVXd2xNMW1qS1FibFpMTk5PcjhBcDlFYXI1ZS1rVXZzcExrVXhlXzJtZGtUUjBURjFicm0xSGtPQ3Y3bk5ySEgtWVRvMm41RXNaaEJNdHpOY3lManZXd9IB9wFBVV95cUxON1RKUjBTZm9PUFd5VkpCN3FqanlaVW1JYzZnYnNrRGJlN240b2pvOUZOeWhpNUEzVTRRYjdiUkdHTGYyMDlrak9sa0Q5S0ZqckNOdWQ0LUVYTWtXSFA0SVFXWU4xUjZFclhlNzg0YW1ieXVoX0pPMUpUYjZIaURHejJxeVRSTzdBOTBTclMzRUt2Mi1TaFVpSkpIU243VkFJQTVoMEZNNGVwd0diWHJpVExuWlZzTjM0dFZEOXY2MXI3TzJUWnBCVjFVUDJFZGprckRyaUxkcmIxX0lqQlNYN3VEVFZ6cm42RzdUaS13VHJ6STZ4UlVr?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:36:04.135262",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Google",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQck5uSGF2WGN2d2FqSEQ4ZFd6Y3hKc2kxcTZLUVBmUlgzQzJvNUVqdXhvcVFFcVgyT3NBSzJWamh2UXdGR3c4TDdrX0lVQ1BnTjltaWt5Q1BHWk1ySDI3dHB1cURRNXRfcTZucllLZ3czeXdGd01lVXRURWtSUVpNQTgyRGQ5MXgyX2laamFlMkg1a0hyLWYzbVlyQnVuSVJvZmkya2RQZWdWQzlVa2RocUdraDR0WGt2MFRXY1JoM0hySXdFUE9uXzJsSzRkMzF4OE1aRWhnVXNtQmd1TE930gHkAUFVX3lxTE1nclFxMVgtN3A3OWg0dHphMmhOSlJUVnVjMk1mWG1ERmxfNXVkZE1VaklOQU00T19oY04yYTZjV2t0ZVNsY3UxY0VpUm80cEVXZEJ3SXdwUGd3OUFpZ2xGeHBQWWtUOVZjOG9RLUNib3pYSW45Qzg1WWpJQnRBTGVZLUo2SkF0R1l3cnpSSE05WUZrc0JCODFKa0NuWVJQU3JsVDJQX3N0OHBmQkl4dzBLOXJUeEJ2TmQyeVZod29fRnQzTFo2dVVvT3BHS2l6UDh4TzkwVEVpeThNMjhJajdpX0N4dg?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:36:04.165302",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Google",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPLVJDZi1FWnZOTFJHblV1dEFSVVc3UTI3SldxZXFjSzRmWF95TGllQ1VsbEw3SWx3eGhLWWFxd3lCQW56U2hrRl9nVWV4RE8xcWZVS3AtaXN2eDRyZVh6T0k3SzhjUEVZYWQwOTJEVWxELThPMzFLR1Vlb3I4OUM4VURnZGpfeGhfOEFPV295U0lOTVpEeGRqYlRheU9BRndMUnBtU3pIZDJUWXdpR0FrMEtTMFNkdFBldTk0c0s1SmhWWkZqTnJoWVp4MWVDM0gxZGfSAdcBQVVfeXFMTk9zLWNTUXFscjZMQzRiUWxHNTZLNWN0RHdQSFJvM214NlNRSDNuZDJoeHBQZWw5ZEtvY1hLRjZEWnFyeGo0T2c0RVFYRmJqTVdFa3FDNXdoR0M4MDdfU2NpQV80Wk1UMmF3SXhfWHVCT1p2WWo0VTkxbmhUOS1XdzhCWGU2TFdDU0NubTRfSlBjSTdPN0hfbHBPS095MXFKTXBuYjRKVDNUQ0wtcWFYZ2Fsd2EyV3Y0OFJKNzQyQzJLcWdlbGJIZnJwZzN5NEJMLXBYRTBDejg?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:36:04.199341",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Google",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMingJBVV95cUxNLWtRZEpHZHRHMXg3OE9kamh2MmpETExIeWloZWxkTnhGVEpLS0wtOWRRZTNORXZ6aExKT0RidlUyOU9DZVFoYnM3M0tYZEJvWk9pQkZteGRCdnJtUHltT3NQRk1EWjFtMW4tbldiLWxCOFRJVUVFLS1KV0JkR0pSZFlBRm56UnZXZ0J3TkxxbVpNa09ucHhKYzJvNE1FdU15Z1hpSmhWVGJKYVdpalZrWmNiMW4tTFZ2S1ZXRzdremJmaXY2S2NZNi0zLTVJeGdPbG9yOGdSTU5IcjNudU5meUJsNVFGN2EwRXNSanl0Z29wNGVrUi1HVURueGNUa3dfMWpJdm0xY0c2MTlWR2JfWi12NVZJNzd4b0tRY2130gGjAkFVX3lxTE9QRGVfai1WVnp1VU1Lb09IZFRmUXdDaXRDV1otd2Q5RmJzb0lxME42VU05ck5Ta0lhcjBhRHZrUERwYWttZFlrRkFYZkdDdERvS0J0bWtrVldqV3JYcjdaNFl4NFh1eFdOR0NmMWV4d0lNdWx0bjBYaGFoRE9YRkhuOGJTTloycGt6bUZhSjdMeUJRZ0NCc2JKMUxoVFNGTHhzVGhyUUVLeWFXMHhWLURhdnJqby1TREoxbUhiOGs5T01kRk9HSXNZczlWcTgySVVDVXNDSkxfc0syT19NOWpKbU1CNXV1WV9hSVEtT3FfUzN1bDZKWlF6YUxyMkJsZlh3MnVmWWFDSkJNQUNvejVpMmlRbnhfLUU1YmJVSmtCUS1fMA?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:36:04.230256",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Google",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPaWNWTkNCUHk5RnFhTXBGWjFrcUZKTlhnT3lqOVUzenRWb2J4dmNfamNGV0ozWmpRdXlXN3RNZTc0eDAtYUo1VVdWX3ZLVHgtVm1ET3A0aUVOOHYwRG1CeWhpTHU1TzBDSXpCRm1IWmMwbUZDdGctNXphbm1DdF8yU29TOFhTYUJGLXduVVE2WmR3WlJWWXVRdVNJRDQ5c1NjM05wdUl1VzlobDZvV1RXa205SkpTekFTSnB2YktPazBDcGNOYWh1TzkxNkhKVjl5Ulo0MkJzb1pTV0c5MjktVE1DNDQ5Uk1CSGF1SWdvVG12d3dt0gH7AUFVX3lxTE8zZVJGY0xWTmc5ZGdUNnk2d2ZhYko3NERid09HTXU0SWVpczFSWXlXYmpFZkF3MmFCbHhISF9IZnVxSGZ1blRFQ1BMZGF4V0wxWUs3WFFQQmNuUUxDV29wSXRhOVFUdHQ1RTFzVzBPc0NrWV9nOVB3Ni11UkppZmlxc1N4QlVPQ0lwWmxGc3UtbjEwQXppV1FqbHdOQmdTY0pmNDNadm92cFptck5obGJFTHNBbWo2Y3BVWlkwSmFqRDk0NVBCanNORFJsSmdBWWlLdUdwQ093QzRGMktkMU5ocXVMV21LZndqNk1rZUdKWVpPTDdpSWloLWdR?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:36:04.259250",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Google",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORGVRMFZwTlpZOFVFMF9TTng1UDBCZUl2bkh0bHFoeUhCYWxqYXQtRTNxN1QwLXpJcWZSRkVLb0JKbHV5M0ZfcTF3bFREcms1OVlzX2M0eU1weFZISEVDeUVBdkgwMkRoajNNQlprM24yVW1EM2Q5bHhUdlRpMkQ0WUNuVGFSMC02cTNYc1I0SnE1OTBEeDdBYVByQ23SAaoBQVVfeXFMUF8yZWxITk0xSU9mVUpLZmFSX0ZDdzNCcF90enF1TUFjZHZMbXViZ0lUSlRoQmt5d3E1amUxeFZzSHpZOWVzRWhzOGhoN2FDcnhkTG10LWF4WGJmZm5PS1RvSGtQZVhKSmJIUmk2UmI3WDRJN1BQMFFWREF1NFFENkZHZDFXME1QX1dlVDhwQ05yVVNXeXBlU3RNa1lDSllpWVU0Q1pISVlUNUE?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:36:04.292259",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Google",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPand4ZTI1bmJxeVJmelZBV2I2amRsTkNKR2ZSajFqbUp4T2l1ZjQzNTJ0QkRadG9pOEl4TTYxY2gxVHljd01VWjk4OUxXRjdkSWR5em5nZzFpVzQ4WldtaTlfb1Q5QlM5LWtDRjl2WTA1VGw0aG5mRVVSeng1dW93NzZjZ2E3aFJQNndwZ2tNNlU1VEN3Tm91X3p0SXZ2bzA2Q3N0SUdGSFVvSE1qRUlHY3NkakZxMHB2TUdkZVFSWUJqOFZ4SzBiamUwb3ktanc4S1k3RDJBbTgyamZG0gHiAUFVX3lxTE9DWjJhR1hod3ZSaWx5RWZIdlRWR01TX0xTUnVqYUdYNnJ0RFpHOG5NWXVlY1QyWFdqRDJUREJXNGlZeXlKRjZ3bWNxb1lZalNHSkJxNkR0bTNqSWtPb1hjRXYyT09idHVBYzF3U0lvM1dkR1R4R2hsQU80WnlfX1p3ekFYa1MzX3pTejM4ZU1KdHFoR2xFemZSNl9BVllUUFY1a2xRbzJOYkF2VmJZVmViRXVPdWdKaFc3QVFtSkk4dmFGeHoyY1NXVDBDYlR5Und5TVkxLVdweGlGd25VVS1zcVE?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:36:04.322252",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Google",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQcUJrajlzczRGQTlPXzhsVzFNWG9uOFB1M2lRVTl0c2FfUTU1ekgzdGo5MTVoWUl1alF6MjdSdldjcENESlhpUmtGdHJwYUhsdi1aQTl5X3VETnJJaG42a0xsS0hWdGRrRXBxbWl1VVFVOWxVTzNRV1BTRFhoS25xUGtRTVlJLU5IaldpQXJIZHI2OFM5dmFFUWNWakZUVUwybjZoNTBfZEF6al81WUwtR2lhSGN3VzQ1RWdzOXZ4bzVhMmdDYkhtSVVGc2NVMG03bjRnWjJpR293SVZtQmotamF6cDFwd9IB6wFBVV95cUxNZlNZSHY1NFQzcDhIOUNQR2RhM0dsQTFTZmNXVFVQYnlrV3djQmUtbFRXVU1QMV85OHJndzJzMGxGVHZ6RTJURkZBLXZXY0FtbV9KSTl6UEdicEQ0T2lUNF9PN0c5QU1ZZE5jZ1V1Vk5td09BanBvNG9xWjNWeU90S0JSLThPZ05NcU12bUZzeWFydVZSU1FGT0NHenhFVHlnakViZGhVM2dFVHoxcUlaTHBGRFM3RURBN1AyVWt6Y0FnZlQwQW1Hc0tPUGhNZkQwS0tRaEExNzNWRnRZZVR6MWpHR1BpZEJKNXlz?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:36:04.349305",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Google",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxObEJTcFoxV3gzQm84RnFmMVdUWHJlc2tQSU5wVk1ITGgtaFhaR1V0SjdDZGRBcm1oTlVTVWZMeW1kbUZDXzN5dGVtbjlkTGlldDIyNUJKRzQ4WV9IeFk4cGtxOHViYmh3c1cyMzdFd0hYYXpGaDVtanAtN0pEWEdMUzVSZjBOMWRjaTdSc1I3b3RSYURNMDR1RjZhbjZlU2JUQkpUZlJyWmZDbm5iamtvX1pwMS1HTVFDNDVsNEVzZ2pYaTJjem93alpzSkRuc2pVRXF6Q2dVMER6X1h6bkttUVkzY2RaM05zVTFIUFN0b085bUhHbFHSAfsBQVVfeXFMT0NjZ3hCWjJSVm9sLTJXT201UFV3YnBpQTdHQzd2VTAyT1k0bmx1OVNNXzdQUk02T3lWeG5BVUY1V1JxaktkS2tXb0Q1N1pOZVludjR6ZVdmYnJkeUdJQk9aOWk3dTNBamFneUwxV3Q3SVBSSHV1Y1pZeHlkd2FHWWdobGdoeG9WSUZxR0tubGl5Nmh3YlhIQy1Cc3FneE9zbU5XRjNKZldicW1aa2ZDVlJtMk1wa0ROZjZtSWZfWGl5TlVUdHg3UVFJcjJ4eTZodktTRFhNNUFUc1RMaHpURzVnVlhvcnZBLWJ0Y1AtOWlpWmFra3ZSNzZtdnc?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:36:04.378254",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Google",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPa1MxS0lieHplcFU2RFhub0tMc0JCSHhsZk8xbVYtY0hQWUVFM0NCbmpMMm5YbC1TR0FuMmdUbjduV3BDOEg5TVZKMUhxdXFIUTBZUlAtc0ZjLWEyc1lBNERBaElTNzlkaTNqaDhuelMwd0VtaWZpbGgwYVFmcnNqLS05d3lqQkp6MmZHd3V4WnVrYzJwLUdvZHhVOXdvU0ZMZVhrallPLTZ3dzFHSFhLZEpMRmNrQnN6M0ppWVZ2NDhEeTJwV0NidEJlLUdDSC1WV0llX2tqc2UtaEE4ZnI1bm9Ec3RYQdIB6wFBVV95cUxQcE9NcmJQNTBSMEVSQ0xNWXJzYlVHd1VXVlBzdmQ1ZmNJVWp0bDlnYnhxZTNHSndMNndUYVNpN2I1Y08yTEh0MFNQa0xJSWF3RW5XeVpJTUF0MlF1S3JrOFNZdXI2c1RmX3B0VHNVNDlSWlRFanUtdllGNF9hWUVLMUdoZ0xnYlBnekFJbXlzNkdQTGYzbjdDRzVnZTZsR3BmaXVaSV9xdzBYUVI5SzlxbXIxOXpETXpQbXhjQ1hfZmpBRUhrM0ZQTTFEUlFmb3dMNHh3R1lXQ3BOdHRfV0RvREdtRjVtc1dRdTVR?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:36:04.410253",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Google",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORm9WbTNrdmMtRDgwSnZqNktSa2h2T0hHbnBlQmpINmJWUThBVVZ3Vm51eU9HT1J1eW5LMGZpZEFoYXplbGUwU1pEdkI4MXVKNEhzN2dzU25vdjRXeEtWY1diMk1fMGY5dE56VHBzZ2xZcXM3UzlwSERQbjRFOWxKMlltcFRVYnVpcDlOckxLaF9kc0FkX0hTQ3FuY2Q1Y0daX1JCam9DNUJ3SU05SVQzQkcwR2jSAboBQVVfeXFMUFlNclJhaW1wYnpYMUJsUE5ObVJ6QTBiQTVHSTRycTlwdElPZkVzQmRHWEFreU5FOUFrU2hyRW1nempIOUpOWTJyZUFCUUU0dVhvMTdnZ0VPeF9WOUN4SU1DbkxzVHlCZ0ZFZF8zSS1PMlVReEREeTE3WVgxU05mM0JZQ2dDOWVlRnhuSXNkODNOdDdzeFRpSGRQNy11R0QwdXNOenJfdkx2T2lObE0xbUU4eTUzSTcxZXp3?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:36:04.440250",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Google",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNbkY1b1dFOEYwRXhMeGJWY1ZHakhUZmlxdy1SM0oxeWdYSHFBaXNfRV9qWDFyM3ZTN0dLcENZQ0hCcVJZbnhWMVVkY3A3d2hSWjNNYzZIRmtZZ2Q4TEtZTmxWR2o5TjhrbjltcFY5c2djR2pkbEZCQjZVMXNFa3VNUEFjMjBCX0x0UHNJX2o2bGNONkctWUZjRTdyWHNYZU5PZG9DWUFlWVRhN0FPT0VkbEZRU1V6dkN1NngxN04zUnpuVDFwck9mT2JNUDBCUWY4MXgydDlRUU5sNk1mTVBjbkNJNkcwZm5LaURITGtqck5PSjNLc2lYS0Nn0gH_AUFVX3lxTE1LZEtZZFA2bDBFRnJCNWE4cnU4dFhTTVpJWWlNeUpoVmFveGs1Qk9OeXhMdXcyMkdTd1NOQ0hWWXoyazRnN0RFUWxPZ0Flal8wR3hNWXVZYWgwLUtSd3ZmUlkzRTFPZ0FWZE5RMWtXNkNkM25lUW9NMDB3NFpRN2wwNW9OYUkyVXRfWEMtLWszNENBcDdnRDMxMWpiWU5qZmFMUW1rb19FTGVocTd4YjliZldSekZqMzNwcjR2YVdfVkdydENMRkVoRzVyTnEtblA5SE9oVWlBOWNGdzljamZwY2F0NTA1NU5LTmk2SFhnZTRQdm1ncl9rbjh1cFFHSQ?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:36:04.473253",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Google",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOejU3LWtreUluUzhMWkZLcko0WG42Mml4cC1RaDZfOGpyVFd2cTdaTzUyNXdtZlo2REZmeG5tVnJKQjF2Z0lUMlpKZDZ4ck5lOGRfQ2IzaUNLaW5LMVNRUGZRSkVaMWROUUFodEpRbkw0endBTVdSNGU1NlM3enZ3dC15SnVNRWtKX1ZCeVNxdkpyeXJDYjBwYjZrNmxTSGZxT1BZd1JTNnFsYWV3aVdzeVdMWHoyQ0JNbkRYdnNELU4wX2o1c2VDVm1vdlZwZ9IB0wFBVV95cUxPZDRscFRheDE4Mk14d1M4d2UyZy0zNVVFcVlBN3pDeFVXNTlZR0s4M0JrM0tPMkc3YU1LbThpWjZPUHh1LTV2X3AwUC1Sbmt1VTNQemFrOUlDTWVybUdnRWU3aFl3OUQyOTdKYXVFMG1EN1pCbzlpbHN1Ti16SFAzbm5KY3VkbmZURkdQajNWaGZscExmRE56cm4wUldnYUxmSDdlcVhRYUV4YjJlLWZFX0ttS2daWFpOUUFZVjlXeExMbFFxWl9oa1RXM2ZsN080RGNF?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:36:04.508368",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Google",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPS3JpazlkdU5VY3RXRmZ0NmRNR3NXa21sN1FQb2kxMEdZd2VkN0lNbjJhUU82dDhYYXVaOWpNR2Y4QzFrRFc0ajI1QXZ6c3lxZVRVWTlPSzNXQlpmYlpwOHFFdkNuWk1MdVpUcU1vbXd3ZDY3TERLV3ppbjBwLUd4MUZ2d0FfbHJMY0dtdVFMdms4NTg0NG95Sm9JTFpydE1hZzdxYWYxNnpyTDNTWktSUDBBbEpBTGVYdmpPcNIBxAFBVV95cUxORUkyODNDN3RWWXN4VVNzYWxPbXdhTGtEdzdtbGVOMWUwWFJkU0RuNmVlOWhGUm9iU3lZczRCYWpmUGktT1BzY01qbHNoSTZTSndYVm0weGM1djBjQVdXaXFlaHR4Q0RSZ2M2SE90MWpWT0ZaUFNhX0hUQm9jS0hQTXVQVnc2VmEycnh6TEtGZHFZRzVyZTRyQUZxTkRtdUNlSmhaaW90SjREdkFveVU4WURtV3VwNE5SZExVdjJ3MEZTNVBo?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:36:04.541319",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Google",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOMHd4Mm5QVUgteFZQRHgyQ1FwWHlRMEVaNU9NUXMxVmRCNUVoTDJoYmxUQlk2QXlZZS04VU54WGJZak9lN3ZKTzdMSHdqRnFsTE9zLWJoSXI3YVlGOXpJZ0laaDR2VV9EWFpjdWJRSTREa0FObTVHdTllbTBJLUozbWZsaTVVNGZqYUoyTzJtVUZPNUN4MzRSbVhqRVJtVVF0TkNKSEpOU05tMHpCSFlhRXlXTlVSLWpOUU45aFJfZlBWNlNIZDdsRTY5U0w0U010V3BRStIB2gFBVV95cUxOVVRaZGFxMFprejQzdHVDSlNiY0gwdG9QNERTenZuVzd4c3N0N3ctalhrQlFhamZJbEw5WFVEZ0Z4bXRMV291a1JGczZ3aDhIVmQyOWs4d3NuOWFHdWcwLVppbUVPVnN6QmJRdE5JN3lBWVA0MGZ5XzhSeGZ5X2otdTBtTEVBbkdhTDYyRktQYkR6ZzlZeVVpa1NxbUhhamZJbDAwRW1ENV8wdVo5UHRZTmM1MmwyUG53aHJDcDJ5dXk5OEtOQm12MDFMSkVVdlhidDNLcnJDUmpkQQ?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 70,
+    "detected_at": "2026-04-19T17:36:04.572250",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Google",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNOFI5SWw2Z2N1S3NaNjlTOU9OdGxUTU80d00wajhQZk1wR2VYdEt6bjloMEduZVpIZ1FEZnJ5bGpSakk3ekJzX2ZWM1ZlMlNnNGZMYUQtb2tUcHBzQnU4ME4zMlRhM3ZZdjkxS2l5bWcwaWcwZHVBQzB5MURJX1ZpbEczSEgzMG5BRzBkMUU4RzN4ZF84M0hzN0ZB0gGfAUFVX3lxTE11V3I1azc1a3hhdzFSUVZKcnI2dmdZbXlkNE1yMkNMcFFDSkIzaGo0X2hnVXhxZmVrd3RsemhTRWwxbzFOTHgyc3lyeHFnaDd2dVZMa3dFUTFwY24tX29VMktkSlRfWmFfR21pclhfaEpBZHk1THptV1JiNXppTnl4cmtGVUlYUnFucWRpalBLc3I2Yy16TWd6VWQ4WlEydw?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:36:04.602252",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Google",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQNHppLXR3Q3ZJMGdWNTEwNW5YejFiNTBENS1VNUZ1YVRjTVNRVFFEUnZNMk9BS0hIOVRWdElEOTFuMzBlSXcwNEZPZnd6RGhXRllSUDVTV3FnSE9JX2w2MGgxd1JfVlJ4TFlJR1NYRTI1UVlUSllXdGJZZjU4cmx2b3lxNGpoQzl3MXo0QjI3X0pTbGNwRktOZk1TcFZyQjRadEhwQUJ4QmhMQkVrQU1FYWRtdnpSdnJQYVJ2Q244UXdvM1lrdVhaMFFNNmpBMTJlbGRHOXhIRmxTRHc1bDJUQVk3TkxLQdIB6wFBVV95cUxNb0dxQloxQ1JJeUNuWDhraHVRdVllUFNYWFF1T2hPMkVmblM2OXBvNktVRXd3MHNrWVN2R0xONFZqaURKSHRna2JEQ0oyRnh3MlJqYmlvbW01WldiZW1RRWk3MXFWcjB5Y2Y2V1ZtdXVMMVI2cGZ4SnlYazlEUENBdm1OZ1VqOXBJT0ZleVh0XzBDbEE0ZEMzYmlZQmdTMTJTX2ZhVEd4NFVPTHh6X3RBdFpiZGRjZEF5SHZYRjVBV0steEwxbHdqYXNhQXh6TEtzMkNfcTVDWjBpZDNJTTBvdGxtd09TZmhPMmF3?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:36:04.638250",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Google",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOZlRVMVB1UmYzRzFwSnJNTXY0WnhNd0hwOU5JMHBxcmMydm9fN1RaczI0NFE2elgzWDhCTFJENVo3RkpadXJQcXVGTWE0U0JvQ08zcHFDOVV1WS0wZkZqNHV1dGFjeUdOWGk1cjNwMTdfdEZsUk1LTWpMU3hmWDVnRUpjTloyaE5kai00aHhfemRuNVFZMXFkU1lxakVSaGNqZFFOWTFlNnk4dkdDeDBqeTlGNzJhcVpFY3ZuNU56ODh2WXhvcFk3MFRrckZ3NFNiRFNZekpqNDZEYi1mRkUxT3NDdnI3enBvS05HYm5kaGdMTUc5OUplT9IB_gFBVV95cUxQY1IwX3hDUEU4cWYtTzdpdnVNcUxId3I3NzduSlVqUWRjZjJCQU9rYmIwamVXYTVqbW45cjZfX1V0Y2d5Y1lCNTAwcWY2MlNfV0xmXzVkbXVNNUxsTk1xY0ItTDN6UHk3S3RFRFVSMGxvc2VnQ3A5LWJ4dnp0bl9CWURKU3VRS21GekFmZDZwR2tDRTJXZW9UWi1GQkNhVWVGTGlWS0d6UURHYk54UktjN094a1RrUWVUeGtOVXlMQ2ZtUjNUU043WjdKVHdUSXBiQ1phd3NJbldtVEFOLWJJczhFYWVDQXdEc00xNUstTHlJT3RNaDJPNFM1VnF2QQ?oc=5",
+    "matched_keywords": [
+      "hiring",
+      "job openings"
+    ],
+    "signal_score": 20,
+    "detected_at": "2026-04-19T17:36:04.671257",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Google",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTWZqREFPdlh3RlA5WDNoSlRyQlVRNE1pUVAwMGtOeXpmZFJKQ3hCN1NBU1dBLWJLVzlzOGJaQ3BJTFMwMGhOY0QtdzlZUWk3QXE0WlhfRklSV0tLNy1xUjRidXVrZEhqNDNTY2xScXdpcEZGdFA5OEJfTmZ2Z3ZGTVJTVXBZNzRxUG41MXZ6VkU4dXpXTGZNWVRKUmdEY2JnREhJ0gGjAUFVX3lxTE1NZmpEQU92WHdGUDlYM2hKVHJCVVE0TWlRUDAwa055emZkUkpDeEI3U0FTV0EtYktXOXM4YlpDcElMUzAwaE5jRC13OVlRaTdBcTRaWF9GSVJXS0s3LXFSNGJ1dWtkSGo0M1NjbFJxd2lwRkZ0UDk4Ql9OZnZndkZNUlNVcFk3NHFQbjUxdnpWRTh1eldMZk1ZVEpSZ0RjYmdESEk?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:36:04.696313",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Google",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxPV0JPMFY5R2lidHZ3ZV9OZ3NrV1lxSXZKRmJwZGpvNFUtdlBQOVBXNk05LV9OSW9ZXzZnQnpLeG9yLUViakh6c1NDd0tmX2JmbkNiNEJJbzFXV2hyVlZyeXpNWWRLZjdLcmV5MEx1N1V2dUc4d1NpcS00eWd3Slp1eC1CTmVkeDNLaWM5aGl2a3V1TC1tbnI1dk56U2dyblVlQWpRb1U0SVc1TFN4SmZZNUd2aGRod0NEWTFERXd5MkxDRy1tMVY2QWdRbkxUaDg1aWpyOGZUNVRJZFVyRlMzZE9GYU1BcFhGSXU0Z2sxeFhpV3ZTZ0xObEtHN2pXcHRXV28wNnZWZVc4X0hQQ2M3a2JzN3E3eUl3bWUtM2JCTk9GSnhf0gGqAkFVX3lxTE9RU0x3Z2JCdU84X1pwc1d3ZnZVS1ZUTUdoMzBXQlFjVDRIQkU1NkdzV1h4a2ZPSk5yR2VXWjE2V1VTcWxyY3ZxWFNiNDRfZ0laN2Y3LUp3N3FIT3FSSkJGR0VCT1d6aHQ5UG1zckd4VGN2VXcwbmNnX0FPSkYxaFZObE5kbGx4cXAxVTZKQ0dhZ2lxc0VFdC1OMVl6aE02c3NvNklhdWpSd1R2c2k5RWt3OGxiVWhEd010N1VENzhTOVVLTEtzN0dpQXREeGtmTWxCLXFJY2IxMW1aT1dUakdjcS1TaGpXZWdtN2xGdGQ2Z3d0Qnhob1J0bFN6YktvNjN6c0VBUC14bFA1MkdHbmlTNlJ3TGdBS1IySlMyUElmU1V4WkZuOWI4QUE?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:36:04.723252",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Google",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQNV9tVU5yZTFuSnRXLTlOUzMtX2VUNTFUS2RnazVCcVc3TTBCaG5lZmloMUtXQVRHNU1aNlBSajFZM2hTdWlkcHFHOTJrUXU5YldNRjU1YnI3eVhJeDl6WEFOdFR5WHZDU25XaktoOEFPcmgtT3FvQm1BNjhQMVAxend4MVhnMnJZT05KQWJTYUJiZXZCeXdoODk3ZUI0UnNPZXE5RWY1dFkwYUpLSlNjZjlZcFJmOTRRLXFPUkJ6VXhub2NyVGdEZ1NfRTI5RlhaNENpWDZCZXdXUmJRdVBkMVVpZHI5OU5xRDZxd2lYR0JKeno0aG1uTHFjNktJRmxVbEHSAYcCQVVfeXFMT2lLcnRDNE9jdEhoY3VaLW5UVjhCQWdkczVMOWJFSjl4VUN4aFlZakVxdjdDbWZTNW04bXdWYTNCRjcxNWFsdVNHTW9xWndEMFJPT3RrMVhFMmpyQ2JQMkdETEh3dUdrczdaZEhTeGU4Z18wS1NKRTJLU1NaamZaREVTeDVkQkJ0aUcyU0dkRkVfNmZHWXhfNGJWSEpQekROZERjZDE3WTdwWGdNMUQydGJ1M1dDVmp5d19mUkY5aFE1UXlOZngwZFZNUEZOR3VWVkpwbk5mWERJVTlDLWtrWnJOQTREWEw3LUhORHBHWTRZX1JzdV9GUk15c0wtc0c2dUMtX3dYS1E?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:36:04.759253",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Google",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPcG45OVIwNjUtbjNTbXQ5Wk9tNzItU2VPSXVYX3ZEX0U0NVRia2d0d0dZSDgtcXQ1d3QwWXJ3ZWJZR1h3VThLcGdiaUJneVNPYlk2U0tWVUdaOUNlT0hYWmhkangtQ2llSWZsOGJZRUR1ODFBTUduTVVzVnd6Rmh4aUNhQXRPbU5IRDZaWHpvSUlTZExXS2pqeGhUZDF3eWJCTllJcElaZVFWTktrcHVTTzFqbDAyN0tiN3luV3dkZXFTLWVFbDVJbEV3S0FSS2pKand1aEFmZURwekxLSGpJQ3hjZUFiOElwRl9ua1MyWXV2WVU5MEo1QVE1OGJ5X2daSkRFa0J6QXNUMkVrMHFaTmZsRUFfeTdNOVJv0gGgAkFVX3lxTFBwcGdSUmtseDZVelJCT2FqVjQwUFVRSkVaNlJHdUZWbEROZ0NlVGNoMW9GNUJnbWRhTzJNeVhhbUdRU0xjNFNvdDhLWkxlTkU3VEdYS3RjeEZGWWJWLVd1ZEZlYW5Dd1piTWo1cGF2ZUpSUXcwMjB5eTlGZTZtbG8zT29HZm81MTktSW5Yb2pRR28wNEJMdWFPYnl3UGcySkVTN3djQmVkRDJwT2MzbTZzQXFjWXB4czNhLTFWQzAtRmFLejZPYi1xeG1LbHVMSW1MdEhqcGE5UlZfdFZmQmszWllvbXdfN3hvU1N0a01jWE9lbnROeE5GUm1CYWJya3hEcWMzdmdTZDdDbVJRMk9KdTN3MXQxdWl3cjVITnVkMA?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:36:04.794259",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Google",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxONWxGTlI1VURwdFZ0S0ZRZzh4U2U1Ym1GRFJiQmYxRnc4UzF0bEh6VDRMT0trZTk0azhBZEdhaER4eDluRlA3MGdzWlZ3Zk1UU2dpWGdLSnMwZWN5RmFxX0I3NlhtUDM5WTFHWjJRVzZDek84eElLckthcTJhV00zOTFrVVhMUTlvTl81U1NJcVI3VHBuRDY1OWJRNmdpdVV4NEhUZzJUejBBSFFTUXM3LXNRNXZKLXp3WXJFa3FubU9lWXhqb0tDVDd2U21aYkVvUk1mOWZRM3RuR1B1ZkE?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:36:04.833363",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Google",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOcnQySnVlaUJOSTdTZGNGYXlPQ2paZDkyc2NOLTJFWDEzSmFhTThfRVVVSkVCLW96ZEgzM1o5QnBocjBnUzFJR1ZjeGNnaHZqazBWMGlrWTRpQlEtMUtvM0RNX2FRX1lMRXRLekw1ckp6RXJ3MWlXMEtpMFFUM0phTk5ZWmZiOVdZX3Q3cDNKNFlsUGxtNzJ6TkdkXzFnNnFYcllQU2pRTHhUdWtpQkE4TTlPcHA4cmVzU2Y2dWZfQ2VwdVpLV0xlUFhyZU84Q25lYnfSAdcBQVVfeXFMTmdVZDFKRjZWcllGbW5VczFXOHZySkFjd0xGRVVZNjJvSEZYMUNYQmUwakpwNTNXVzBNTGxYeENIUVZkQ2cxcC1JbEtXcjV2MHNQanA4YmlOTGlpSWxEZERqeDB1Z0xiT2h3RUZaeU9QM1Jmd0hGX3I0ZkNIOHZNY2xsSlZVYk83QUVMTWtqUkxmWVVRdG9WYndmZ1lsclBhak9qUkxEdHRRYUdfcmRIRFJwY3VOYnplOENuMzQ3V20tbWNwTnRyZlpoSXdRX1JONk81blE4ZVE?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:36:04.859255",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Google",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNV3RqaUFDMWhEU3NxaEg2dGxvenlic0NLamlyeXlETGRrRk1jWGhPSW5jR096NWs1ZGVIN09ZOGRCRUZRbEc1NGwtTkFCTDdaZHZ4NU81Zk1NWVJPdlc4WXAwZlFMbFk3YmVIWTV5MVVnNVo5dzVtTVcwaEdWczVOQU5iNzZtZFctVS1sS0N3bzR6YktJeTUyTWd0SUd6aG9JSDRFTWl6SVdTTHRSMWgxX203eUtLbEtMRzdkaWpLMzhOc3NaanhiU1VOdUtMWG5RSERBSWEyMjlING1IRHVz0gHkAUFVX3lxTE9nSVpkV1dLWWtPRGUweUN5YkROMWhmc0x3cHdWVDRMUjU2OS05SExuQnQwTXlXd0lfckNCUVFidmsyX0F0SnV1aVYzSEpUeC1fa1lKQkROZ29VWldWRThjVm1EeGNzdHBiLXIxUUZkTGRzNjdJUWlQMDhVY3FUV0FwS3d6QTd5SFhLczR4M09ySE16ZmdnWHNoRndPOVhJWUotajUzbFl5MXJHdmVNMk5aQmh6cTdROFdmbm9tMWNoT0h1R3E0TEl5QnJ3QkgwVGZlN2FiYzBPRzJXNC1jVW54aDlUbg?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:36:04.892343",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Google",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTS1ram9DVmxXUzl0V2JYa1JRUWZpYU5DYU9VdU9SUjdTNjU5UGE1bC1QR3VQZFY4T29WYXQwWnpSc01ZMGI0VWJoX0toRTh4NUQ1VzZITkZBX2R4ZEdKbkRZTXlUVF85R3VheHA1aTAzd0hLcmZuMHFTM2hNUlAxbFAxX0tCVTRwOVFISURZM3E0ZC16OG1Wa1duU3d3QdIBowFBVV95cUxObHVEdDYxSGNQQ185MW1PMG9JcHI2LUUxMThtNGpIM2RXMnRhbHNkc0JDcGxpeVUwSFFqaVdETDd1b2U1bk9JT2l1ZTluX2dhWm5McS1FcUYzaGZJLVQwbjlMcTlkLVdSUlZ1TFNQdmJYUG5Eb2l1RDRRWUhMTVhaS3JUWXhsMjN6Y2l6ejRJS2hxemttWFlGdzRjMExyX1hIbWlB?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:36:04.927347",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Google",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVXhPYzh3WlF4UFZ0UzFWcW41QlFzeW5mdF9LclZaN0tsR3AxdU9ySUtQSVFjd3dMa0YzQjJ0d3lSdjNLX1pxeUxaRTdrMEpDUkVSOF9mSElDMzdTcXdxa2VkTWhhNndNTndwT1B1RG0yZ2hkQWZ5RENrU3hYUWxod3BOZjlhOGVhOWJXRHNLbEd5ZmVXRkd2WlQ3eXNlRDh0X2RCUlFsam4tNWJaUlpVdzFvaGF6bzRvNVg0UmtSS3ljQdIBxwFBVV95cUxOcHFhN090Y3JDMzVpSXgwcGRjQVdQRHg3ektEajBZYnZJUFB4OGdUVGx1MWQtYklyQVhMTXppeVdJNGFOU2Z4R3h3X3lkTGM5ODVmcEtPaG1fNHFZazJLTXJQaWtiQ3BFMW9ITFdYaXVKdTJNa1hnWlp2VjF6NkFwaFJyZU0tM2hyMV9CRnBFd3FuSTlQLW9IMXQ1WDN6WUJsWHY5R3dZX1NadmpTekFPU1NjcU51T1pBUnpVS2xXQmZxOGlqRzVj?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:36:04.960251",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Google",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTnJibVdmTDFLeUlYdkZNRHdtSkszSGE0VzNCaVdIS0dBRFZRZHhZN05GZzhiVnQzSG9lamV3bE1aNHhCOTl3THRaZ0x6REQtUHhrbnFQN1NMZ3drMDJxc3pMam5PNjNRMkNIUlY0T1dBOEYxNEhFd3RYc2dxVTk0TjFtenlyUWhvZzZkczladHpldHk3S2ZfMmh5TkFmLUdiM3YyYjl2aVJyZXRoU1luQUJLdFM5X200Zi1DbUp1YzNGVDRQVlcxN1U0T2Q2emdmUktJ0gHYAUFVX3lxTE9lTW9xbmlXVThubk0wcXBia2tCZ1QtaGxJZUJ0cTF6bFRfOFhBWUZQVkdpVm9DczFxUUZJX20yekxFUVhxaWVHSUo4VmFPQmpOVjFTa3cwYlU0QTRhaEFSVTFLNEZfMzJIUWlDX1JHdkoxbHBoemVKd0hIVEF1bENlSXB3aE9GeXdqdE5mY1REaDAxZ19XM0Z5Z2dteHRkTzFPa1ZPUDdtbW0wei1senFNemFfd1JCU3huSVk3RmhOb2U0aUtVVEZSNzlqY1RmMkdTcDhKanIxNw?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 70,
+    "detected_at": "2026-04-19T17:36:04.983362",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Google",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPVHZMdVVaa1UzODF1NTNRWmtKT2IwUVkxcXVha2ROb2Rza0JKa0UtLUZKbDA2dHVnMnlBLUd2ekZhV09HOWQzdTBOdzBVRWFvekhJZENycHZYZm5idnFZbGtNcVFGX25XRHpZWFRFYkw5R3JQTkFYajI1LUk4clI4OE50WXV2ZkplUFhXQVlsOWpWWEJ4bU1rUlZkaW5ITHBvanFzYlRPTXZQOWt0d2VVN3pmdFoxZm01ZUp3S3hnN1A2TC16OWRVVXRyaTNuWVY5NjFQbFl2cWotYmRtNWwwOWQxaW_SAeoBQVVfeXFMTmtvWVRzMzdzM2gzZmpWV0JGOGVfYm44TS1OSHNYLTgyMTk2ZFkweFg2V0JkMEZlRHhVdDZ2X3RGY21QMkRzSjhkeTN4UHcyN2kzY2NWcDZQNFpoRWR1SnRIZjJGd2tGUnRpcXNVSVRNSTVqSE9uQWt5MC1hTk0yS0pRaktucU1zS0toMHptVDN0Nm1ZTUtQLVJKdi1DSU14SXJDZ21rNzh2YWdIZVUzclo4YldtX2FaSXpSRmhjbG9MRUp5LVVpa2RMSlh3cUdzY0xGTmp2cWFhc1d1Y0gyRXNZdXVlYVdoQUJR?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:36:05.015360",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Google",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNcEdSVzRlb0NEekktN0kwSDRQb1Y5NGd1WnlUQmNTRVJmZzJ2dEJBWFFGN1VIOEVjQzFXelUwMWQzMmtidGJpR3piYmhfQ1EzbktaclFVaE5QRUZfVHBTYktYOThXeXc3NjVmUFhaSXRhdkVweWxOSkUxSGpKdGRnV05uNHdVanhQdFN6TVd2NVlNb2JJLWRnQ0Q4OV9oU2pWek83QUZxX3BxdmNzeERrY243d1FZVE9JalJubGthR2doRmpoRkpHYTFsYWp0UXFERXFtcVFwcWs3cmNfb21hRGh5cWQ3VkRFaE5QTVVqTdIB9AFBVV95cUxNNjRRaGdHNVZNdWpkejNQVWRXT2IxV1EzbG9DWkxoSWxCSFdtMGRjYXp5Znhzbzd2RUpoRUZZclpRM1FmMUYweHRtYjY3cWFKTU52V2ZWTngtQ3RyZER4UkdNSjQzcWZVcXAtRnFacTBWRnhSRVVzNF9OSThtbm44bnZTOHBBc1ZxOS0zakJHRHpGNm9kbHROM1k1eXNFQjJnTS1fSnhkTVd2ODFOb3JTSUgzUjJUckZSZkM4OWtzOGRZMkZZYUlib0t3NWlST3B6QTE4dUFCZmtEcDF3N2dib0F1SkJhWWJoODl0RXBHMElhNFB2?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:36:05.049353",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Google",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQbmhqLW9YbE01MHZYcnhJSUpmOGVtYXU3dzdPZEJmYTJnMEFCRk1WWWVCc25DMkU5TmJpVjhYa09qTmZyVllJQkZVZ3p2RWN2OHRtcUVoR1Y0NURVVDVvVkdqOEoyMWVhMFEwMGlQQXBpZmtjcGRhMGdyX29ueXZadWhZVUhHTzlDSWxzTS1zbHgybjY1QzV3WS1POEhobHhyWEtaNnQ3ckVjcmR6Y29velM0YVZwQmc1QWwyS0N5MGVlWkR5M3hrNm84SHlid1YwVW1DUExiTHM2RDdWa3JlVdIB5gFBVV95cUxNSFZSN1ljMEZaSzE2RjhERlBqMnFOcEV1aXdDeU44bmhPakJ1dzJJR0JaOUd4QmZ4b3Z5S1Q2b0VSNS1mZmkwdlNYVjhUaDVkb2dQQ3BwcGNXTlpJUWpKc0ZkRkFEN3lWOTRYVk5pZ3JzWWJ1Q2tNWTUtNE1hN2JTRGhUN1lEbzkwZi1kZnoyLThDVlhJamJZNGN0Vk9vaS1pc3h1dUNaN2VzZ29BV29sNDdtY0tLal9hVWZ2aUVXV1ROMEhXSWFPaWE1WnpJb2g2S2kybF9rQlE2dktYUGxTeEZBVm5LUQ?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:36:05.082260",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Google",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOQS1pOGhPSWN5YUFxd191S1MzdVprMTFGWE1Ja2tDa1dFaXlOczYwNTlldFVOUWhreHpDU2ZlWVFiSUEzR01hYm85N1U4UGg3bXU2TFplN240VHJiaFpNMGpDX2JHc3JUQzVKclk3eDBIeHpGQVAyLWs1elhaMk1FSll6cVBQZnlkUmVBYi1YLVctX0hSWUx6aUlwZ0FjamhiRFFLS21Ebl9oVzBTUk1sWF9QLXZmVDJVZkswUXVMWlYtMUQ3cnBYcTU2bm9SNU5LRjV2MFFQSzVPQ2ZrOG1BRVBOV3otNWF2dnpDRGYtY0NIdVNyY29aZzhHVFlTbkVPSktxUnFMZ9IBjAJBVV95cUxPa2xUOHhiTGhQamRrMjNfTVN6WE1DX3B5aENUVEZSS19QVkx6TEhfWlh0dEtfQWxOUVBUWnFWdkJxaVpERmFWZ3JoNFk1dkRleUdLakZIUEVpMmpPRTlMaXlsWTZSempxdC03UU85ZHFJWHJKR0hfRWl1ZkhJQzBOdUpGeVZHaWdpc1dCdFNLZmN1OWZyZDRZV1l5VUJNeHNKZ1VSenh1NWl2djRzWXJjVUtEZ3UyX3dKQjFZTDBrUlFfRXhSbEVSSi11QVpKNGYzYmEzdFhEbVo0bU9pbEhlSEVzNWNrSl83VTdSclVRVTMyN0FzRDJoQUZxVlhqZlB6b253UDQxWVI0akpq?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:36:05.116361",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Google",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB6allxRUtfQUZvYlJIUlJTVXN4OHZzTUk3VzMta28yV1BiLUJybGczRGhmU2hsQjdvRzN0V2FoVU01YmJ5TkN0V3ZkanNuczMzOFFsMkNMWTA?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 70,
+    "detected_at": "2026-04-19T17:36:05.151312",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Google",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNMXp4WS0yaVZGdnRCX242RWl5R1paSGlCNVIweUJxNEFHS2I2cXVPZHJTMVV0Q2RHXzkzVktLMnJfS3I0YThUMV9weTRYZHRSNTNaNEdzOU00cTc4THY5YngtODZEVWVOSnNfZ3JKUllvazdtUWt3cHY2YW90LUJlUkZkQU52WjZkOS1IeThYWWtQdE5LOTByel9JU0xpcG9zTkFjRFRpSHlCeVhXZHl0eUpjN1pFOXdTamdoTkhGdlFtYnFkNnlpV2hsT1JSX25BM1o4dnpTdlJXNm11bVHSAeMBQVVfeXFMT1RBazZ5akJCUXBGNE5odnZSSnE2Zlo1aklicWxueUc1OGRZdHVvWkd6MWhjOWlhVHM3NTBLN3lqYmxjMnBmNkRnMGxjUS1vZFdKTWRqanQ5STFWanFDMUVkZUhfdG1fczEtWkV2blpwMXFiMnlfTzU5cFNKeDhDOTkwaG9uVHZEbUZkNnAwSEZxT2w1VE53NS1Edi1RZGJ2Z1VaUU9VQ1dmQ2FOdkV0b1NGb1hwTTdvRzVCal9iVFpRMW82aFI5MTdmYl9jcEM3d2pQVHNqTUhydVdDTkVTMG14Ums?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:36:05.172252",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Google",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPZTI1ZzdaQVBIV0VOTVNubmlvYUlMcDViNWVIdDJEaVgxNXJTSUpiRDdDMW5CRlVtRXhucXQtQXRJTDhhZ0xnLVJza1JWU0tjNmtsa0VoWWpaLVV0c3FHOVNTTU1CakJybnBmaFBoVVRubFBPS2xpQlpva0FSb1lRTlJKbUVEQnpsODRnU3gtZmxrUlVScHVqV0pydWd2WHlic0JNb0hZeDJIX0s2RFFQUWloNXhLOEhNZWNXYU91NU5YM09QWkFFbXZZU3JYRjYyVExfWmhfd9IB3AFBVV95cUxNRnVSdlFJZXFyTHZ1RWlIQUNoS0VfZmVPT2pwSjFlSTNxVUZ1R3hoQWdhcTg4QmNacVRwd0hPUm84UTdvSEZvSHRmRDVQb05NdVBYUWZySjFaSkZ2VVJhcFZRYTM4YWNFdWJxZ3Bma2ZFYVBQb2phZ1d5Y3FiNzBmVnZyVkRzZ0tGRW5jYzZIRU9LeUMwb3NoVnNsNmV5WEthSVNRMVZIZUZpZXBRcU5pcThGcTBTT0NGaUtvN05VM3NzMFQ1REQzM1VEdFlVNnJya1NNZjA1QXNXTkZJ?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 100,
+    "detected_at": "2026-04-19T17:36:05.207334",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Google",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNcmhMSzkzcWl1NlBaVk1hM1NhYTJ2cmZKTUVrNVZSWldNTE1SUG5mRFB2SWw1eHJUd19zYi1jSkJWN25nNXhja1lHcTlZNTFXT1UzV3o0SkhoT1lmazFsX0JTWjJzTEFVMzVYVUZXdVBQcUdHZDRuMElocWtPczZyeWRSTm5hcVh3bktHR3gyZi1jZzlGeWI0Q043ZU1qUEN2RFI3WVF5WXM2U2NoUDhNRWVhaTBYT2M0R3JiclZzaUxGTHppNGNsS0RROXVTVlFONWVjcDVDbFFna1hLOU1UOVBaVnVUSnJyMVVV0gHwAUFVX3lxTFBsajRxYWd6THBkNlI1N3R6U1NFM1F2RXp5clJ3NHZEZm81SE9IZUZhVG4tc1BVYVRtSkRRQWczOE5Oc3RkQmROWVpDcWxoWDE1ZnVHaWdlT3FqeUtVVUsxa2VjMUMyY3h2eFQwT254Wk1Nd2JrYzJsakhmNnNoS3ZKb1gtWklGbXdwQWdhMjBGdEJCdG50VEQ4LTRpVmxvNU5hS3ZvZExHOHR0OUhiS1ZBRjR4QTdadzhxVmFEODZlVGpLZkI5cnZRUTlDR3lLOXRiM0pkREwwWDVIY1p3Skdmc3R2MlUyWkduSnhPZDNHRQ?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:36:05.241249",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Google",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcnZEWGFrcnpRUzl0WlljdkJVc0VYUTVBbThTa3RGXzVnZDQzNU5WaWI0dklqLU9pYV9tM1ZlWk9rSzdudG13ZDJxWnV4MXEyMmdNam5kXzZ3amVaaHd3N3FrLUEyMlRONEpBdVpSM0lUV2tpa0dpZHd3WlkxVFhhWWFpblhQMHdLQkRZZVQzWENjTDd4Mk5YS0lVdTFZOXhxdGJlZzVWMm5lYWYxVTB30gG0AUFVX3lxTE9nUWlNZWlOUnRFaXZ5YzRURy1raGI3T0d5ZnBfYVF4anRSVkJ3UWJmREVPS2UzRXBQTjdkZWRpeC1KRXBvcXpQeFJaVmFOUWJXV0o4dXJzeXo5aHhBTUtib3owUEtxV0tqRFE4dy03NVg5cTFWZzBmSVNOaWFGcDNobjh3eHo2Nm1rdmFqYlZBZ2xjY29HcVJzRmh5b0RVM0lDQVg5UXBEVWtHdFlGOVEtb1dlTQ?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:36:05.273356",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Google",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVGh4c1F4bmQwa09FUmxkdWtYS1NaTUdGM2tjRWxOMDZxSVhfWlhhb1RoSk5CQThNQlhYVUFUT2djbzBad3JZWnhuNHUxaW9IRTNnejZ1Q2lPa09lV1I0OGV6cjNfcThpQlkxWkFsSFM0WG9iTzRFdWdpN1NwS1QtNXVxdWtGODhpbG94VEUtd1V2MmFKY0tSQ3VXY092RHFITFM3azJkWkxyWGo0RlhqZWFvMkdXMjdRRDU3ckIwNnRSMUXSAcgBQVVfeXFMUC1fYk1XOW9iUmlaMGF5eEk0OTl3NDhVNzQzQ2lEN1VfV0VZY1NQdXgybV9rQ3kxVHh3bU1qSnNFZDdZaTJ1cERTZ3NzLXZ4U3VhMnhXbnNyYTI0TzBidDBvY0MyV21NajBtdVMxcWI0WjgtQzJFWEt1aUE0ZWxraDFObXNUbmdoNU5uaHhvOHVVNmwyZF9RZjdxMUN2NzFfMzJIYXJFMmF1ZTZ4V3BjU2JrVGJ4MU9fVVJYTWItMmczYXVTeHlOSHE?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:36:05.308260",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Google",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPc09JU3J1VUJ6TGVuMTcxRjRGZHZlSzlGc0J4UDRPUF9ERmRXVURFWFhzQVFsbjk1Qm9adGh4M2FQdDZWbHhzOTRCcjN4SzZoMkl1RmkyQ05hYkhodS1ZQXhqMk9SYkxiaGRJV2Q2T2NtSkI2SUlxMlU2TThXME11U0EwN3dJaDgzUXZ0RQ?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 70,
+    "detected_at": "2026-04-19T17:36:05.344257",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Google",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOdGR3cFZvVU80MHVOalJZWThESHk4a2FOOElmNlRZVEZJSWN2aGhzdHlGdkFDckFiU3g0Z2RldFNUMXZTSTRkVGphZ19pckttN2NVSnBtRVNSMEdMNjlmSEIyUmpTMXl1NVdBUm9tQmdHTVpseWZGeTUwY3Bxcl95ZHR1UFFlVTFxWlV0aUYwaTQ4My1rVUg0S1R3MG9Ib1M5YmhGc0lZdDFwMjE3YWtkbEVyMno5ZF9tdGpRS1E4TXdJeW11MjZBMzlRZ3VQbU5vXzA3UV9BRFBySDBMRFNZN0FkejVOby1QdnR6SHMtclhXWDJF0gH7AUFVX3lxTE84NGlJSHIyNlgxRExISkV2dmwtMnd0QTRRdmlKT0ZNdVoxZkZPeEoteDZnNGlUT3NWcjZQUE5RdzE2S0tqOTBtUWFvTDFIZGVMMFMzbl9WRk55R0owTFZnU2ltSzdBZjA4VWZWTVVRNTVIQUNCTlBiTHJxMDRkeG9DQk1BcGtYeWRYUExxQTdZZUdDY0w1YVIzUTVSM000R2xzbWtTMktPS2lCd0YxTERhTjRfaFIxRTZLY1NWVHMxeXNtNjYzTkRVZ1hWSkh3U01fZTZiaXpINzhzSUdUS09pNHY3clptNlcteC1YbTY5bDF3ZnRhV3F6aVhj?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:36:05.374251",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Google",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNd1QzdTBVZzA3V2k5dE5BOXlSNDlySkNsWGxOMTFQYzhxLVEzV2lUSHMxVlV5alRKbmwyTkV1eGJQUzRoTDdqQ3dxb1lZSFBHODhlQmJWbEtvemVDbXdGTjE1a2xSTTJGaUd3d1IyOUNTVGpTZTA1SGZDbERRNDJ2Nm04cFRKVVNIM3N5QWxWZ3hQY3pzWnRPNFc0eEdKYnE1RVRibVVQQ010ZWNVcV83RGl3?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:36:05.405251",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Google",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPOHlwdVJIc0tsOUYyMmtxMllQZjhjbTd2alBQQnZ5UldZSmc5VUVUeFlRNzY5QUsxSVJGTm5ScFNxbC1vVlBfLTFtQmVTOEpDNG9nd2g3WTk3TE85aHZkRHM2MWtDMWxieGVNbWpXTVdPeGY2OGIwUWNKNzI4OWtXVEtxYW5IWFJRQWNIX0E2QWlSRDRCZUh4c2Q3LVdSRjVlZzc1YzNBcDhTS3owY2lwRkNSZkIyLU9nelkw?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:36:05.426293",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Google",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdzl1dWRBRnloWVJBRGRGdWc0QVY1Z2pDSHhrYXk3cGtBbFdKQ21DSkg2Y2dXdGtmU0FWUDZkdHEtakY5VDRiQlhWZEY3NkZzYjBpNExBLWMwXzFidVFDQUlQTDYtdVBOMUZEYVltZ3dOYkwyckd1OVBGdG1ncUFOalBKbjhiQlRWZ2xPTFlaMHhCa1lnNjZOaTV3?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:36:05.458252",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Google",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE15RFdKTThtVFByVjRXb1RmRGY3dTdwMzN4WUpEVVQ4bkQzMnZ6cFE5aXVER1hyMmJqVVRkdEVpd0JHOUR5eFF2cEFHX0tvQXRQaENhaDVTejNYcWZDTlFPeHNMS0JxSW5WbTVZ?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:36:05.495344",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Google",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQazZRR1BXdmdJTlNlcldIN0lxRWp6bTkzMVl5TlNDcHhUQ25lQXQ4eGJJWkFLdzJCM1FsQUVnZ0lvcE5aLXJfS2s3eG54VWRYWnRJRGdEWWc1OFNEQ3J4NUVTbUdSeFRSYUFFV0hFQ25rWXl5ekpIOUdUS0kxSVdBckVzSHl3NHZXTFRIbEtOM1luLWNZenZ5bUtvb1RTbTBjUFFtVDVRdmZTei1xazVfU3lmMGQ5dnc?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:36:05.529259",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Google",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPbmRKVi0wTVIxdFFSLTFraGtzbklPaklqYlJtQTd1SElRNU5yWm1ySDBwTHB1RU1NeXg5Si1pZlVVRWo1dGMzZ0NwNFBoZWIya0Z1YmtVWGFicVJkcldpSG4zTW55a19makFHVzcwR2dDMlctb1lMaUhpbFU0ZjJmb29xLVdvTlhWbWU1NzRFMldmbnM3SWl2eHVtUkM0R0VxNXpvNEFYcXpqOXh6bW5ma3hId1JkbndWU0ViUGRmWmZYRnM0ZGUweHJOUmVJUFE?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:36:05.565254",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Google",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZDUycHVxS0lnNVNydzhEZW5kU2dIeEhXMnp2ZVFwTExoSndqREo0c2kzMG9Gb3VFT25hdHIzY2liSlkzczFoeGoybFFuODVZVHV5R0pINzF2R29GY09ZS1ZLX2tUTllYbFB3RVJrOE9kWm8yVVBYS0w0WXNaWTc5NzlUZk1yV3RlWDBJ0gGQAUFVX3lxTE1oSXUtdHpncVcxTklpd3NWU0tPOFQzTldGdlJnMVBHOWJ2T1o1RjB1MFJaaDNqNHJiWHVoMkw4Z3VnWlN6N0VrX3dDNUM4dThLWUNQbTh5VzFBY182b2xpSHdpNmE4V2ViekE1UGVrdldDRHg3MS1WU1dwaThqc2NDeDBFUHE3T2luN1ZINzlQeA?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:36:05.602343",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  },
+  {
+    "company": "Google",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxORXVPc1Z2eTA1UFlCeDlfNVlUdlFJRG5GTTFFWTIyS1psNlFtYWNGZkpUY0JMZzR5cmdqSnZEUnpldThRNzZHSGZmV185bEFjamxyNmlKRC15T182c3NNYjBQUTk5WEVJaHotek5IM01wZk5Yc2Z4SUp4b210dVJOOFZOdFBDWnRldGo1RXpycTdjQ1VHS0tiXzlqV1ZJbnZna1pPLUFxMUJNQmp3MEVrdXBBRi14UTNZVUl1Z0M1TV9UQVc5NWJCbE1XX1Z4bWVuRkZrYnhEZmJPcUlIc194X05HWjNPbjJ10gHuAUFVX3lxTE55ZVR0ZVNJVW8xUmFUYjJOdEhjX25vbGlKZ3hhZXlrckZKVmYxdE41OVc3LXA5RWZOT0xEUTBSUFZTUzlxS21rS0ZRRHdBLXNhQl81NXVuZlRpcE85TS1SeHNMNkdDNk5qYWZlOG5CbTZIbHM4T1pjWWUtd0ZwdU1yYklNQVFLQzJ2SlJ1QmZSX1lhR1RsUFZlR1BYLUZsXzdJOVU4NTNURFRfZFRTdXdBTUk5SjV0TjEwLTlxS2t5bFgwYXRZUWtiMUVVS2pyS0tQazZ5b0drem1neG9qUmpvUWVkMnBpcE54SThmaHc?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 10,
+    "detected_at": "2026-04-19T17:36:05.638251",
+    "reason": "Hiring-related keywords detected with numeric indicators"
+  }
+]
